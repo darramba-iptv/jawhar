@@ -20,6 +20,9 @@ https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
 #EXTINF:0 group-title="Arabic",LBC International
 #EXTVLCOPT:network-caching=1000
 http://185.9.2.18/chid_521/index.m3u8
+#EXTINF:-1 group-title="Arabic",NBN (480p)
+#EXTVLCOPT:network-caching=1000
+https://93-115-18-51.nip.io/playback/live.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="LBC.sa@SD" tvg-logo="https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp",LBC (576p)
 http://185.9.2.18/chid_327/index.m3u8
 #EXTINF:-1 group-title="Arabic",OTV (1080p)
@@ -38,6 +41,9 @@ https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8
 https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
 #EXTINF:-1 group-title="Arabic",Al Jazeera Mubasher (1080p)
 https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8
+#EXTINF:-1 group-title="Arabic",Sky News Arabia (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
 #EXTINF:-1 group-title="Arabic",Al Jazeera Mubasher 24 (1080p)
 https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8
 #EXTINF:-1 group-title="Arabic",Al Jazeera Mubasher Broadcast 2 (1080p)
@@ -103,6 +109,8 @@ https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/ind
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="BBCEarth.uk@MiddleEast" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",BBC Earth Middle East (720p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
+#EXTINF:-1 group-title="Arabic",HALA TV
+https://stream.panet.com/edge/halaTV/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="LanaTV.lb@SD" tvg-logo="https://i.imgur.com/xPoycVY.png",Lana TV (576p)
 https://cdn.streamlane.tv/hls/ltv/master.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlQaheraNews.eg@SD" tvg-logo="https://i.imgur.com/37t7yfO.png",Al Qahera News (1080p)
@@ -118,6 +126,9 @@ https://live-news.asharq.com/asharq.m3u8
 https://streaming.najah.edu:8443/hls/AlNajah.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="ExtraNews.eg@SD" tvg-logo="https://i.imgur.com/9HREF7o.png",Extra News (1080p)
 http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
+#EXTINF:-1 group-title="Arabic",RT Arabic (1080p)
+#EXTVLCOPT:network-caching=1000
+https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AL24News.dz@SD" tvg-logo="https://i.imgur.com/vyVEXYL.png",AL24 News
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
 #EXTINF:0 group-title="Arabic",ALWifak News TV (720p)
@@ -159,20 +170,53 @@ https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="BigTimePlus.sa@SD" tvg-logo="https://shahid.mbc.net/mediaObject/4e042cb6-500b-4e4c-a8ca-21a5a7a7a71b",Big Time Plus (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
+#EXTINF:-1 group-title="Arabic" tvg-id="iFilmArabic.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png",iFilm Arabic
+https://live.presstv.co.uk/hls/ifilmar.m3u8
 #EXTINF:0 group-title="Arabic",Merhaba Séries Arabes
 https://amg02631-amg02631c3-amgplt0145.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02631-amg02631c3-amgplt0145/playlist.m3u8?ads_amagi_channel_id=1096&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=drama%2Csoap-opera&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=104.23.229.22&ads_market=fr&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=merhaba-arabische-fr_fr&ads_rtv_content_id=7772&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=cd2b60a2-473b-43ac-86b8-7082666f3fb9&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
+#EXTINF:0 group-title="Arabic",Rotana Drama (1080p)
+#EXTVLCOPT:http-referrer=https://rotana.net/
+#EXTVLCOPT:network-caching=1000
+https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:0 group-title="Arabic",Rotana Cinema Egypt (1080p)
+#EXTVLCOPT:http-referrer=https://rotana.net/
+#EXTVLCOPT:network-caching=1000
+https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:0 group-title="Arabic",Rotana Aflam+
+#EXTVLCOPT:network-caching=1000
+https://d25zvqgcnrbhi2.cloudfront.net/v1/master/5bb30b269f83d6c44f720981f63d8cdf6d94b837/prod-mondoglobo-whaletvplus-channel/mcnc_cdn/ROTANA_AFLAMPLUS_ENCODED_ABR/playlist.m3u8?ads.ss_router_id=153036&ads.w=&ads.h=&ads.coppa=0&ads.us_privacy=1YNN&ads.gdpr_consent=&ads.gdpr=0&ads.lmt=&ads.dnt=0&ads.ap=1&ads.mute=0&ads.skip=0&ads.prodq=1&ads.placement=1&ads.ad_pos=7&ads.content_livestream=&ads.rating=12%2B&ads.ua=&ads.tv_language=&ads.language=&ads.did=588c4695-dfcc-44f3-be82-78a6e7aa41ce&ads.tv_model=&ads.url=&ads.cb=1776824314&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.channel_name=Rotana+Aflam%2B&ads.wtv_channel_id=0581&ads.ic=IAB1&ads.content_genre=Featured+MENA&ads.content_id=&ads.content_title=&ads.vid=&ads.sid=588c4695-dfcc-44f3-be82-78a6e7aa41ce&ads.device_model=&ads.inv_partner_domain=whaletvplus.com&ads.network_name=CGTN&ads.content_producer_name=MondoGlobo_MondoGlobo_RotanaAflamPlus&ads.content_categories=IAB19-29%2CIAB1-5%2CIAB1-7&ads.content_len=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.content_custom_1_param=WhaleTVPlus-CGTN&ads.content_custom_2_param=F%2CM&ads.content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.min_dur=5&ads.max_dur=30
+#EXTINF:-1 group-title="Arabic" tvg-id="RotanaCinemaKSA.sa@SD" tvg-logo="https://i.imgur.com/pGgp38I.png",Rotana Cinema KSA (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+#EXTINF:0 group-title="Arabic",Rotana Khalijia (1080p)
+#EXTVLCOPT:http-referrer=https://rotana.net/
+#EXTVLCOPT:network-caching=1000
+https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:0 group-title="Arabic",Rotana M+
+#EXTVLCOPT:network-caching=1000
+https://d25zvqgcnrbhi2.cloudfront.net/v1/master/5bb30b269f83d6c44f720981f63d8cdf6d94b837/prod-mondoglobo-whaletvplus-channel/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8?ads.ss_router_id=153038&ads.w=&ads.h=&ads.coppa=0&ads.us_privacy=1YNN&ads.gdpr_consent=&ads.gdpr=0&ads.lmt=&ads.dnt=0&ads.ap=1&ads.mute=0&ads.skip=0&ads.prodq=1&ads.placement=1&ads.ad_pos=7&ads.content_livestream=&ads.rating=12%2B&ads.ua=&ads.tv_language=&ads.language=&ads.did=f0da9552-ba3c-4d3f-99f6-7b19c1a6b23a&ads.tv_model=&ads.url=&ads.cb=1776824314&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.channel_name=Rotana+M%2B&ads.wtv_channel_id=0579&ads.ic=IAB1&ads.content_genre=Featured+MENA&ads.content_id=&ads.content_title=&ads.vid=&ads.sid=f0da9552-ba3c-4d3f-99f6-7b19c1a6b23a&ads.device_model=&ads.inv_partner_domain=whaletvplus.com&ads.network_name=CGTN&ads.content_producer_name=MondoGlobo_MondoGlobo_RotanaMPlus&ads.content_categories=IAB19-29%2CIAB1-5%2CIAB1-7&ads.content_len=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.content_custom_1_param=WhaleTVPlus-CGTN&ads.content_custom_2_param=F%2CM&ads.content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.min_dur=5&ads.max_dur=30
+#EXTINF:-1 group-title="Arabic" tvg-id="RotanaClip.sa@SD" tvg-logo="https://i.imgur.com/nhREk0o.png",Rotana Clip (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Arabic" tvg-id="RotanaRadioJordanStudio.jo@SD" tvg-logo="https://i.imgur.com/xGDjlp5.png",Rotana Radio Jordan Studio (1080p) [Not 24/7]
+http://45.63.116.205/hls/stream1.m3u8
+#EXTINF:0 group-title="Arabic",Rotana Comedy (1080p)
+#EXTVLCOPT:http-referrer=https://rotana.net/
+#EXTVLCOPT:network-caching=1000
+https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",Melody FM (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlKaheraWalNas.eg@SD" tvg-logo="https://i.ibb.co/SD0YYqYW/alkahera-welnas.png",Al Kahera Wal Nas (576p)
 http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlKaheraWalNas2.eg@SD" tvg-logo="https://i.imgur.com/5GVcS8t.png",Al Kahera Wal Nas 2 (576p)
 http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
 #EXTINF:-1 group-title="Arabic",Al Sharqiya (1080p)
 https://indexforce.com/tvhighres/mystream/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 group-title="Arabic",HALA LONDON
+https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AjmanTV.ae@SD" tvg-logo="https://i.imgur.com/hVNIwgE.png",Ajman TV (1080p)
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlIraqia.iq@SD" tvg-logo="https://i.imgur.com/8qQouTW.jpg",Al Iraqia (1080p)
 https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
-#EXTINF:-1 group-title="Arabic" tvg-id="AlIraqiaSport.iq@SD" tvg-logo="https://i.imgur.com/DrrlxTO.png",Al Iraqia Sport (720p)
-https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:0 group-title="Arabic",Al Ittihad TV (552p) [Not 24/7]
 #EXTVLCOPT:network-caching=1000
 http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
@@ -182,34 +226,36 @@ https://mn-nl.mncdn.com/khalij/khalij/playlist.m3u8?checkedby:iptvcat.net
 http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlMadina.ps@SD" tvg-logo="https://i.imgur.com/NVOeM3P.png",Al Madina (720p)
 https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8
+#EXTINF:-1 group-title="Arabic",CGTN ARABIC
+https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 #EXTINF:-1 group-title="Arabic",Al Masar TV (576p)
 https://starmenajo.com/hls/almasar/index.m3u8
+#EXTINF:-1 group-title="Arabic" tvg-id="EnnaharTV.dz@SD" tvg-logo="https://i.imgur.com/C0TCA1s.png",Ennahar TV (1080p)
+http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlQamarTV.ae@SD" tvg-logo="https://i.imgur.com/zkBT0C8.png",Al Qamar TV (1080p)
 https://streamer3.premio.link/alqamar/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlRasheedTV.iq@SD" tvg-logo="https://i.imgur.com/ltyRjPK.png",Al Rasheed TV (1080p) [Not 24/7]
 https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
-#EXTINF:-1 group-title="Arabic",HALA LONDON
-https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlRayyanOldTV.qa@SD" tvg-logo="https://i.imgur.com/4qB5iN0.png",Al Rayyan Old TV (1080p)
 https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlRayyanTV.qa@SD" tvg-logo="https://i.imgur.com/Ts3RjTV.png",Al Rayyan TV (1080p)
 https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8
-#EXTINF:-1 group-title="Arabic",CGTN ARABIC
-https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
-#EXTINF:0 group-title="Arabic",Al Resalah (1080p) [Geo-blocked]
-#EXTVLCOPT:http-referrer=https://rotana.net/
-#EXTVLCOPT:network-caching=1000
-https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlSaudiya.sa@SD" tvg-logo="https://i.imgur.com/GRQTndk.png",Al Saudiya (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
+#EXTINF:-1 group-title="Arabic" tvg-id="Fatafeat.ae@SD" tvg-logo="https://i.imgur.com/jCsUXTk.png",Fatafeat (720p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlSaudiyaAlaan.sa@SD" tvg-logo="https://i.imgur.com/sEOjApe.png",Al Saudiya Alaan (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlShallalTV.ae@SD" tvg-logo="https://i.imgur.com/otAHLRo.png",Al Shallal TV (1080p)
 https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Arabic" tvg-id="EnnaharTV.dz@SD" tvg-logo="https://i.imgur.com/C0TCA1s.png",Ennahar TV (1080p)
-http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
+#EXTINF:-1 group-title="Arabic",Al Araby TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlSharqiyaMinKabla.ae@SD" tvg-logo="https://i.imgur.com/m4qheI4.png",Al Sharqiya Min Kabla (1080p)
 https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",Elsharq TV (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlWoustaTV.ae@SD" tvg-logo="https://i.imgur.com/zgMqQPQ.png",Al Wousta TV (1080p)
 https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlYaumTV.ae@SD" tvg-logo="https://i.imgur.com/rBixF3P.png",Al Yaum TV (1080p)
@@ -218,9 +264,6 @@ https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
 http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlHawyah.ye@SD" tvg-logo="https://i.imgur.com/PbzccXt.png",Al-Hawyah (576p)
 http://edge02.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8
-#EXTINF:0 group-title="Arabic",Al-Iman TV (Lebanon) (240p) [Not 24/7]
-#EXTVLCOPT:network-caching=1000
-https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlawlaTV.iq@SD" tvg-logo="https://i.imgur.com/3Kv0t3X.png",Alawla TV (1080p)
 https://live.alawla.tv/hls/stream.m3u8
 #EXTINF:-1 group-title="Arabic",Alghadeer TV (1080p)
@@ -238,15 +281,10 @@ http://edge02.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8
 https://streams2.sofast.tv/ptnr-whaletv/title-ARAB_HERITAGE_TV_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5c5d8216-b710-4061-9280-c305e6313bd2/manifest.m3u8?ads.tag_id=148543&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.ic=IAB1&ads.url=&ads.channel_name=Arab+Heritage+TV&ads.wtv_channel_id=0549&ads.content_id=&ads.content_genre=Travel&ads.content_title=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.language=&ads.content_len=&ads.rating=12%2B&ads.content_producer_name=SoFast_SoFast_ArabHeritageTV&ads.content_categories=IAB20%2CIAB19-29%2CIAB5-3&ads.content_custom_1_param=SoFast&ads.content_custom_2_param=F%2CM&ads.content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.tv_language=&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.device_model=&ads.tv_model=&ads.gdpr=0&ads.gdpr_consent=&ads.did=aa34f5c9-edd6-40cd-a1f0-b6d801ddfb0f&ads.dnt=0&ads.lmt=&ads.coppa=0&ads.us_privacy=1YNN&ads.min_dur=5&ads.max_dur=30&ads.sid=aa34f5c9-edd6-40cd-a1f0-b6d801ddfb0f&ads.h=&ads.w=&ads.placement=1&ads.ap=1&ads.mute=0&ads.skip=0
 #EXTINF:-1 group-title="Arabic" tvg-id="OneTV.dz@SD" tvg-logo="https://i.imgur.com/wluVKm3.png",One TV (Algeria) (1080p)
 http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
-#EXTINF:-1 group-title="Arabic" tvg-id="Arryadia.ma@SD" tvg-logo="https://i.imgur.com/XjzK3gZ.png",Arryadia (720p)
-http://149.100.11.252:8000/play/a065/index.m3u8
-#EXTINF:-1 group-title="Arabic",Atfal & Mawaheb TV (1080p)
-https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
+#EXTINF:-1 group-title="Arabic" tvg-id="Fann.ae@SD" tvg-logo="https://i.imgur.com/bQWhS0W.png",Fann (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AttessiaTV.tn@SD" tvg-logo="https://i.imgur.com/kmfRNVy.png",Attessia TV (576p)
 http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
-#EXTINF:30 group-title="Arabic",ATVSat (1080p) [Not 24/7]
-#EXTVLCOPT:network-caching=1000
-https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="BabAlHara.sa@SD" tvg-logo="https://i.imgur.com/QtlnZbq.png",Bab Al Hara (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="2MMonde.ma@HD" tvg-logo="https://i.imgur.com/MvpntzA.png",2M Monde HD
@@ -255,20 +293,16 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u
 https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="2MMonde.ma@Plus1" tvg-logo="https://i.imgur.com/MvpntzA.png",2M Monde +1 (1080p)
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
-#EXTINF:-1 group-title="Arabic" tvg-id="BahrainSports1.bh@SD" tvg-logo="https://i.imgur.com/fBpLsbC.png",Bahrain Sports 1 (720p) [Not 24/7]
-https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
-#EXTINF:-1 group-title="Arabic" tvg-id="BahrainSports2.bh@SD" tvg-logo="https://i.imgur.com/ZkuZmIo.png",Bahrain Sports 2 (720p) [Not 24/7]
-https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="BahrainTV.bh@SD" tvg-logo="https://i.imgur.com/LTD0jIm.png",Bahrain TV (1080p)
 http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8
 #EXTINF:0 group-title="Arabic",2M
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-ES4700001VS
+#EXTINF:-1 group-title="Arabic",Alalam News Channel Syria (1080p)
+#EXTVLCOPT:network-caching=1000
+http://live2.alalam.ir/alalam.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="ChadaTV.ma@SD" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png",Chada TV (720p)
 https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
-#EXTINF:0 group-title="Arabic",Coptic TV (720p) [Not 24/7]
-#EXTVLCOPT:network-caching=1000
-https://ctv.icopts.app/CTV/index.fmp4.m3u8
 #EXTINF:-1 group-title="Arabic",Dijlah TV (1080p)
 https://ghaasiflu.online/Dijlah/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="DrPalTV.sa@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Dr%20Pal%20TV.jpeg",Dr Pal TV (720p)
@@ -291,29 +325,18 @@ https://tv.elyssatv.com/live/master.m3u8
 http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="FalastiniTV.ps@SD" tvg-logo="https://i.imgur.com/6B3Cims.png",Falastini TV (1080p)
 https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
-#EXTINF:-1 group-title="Arabic" tvg-id="Fann.ae@SD" tvg-logo="https://i.imgur.com/bQWhS0W.png",Fann (1080p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
-#EXTINF:-1 group-title="Arabic" tvg-id="Fatafeat.ae@SD" tvg-logo="https://i.imgur.com/jCsUXTk.png",Fatafeat (720p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="HalabTodayTV.sy@SD" tvg-logo="https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png",Halab Today TV (1080p)
 https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="HannibalTV.tn@SD" tvg-logo="https://i.imgur.com/sIMmkBo.png",Hannibal TV (720p)
 http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="HGTVArabia.us@SD" tvg-logo="https://i.imgur.com/xJ0f09L.png",HGTV Arabia (1080p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8
-#EXTINF:0 group-title="Arabic",Huda TV (720p) [Not 24/7]
-#EXTVLCOPT:network-caching=1000
-https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="HyaTV.eg@SD" tvg-logo="https://i.imgur.com/XjBIi0e.png",Hya TV (1080p)
 http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
-#EXTINF:-1 group-title="Arabic" tvg-id="iFilmArabic.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png",iFilm Arabic
-https://live.presstv.co.uk/hls/ifilmar.m3u8
 #EXTINF:-1 group-title="Arabic",Iraq Future (480p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="IshtarTV.iq@SD" tvg-logo="https://i.imgur.com/qzApokm.png",Ishtar TV SD (1080p)
 https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
-#EXTINF:-1 group-title="Arabic" tvg-id="JeddahRadio.sa@SD" tvg-logo="https://aloula.faulio.com/storage/mediagallery/bd/f5/fullhd_527bf54a5adb56ac17f572ac2cd0801304db3baf.png",Jeddah Radio (1080p)
-https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="JordanArchive.jo@SD" tvg-logo="https://i.imgur.com/8UrCl4k.png",Jordan Archive (1080p)
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="JordanComedy.jo@SD" tvg-logo="https://i.imgur.com/DuwwoO2.png",Jordan Comedy (1080p)
@@ -341,9 +364,6 @@ https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u
 https://htvmada.mada.ps:4443/maannews/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="MajidAlMohandis.sa@SD" tvg-logo="https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg",Majid Al Mohandis (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8
-#EXTINF:0 group-title="Arabic",Makkah TV (576p)
-#EXTVLCOPT:network-caching=1000
-https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="Mazzika.eg@SD" tvg-logo="https://i.imgur.com/P7PUHIx.png",Mazzika (576p)
 http://149.100.11.235:8080/Mazzika/index.m3u8
 #EXTINF:-1 group-title="Arabic",Medi1TV Arabic (1080p)
@@ -362,7 +382,7 @@ http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
 https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="MosaiqueFM.tn@SD" tvg-logo="https://i.imgur.com/GDUykah.png",Mosaique FM (1080p)
 https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
-#EXTINF:-1 group-title="Arabic" tvg-id="MusawaChannel.ps@SD" tvg-logo="https://i.imgur.com/GB2Q9kl.png",like Gecko) Chrome/92.0.4515.131 Safari/537.36',Musawa Channel (1080p) [Not 24/7]
+#EXTINF:-1 group-title="Arabic" tvg-id="MusawaChannel.ps@SD" tvg-logo="https://i.imgur.com/GB2Q9kl.png",Musawa Channel (1080p) [Not 24/7]
 https://pbc.furrera.ps/musawahd/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="NationalGeographicMiddleEast.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",National Geographic Middle East (540p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
@@ -374,11 +394,6 @@ https://live.nowtelly.com/now_arabic/live/playlist.m3u8
 http://185.9.2.18/chid_352/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="NogoumFMTV.eg@SD" tvg-logo="https://i.imgur.com/krp3kgv.png",NogoumFMTV (672p) [Not 24/7]
 https://nogoumtv.nrpstream.com/hls/stream.m3u8
-#EXTINF:0 group-title="Arabic",Nour TV
-#EXTVLCOPT:network-caching=1000
-https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8
-#EXTINF:-1 group-title="Arabic" tvg-id="OmanSportsTV.om@SD" tvg-logo="https://i.imgur.com/1omi7p8.png",Oman Sports TV (1080p) [Not 24/7]
-https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 #EXTINF:-1 group-title="Arabic",Oman TV (1080p)
 https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="OmanTVCultural.om@SD" tvg-logo="https://i.imgur.com/b38wNPK.png",Oman TV Cultural (1080p)
@@ -403,44 +418,14 @@ https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8
 https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="QudsunaTV.ps@HD" tvg-logo="https://i.imgur.com/rzRs0ed.png",Qudsuna TV (1080i)
 https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
-#EXTINF:-1 group-title="Arabic" tvg-id="RabehSaqer.sa@HD" tvg-logo="https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png",Rabeh Saqer (1080p)
-https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="RajeenTV.ps@SD" tvg-logo="https://i.imgur.com/6Cx22ya.png",Rajeen TV (1080p) [Not 24/7]
 https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="RashidAlMajed.sa@SD" tvg-logo="https://assets.mbcmood.com/channels/1720177618Rashid%20AlMajed.webp",Rashid AlMajed (1080p)
 https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="RitmuTV.kw@SD" tvg-logo="https://play-lh.googleusercontent.com/aO-2614npPjbJny21ljgGDRqfixPUG39uLfXwG-xX6fd2y5sxjp_SR6ty92d9l08yt10",Ritmu TV
 https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8
-#EXTINF:0 group-title="Arabic",Rotana Aflam+
-#EXTVLCOPT:network-caching=1000
-https://d25zvqgcnrbhi2.cloudfront.net/v1/master/5bb30b269f83d6c44f720981f63d8cdf6d94b837/prod-mondoglobo-whaletvplus-channel/mcnc_cdn/ROTANA_AFLAMPLUS_ENCODED_ABR/playlist.m3u8?ads.ss_router_id=153036&ads.w=&ads.h=&ads.coppa=0&ads.us_privacy=1YNN&ads.gdpr_consent=&ads.gdpr=0&ads.lmt=&ads.dnt=0&ads.ap=1&ads.mute=0&ads.skip=0&ads.prodq=1&ads.placement=1&ads.ad_pos=7&ads.content_livestream=&ads.rating=12%2B&ads.ua=&ads.tv_language=&ads.language=&ads.did=588c4695-dfcc-44f3-be82-78a6e7aa41ce&ads.tv_model=&ads.url=&ads.cb=1776824314&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.channel_name=Rotana+Aflam%2B&ads.wtv_channel_id=0581&ads.ic=IAB1&ads.content_genre=Featured+MENA&ads.content_id=&ads.content_title=&ads.vid=&ads.sid=588c4695-dfcc-44f3-be82-78a6e7aa41ce&ads.device_model=&ads.inv_partner_domain=whaletvplus.com&ads.network_name=CGTN&ads.content_producer_name=MondoGlobo_MondoGlobo_RotanaAflamPlus&ads.content_categories=IAB19-29%2CIAB1-5%2CIAB1-7&ads.content_len=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.content_custom_1_param=WhaleTVPlus-CGTN&ads.content_custom_2_param=F%2CM&ads.content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.min_dur=5&ads.max_dur=30
-#EXTINF:0 group-title="Arabic",Rotana Cinema Egypt (1080p) [Geo-blocked]
-#EXTVLCOPT:http-referrer=https://rotana.net/
-#EXTVLCOPT:network-caching=1000
-https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
-#EXTINF:-1 group-title="Arabic" tvg-id="RotanaCinemaKSA.sa@SD" tvg-logo="https://i.imgur.com/pGgp38I.png",Rotana Cinema KSA (540p)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="RotanaClassic.sa@SD" tvg-logo="https://i.imgur.com/pMMUvkt.png",Rotana Classic (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Arabic" tvg-id="RotanaClip.sa@SD" tvg-logo="https://i.imgur.com/nhREk0o.png",Rotana Clip (540p)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
-#EXTINF:0 group-title="Arabic",Rotana Comedy (1080p) [Geo-blocked]
-#EXTVLCOPT:http-referrer=https://rotana.net/
-#EXTVLCOPT:network-caching=1000
-https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
-#EXTINF:0 group-title="Arabic",Rotana Drama (1080p) [Geo-blocked]
-#EXTVLCOPT:http-referrer=https://rotana.net/
-#EXTVLCOPT:network-caching=1000
-https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
-#EXTINF:0 group-title="Arabic",Rotana Khalijia (1080p) [Geo-blocked]
-#EXTVLCOPT:http-referrer=https://rotana.net/
-#EXTVLCOPT:network-caching=1000
-https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8
-#EXTINF:0 group-title="Arabic",Rotana M+
-#EXTVLCOPT:network-caching=1000
-https://d25zvqgcnrbhi2.cloudfront.net/v1/master/5bb30b269f83d6c44f720981f63d8cdf6d94b837/prod-mondoglobo-whaletvplus-channel/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8?ads.ss_router_id=153038&ads.w=&ads.h=&ads.coppa=0&ads.us_privacy=1YNN&ads.gdpr_consent=&ads.gdpr=0&ads.lmt=&ads.dnt=0&ads.ap=1&ads.mute=0&ads.skip=0&ads.prodq=1&ads.placement=1&ads.ad_pos=7&ads.content_livestream=&ads.rating=12%2B&ads.ua=&ads.tv_language=&ads.language=&ads.did=f0da9552-ba3c-4d3f-99f6-7b19c1a6b23a&ads.tv_model=&ads.url=&ads.cb=1776824314&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.channel_name=Rotana+M%2B&ads.wtv_channel_id=0579&ads.ic=IAB1&ads.content_genre=Featured+MENA&ads.content_id=&ads.content_title=&ads.vid=&ads.sid=f0da9552-ba3c-4d3f-99f6-7b19c1a6b23a&ads.device_model=&ads.inv_partner_domain=whaletvplus.com&ads.network_name=CGTN&ads.content_producer_name=MondoGlobo_MondoGlobo_RotanaMPlus&ads.content_categories=IAB19-29%2CIAB1-5%2CIAB1-7&ads.content_len=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.content_custom_1_param=WhaleTVPlus-CGTN&ads.content_custom_2_param=F%2CM&ads.content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.min_dur=5&ads.max_dur=30
-#EXTINF:-1 group-title="Arabic" tvg-id="RotanaRadioJordanStudio.jo@SD" tvg-logo="https://i.imgur.com/xGDjlp5.png",Rotana Radio Jordan Studio (1080p) [Not 24/7]
-http://45.63.116.205/hls/stream1.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="RotanaTarabJordanCityView.jo@SD" tvg-logo="https://i.imgur.com/NjgOBts.png",Rotana Tarab Jordan City View (720p) [Not 24/7]
 http://45.63.116.205/hls3/stream1.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="SamarraTV.iq@SD" tvg-logo="https://i.imgur.com/7uQoIXi.png",Samarra TV (720p)
@@ -448,6 +433,8 @@ https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
 #EXTINF:0 group-title="Arabic",Saudi Thaqafiya TV (1080p)
 #EXTVLCOPT:network-caching=1000
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8
+#EXTINF:-1 group-title="Arabic" tvg-id="RabehSaqer.sa@HD" tvg-logo="https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png",Rabeh Saqer (1080p)
+https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="SBC.sa@SD" tvg-logo="https://i.imgur.com/9JSQglj.png",SBC (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="ShababFM.ps@SD" tvg-logo="https://i.imgur.com/4Cyz4Bn.png",Shabab FM (720p) [Not 24/7]
@@ -460,8 +447,6 @@ https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8
 #EXTINF:0 group-title="Arabic",Sharjah TV (1080p)
 #EXTVLCOPT:network-caching=1000
 https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
-#EXTINF:-1 group-title="Arabic",Sky News Arabia Vertical (1080p)
-https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="StarMoviesMiddleEast.ae@SD" tvg-logo="https://i.imgur.com/JhT3k6R.png",Star Movies Middle East (720p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="StarWorldMiddleEast.ae@SD" tvg-logo="https://i.imgur.com/TD8d1eQ.png",Star World Middle East (720p)
@@ -487,6 +472,9 @@ http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="TV1.dz@SD" tvg-logo="https://i.imgur.com/F0DOrxX.png",TV1 (Algeria) (720p)
 http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8
+#EXTINF:-1 group-title="Arabic",KTV 1 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="TV2.dz@SD" tvg-logo="https://i.imgur.com/VEb631f.png",TV2 (Algeria) (1080p)
 http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="UTV.iq@SD" tvg-logo="https://i.imgur.com/9qFHjnu.png",UTV (Iraq) (1080p)
@@ -506,15 +494,135 @@ https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8
 https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="WatarRadio.ae@SD" tvg-logo="https://sbauae.faulio.com/storage/mediagallery/d2/ad/fullhd_48adf2291d08266c05ed1b0c24f326c86b1095b7.png",Watar Radio (1080p)
 https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8
-#EXTINF:0 group-title="Arabic",Sharjah Radio Quran (1080p)
-#EXTVLCOPT:network-caching=1000
-https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",Atfal & Mawaheb TV (1080p)
+https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="ElRadio9090FM.eg@SD" tvg-logo="https://www.9090.fm/images/logo.png",El Radio 9090 FM (480p)
 https://9090video.mobtada.com/hls/stream.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="SaudiaRadio.sa@SD" tvg-logo="https://aloula.faulio.com/storage/mediagallery/32/f9/fullhd_4c7e170fe0169d36ed17d45a645d4e69fb961793.png",Saudia Radio (1080p)
 https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8
-#EXTINF:-1 group-title="Arabic",HALA TV
-https://stream.panet.com/edge/halaTV/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",Al Iraqia News (720p)
+#EXTVLCOPT:network-caching=1000
+https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
+#EXTINF:-1 group-title="Arabic",Al Masirah (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",Al Masirah Mubacher (642p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",KTV News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8
+#EXTINF:-1 group-title="Arabic",Palestine Mubasher (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://pbc.furrera.ps/palestinelivehd/index.m3u8
+#EXTINF:-1 group-title="Arabic",Palestine Today (480p)
+#EXTVLCOPT:network-caching=1000
+https://live.paltodaytv.com/paltv/live/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",Al Jazeera Documentary (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
+#EXTINF:-1 group-title="Arabic",KTV Al Qurain (1080p)
+#EXTVLCOPT:network-caching=1000
+https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist_b4000000_t64MTA4MHA=.m3u8
+#EXTINF:-1 group-title="Arabic",KTV Arabe (1080p)
+#EXTVLCOPT:network-caching=1000
+https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8
+#EXTINF:-1 group-title="Arabic",KTV Ethraa (1080p)
+#EXTVLCOPT:network-caching=1000
+https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8
+#EXTINF:-1 group-title="Arabic",Al Alamiya 2
+#EXTVLCOPT:network-caching=1000
+http://82.212.74.98:8000/live/7815.m3u8
+#EXTINF:-1 group-title="Arabic",Al Hayat TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",Al Hiwar TV (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",Al Horreya TV (1080p)
+#EXTVLCOPT:network-caching=1000
+http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",Al-Sahat TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
+#EXTINF:-1 group-title="Arabic",Al-Souriya TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
+#EXTINF:-1 group-title="Arabic",Alhaqeqa Aldawlia (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://ghaasiflu.online/alhqeqa/index.m3u8
+#EXTINF:-1 group-title="Arabic",Almahriah TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://starmenajo.com/hls/almahriah/index.m3u8
+#EXTINF:-1 group-title="Arabic",Alzarga TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
+#EXTINF:-1 group-title="Arabic",Arabica TV (720p)
+#EXTVLCOPT:network-caching=1000
+http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",Asil TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://live.asil.tv/asiltv/index.m3u8
+#EXTINF:-1 group-title="Arabic",Dabanga TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://hls.dabangasudan.org/hls/stream.m3u8
+#EXTINF:-1 group-title="Arabic" tvg-id="JeddahRadio.sa@SD" tvg-logo="https://aloula.faulio.com/storage/mediagallery/bd/f5/fullhd_527bf54a5adb56ac17f572ac2cd0801304db3baf.png",Jeddah Radio (1080p)
+https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8
+#EXTINF:-1 group-title="Arabic",Habib TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://ncdn.telewebion.ir/habib/live/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",Moj TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://mojhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Arabic",Palestine Edu (1080p)
+#EXTVLCOPT:network-caching=1000
+https://pbc.furrera.ps/PalestineEDU/index.m3u8
+#EXTINF:-1 group-title="Arabic",Palestine Satellite Channel (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://pbc.furrera.ps/palestinehd/index.m3u8
+#EXTINF:-1 group-title="Arabic",RASD TV (1080i)
+#EXTVLCOPT:network-caching=1000
+https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8
+#EXTINF:-1 group-title="Arabic",Safeer TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",Sahara 24 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.saharamedias.net:3317/live/shara24live.m3u8
+#EXTINF:-1 group-title="Arabic",Seraj TV (1080i)
+#EXTVLCOPT:http-referrer=https://www.alaqsanet.news/
+#EXTVLCOPT:network-caching=1000
+https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8
+#EXTINF:-1 group-title="Arabic",Wasat TV (1080p)
+#EXTVLCOPT:http-referrer=https://alwasat.ly/
+#EXTVLCOPT:network-caching=1000
+https://alwasattv.hibridcdn.net/alwasattv/alwasat_abr/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",Watar TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+http://htvint.mada.ps:8889/orient/index.m3u8
+#EXTINF:-1 group-title="Arabic",Yemen Today TV (480p)
+#EXTVLCOPT:network-caching=1000
+https://video.yementdy.tv/hls/yementoday.m3u8
+#EXTINF:-1 group-title="Arabic",Zarin TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://fl1002.bozztv.com/gf-zarintv/index.m3u8
+#EXTINF:-1 group-title="Arabic",Close-Up China (1080p)
+#EXTVLCOPT:network-caching=1000
+https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
+#EXTINF:-1 group-title="Arabic",CNA (Algeria) (360p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live.creacast.com/cna/stream/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",Mission Asia (1080p)
+#EXTVLCOPT:network-caching=1000
+https://livecdn.live247stream.com/missionasia/tv/playlist.m3u8
+#EXTINF:-1 group-title="Arabic",Zagros TV (Iraq) (1080p)
+#EXTVLCOPT:network-caching=1000
+https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
+#EXTINF:30 group-title="Arabic",ATVSat (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8
 #EXTINF:-1 group-title="MBC",MBC 1
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
 #EXTINF:-1 group-title="MBC",MBC 4
@@ -541,6 +649,18 @@ https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/ind
 http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8
 #EXTINF:-1 group-title="MBC",MBC MAX
 http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
+#EXTINF:-1 group-title="MBC",MBC 1 Egypt (1080p)
+#EXTVLCOPT:network-caching=1000
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
+#EXTINF:-1 group-title="MBC",MBC Drama USA (1080p)
+#EXTVLCOPT:network-caching=1000
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
+#EXTINF:-1 group-title="MBC",MBC Iraq (1080p)
+#EXTVLCOPT:network-caching=1000
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
+#EXTINF:-1 group-title="MBC",MBC Masr USA (1080p)
+#EXTVLCOPT:network-caching=1000
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8
 #EXTINF:-1 group-title="OSN",OSN Yahala
 http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
 #EXTINF:-1 group-title="OSN",OSN Yahala Bil Arabi
@@ -565,23 +685,23 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
 #EXTINF:-1 group-title="OSN" tvg-id="OSNShowcaseClassics.ae@SD" tvg-logo="https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png",OSN Showcase Classics (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
-#EXTINF:-1 group-title="beIN English (Arabic Subtitles)" tvg-id="beIN4K.qa@UHD" tvg-logo="https://i.imgur.com/TTxh9tZ.png",beIN 4K (2160p)
+#EXTINF:-1 group-title="beIN" tvg-id="beIN4K.qa@UHD" tvg-logo="https://i.imgur.com/TTxh9tZ.png",beIN 4K (2160p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
-#EXTINF:-1 group-title="beIN English (Arabic Subtitles)" tvg-id="beINMovies1Premiere.qa@SD" tvg-logo="https://i.imgur.com/SmAq8yM.png",beIN Movies 1 Premiere (720p)
+#EXTINF:-1 group-title="beIN" tvg-id="beINMovies1Premiere.qa@SD" tvg-logo="https://i.imgur.com/SmAq8yM.png",beIN Movies 1 Premiere (720p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
-#EXTINF:-1 group-title="beIN English (Arabic Subtitles)" tvg-id="beINMovies2Action.qa@SD" tvg-logo="https://i.imgur.com/jMGd93V.png",beIN Movies 2 Action (720p)
+#EXTINF:-1 group-title="beIN" tvg-id="beINMovies2Action.qa@SD" tvg-logo="https://i.imgur.com/jMGd93V.png",beIN Movies 2 Action (720p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
-#EXTINF:-1 group-title="beIN English (Arabic Subtitles)" tvg-id="beINMovies3Drama.qa@SD" tvg-logo="https://i.imgur.com/STmIWSa.png",beIN Movies 3 Drama (720p)
+#EXTINF:-1 group-title="beIN" tvg-id="beINMovies3Drama.qa@SD" tvg-logo="https://i.imgur.com/STmIWSa.png",beIN Movies 3 Drama (720p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
-#EXTINF:-1 group-title="beIN English (Arabic Subtitles)" tvg-id="beINMovies4Family.qa@SD" tvg-logo="https://i.imgur.com/CjFA3mj.png",beIN Movies 4 Family (720p)
+#EXTINF:-1 group-title="beIN" tvg-id="beINMovies4Family.qa@SD" tvg-logo="https://i.imgur.com/CjFA3mj.png",beIN Movies 4 Family (720p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
-#EXTINF:-1 group-title="beIN English (Arabic Subtitles)" tvg-id="beINSeries1.qa@SD" tvg-logo="https://i.imgur.com/nCkbPOD.png",beIN Series 1 (720p)
+#EXTINF:-1 group-title="beIN" tvg-id="beINSeries1.qa@SD" tvg-logo="https://i.imgur.com/nCkbPOD.png",beIN Series 1 (720p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
-#EXTINF:-1 group-title="beIN English (Arabic Subtitles)" tvg-id="beINSeries2.qa@SD" tvg-logo="https://i.imgur.com/c0B8bmf.png",beIN Series 2 (720p)
+#EXTINF:-1 group-title="beIN" tvg-id="beINSeries2.qa@SD" tvg-logo="https://i.imgur.com/c0B8bmf.png",beIN Series 2 (720p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
-#EXTINF:-1 group-title="beIN English (Arabic Subtitles)" tvg-id="beINDrama1.qa@SD" tvg-logo="https://i.imgur.com/d6AGFro.png",beIN Drama 1 (720p)
+#EXTINF:-1 group-title="beIN" tvg-id="beINDrama1.qa@SD" tvg-logo="https://i.imgur.com/d6AGFro.png",beIN Drama 1 (720p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
-#EXTINF:-1 group-title="beIN English (Arabic Subtitles)" tvg-id="beINGourmet.qa@SD" tvg-logo="https://i.imgur.com/Iqvl7GS.png",beIN Gourmet (720p)
+#EXTINF:-1 group-title="beIN" tvg-id="beINGourmet.qa@SD" tvg-logo="https://i.imgur.com/Iqvl7GS.png",beIN Gourmet (720p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-id="beINSports.qa@MENA" tvg-logo="https://i.imgur.com/RLrMBlm.png",beIN Sports (720p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
@@ -647,8 +767,6 @@ http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-id="AlkassSix.qa@SD" tvg-logo="https://i.imgur.com/CrPSPSC.png",Alkass Six (1080p)
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
-#EXTINF:-1 group-title="Sports" tvg-id="30AGolfKingdom.us@SD" tvg-logo="https://i.imgur.com/Lv53nh4.png",30A Golf Kingdom (720p)
-https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 group-title="Sports" tvg-id="AlkassSeven.qa@SD" tvg-logo="https://i.imgur.com/3eyHP3S.png",Alkass Seven (1080p)
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-id="AlkassEight.qa@SD" tvg-logo="https://i.imgur.com/ADQkn9l.png",Alkass Eight (1080p)
@@ -663,6 +781,25 @@ http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-id="AlkassSHOOF3.qa@SD" tvg-logo="https://shoof.alkass.net/assets/images/shoof3.png",Alkass SHOOF 3 (1080p)
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
+#EXTINF:-1 group-title="Sports" tvg-id="Arryadia.ma@SD" tvg-logo="https://i.imgur.com/XjzK3gZ.png",Arryadia (720p)
+http://149.100.11.252:8000/play/a065/index.m3u8
+#EXTINF:-1 group-title="Sports" tvg-id="BahrainSports1.bh@SD" tvg-logo="https://i.imgur.com/fBpLsbC.png",Bahrain Sports 1 (720p) [Not 24/7]
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+#EXTINF:-1 group-title="Sports",Jordan Sport (1080p)
+#EXTVLCOPT:network-caching=1000
+https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
+#EXTINF:-1 group-title="Sports",KTV Sport (1080p)
+#EXTVLCOPT:network-caching=1000
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8
+#EXTINF:-1 group-title="Sports" tvg-id="BahrainSports2.bh@SD" tvg-logo="https://i.imgur.com/ZkuZmIo.png",Bahrain Sports 2 (720p) [Not 24/7]
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+#EXTINF:-1 group-title="Sports" tvg-id="OmanSportsTV.om@SD" tvg-logo="https://i.imgur.com/1omi7p8.png",Oman Sports TV (1080p) [Not 24/7]
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
+#EXTINF:-1 group-title="Sports",KTV Sport Plus (1080p)
+#EXTVLCOPT:network-caching=1000
+https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b3500000_t64NzIwcA==.m3u8
+#EXTINF:-1 group-title="Sports" tvg-id="30AGolfKingdom.us@SD" tvg-logo="https://i.imgur.com/Lv53nh4.png",30A Golf Kingdom (720p)
+https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 group-title="Sports" tvg-id="ACCNetwork.us@SD" tvg-logo="https://i.imgur.com/TpCkbkT.png",ACC Network (1080p)
 http://23.237.104.106:8080/USA_ACCN/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-id="ACLCornholeTV.us@SD" tvg-logo="https://i.imgur.com/lBIq2ZD.png",ACL Cornhole TV (1080p)
@@ -807,7 +944,7 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951469/hls/playlist.m3u8?ads.xumo_c
 https://jmp2.uk/stvp-FR2000005YM
 #EXTINF:-1 group-title="Sports" tvg-id="KozoomTV.fr@SD" tvg-logo="https://i.imgur.com/M1Ee79b.png",Kozoom TV (1080p)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
-#EXTINF:-1 group-title="Sports" tvg-id="LEquipe.fr@SD" tvg-logo="https://i.imgur.com/t35zhM9.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",L'Equipe (1080p)
+#EXTINF:-1 group-title="Sports" tvg-id="LEquipe.fr@SD" tvg-logo="https://i.imgur.com/t35zhM9.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",L'Equipe (1080p),#EXTINF:-1 group-title="Sports" tvg-id="LEquipe.fr@SD" tvg-logo="https://i.imgur.com/t35zhM9.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",L'Equipe (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
 https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
 #EXTINF:-1 group-title="Sports" tvg-id="LacrosseTV.us@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj",Lacrosse TV (720p)
@@ -1080,6 +1217,48 @@ http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
 #EXTINF:0 group-title="Sports",Your Sports News
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-GB2000016YM
+#EXTINF:-1 group-title="Sports",Eurosport 1 UK (720p)
+#EXTVLCOPT:network-caching=1000
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Sports",Eurosport 2 UK (540p)
+#EXTVLCOPT:network-caching=1000
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Sports",Red Bull TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
+#EXTINF:-1 group-title="Sports",Red Bull TV UK (1080p)
+#EXTVLCOPT:network-caching=1000
+https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-WHALETVPLUS/932/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="Sports",Red Bull TV AU (1080p)
+#EXTVLCOPT:network-caching=1000
+https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="Sports",Tennis Channel 2 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
+#EXTINF:-1 group-title="Sports",EDGEsport
+#EXTVLCOPT:network-caching=1000
+https://tinyurl.com/EDGSASIA
+#EXTINF:-1 group-title="Sports",FightBox (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+#EXTVLCOPT:network-caching=1000
+https://webtvstream.bhtelecom.ba/fightbox.m3u8
+#EXTINF:-1 group-title="Sports",MMA-TV.com (1080p)
+#EXTVLCOPT:network-caching=1000
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
+#EXTINF:-1 group-title="Sports",Hard Knocks Fighting Championship (720p)
+#EXTVLCOPT:network-caching=1000
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
+#EXTINF:-1 group-title="Sports",Strongman UK (720p)
+#EXTVLCOPT:network-caching=1000
+https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="Sports",World Poker Tour UK (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8
+#EXTINF:-1 group-title="Sports",The Cowboy Channel Canada (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
+#EXTINF:-1 group-title="Sports" tvg-id="AlIraqiaSport.iq@SD" tvg-logo="https://i.imgur.com/DrrlxTO.png",Al Iraqia Sport (720p)
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1 group-title="General English" tvg-id="BBCOne.uk@London" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png",BBC One (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="General English" tvg-id="BBCTwo.uk@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png",BBC Two HD (720p)
@@ -1262,14 +1441,10 @@ https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/costamesa/G0075_002/playlist.m3u8
 http://45.70.201.81:8000/play/a014/index.m3u8
 #EXTINF:-1 group-title="General English" tvg-id="DBSTV.lc@SD" tvg-logo="https://i.ibb.co/JW1n9Fs/Screenshot-20230804-135924.jpg",DBS TV
 https://stream.dbstvstlucia.com/hls/dbstv_main.m3u8
-#EXTINF:-1 group-title="General English" tvg-id="DeenTV.uk@SD" tvg-logo="https://i.imgur.com/Zp62Nbd.png",Deen TV (576p)
-https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
 #EXTINF:-1 group-title="General English",DerryTV 17 (720p)
 https://livestream.telvue.com/derrynh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 group-title="General English" tvg-id="DiyaTV.us@SD" tvg-logo="https://i.imgur.com/1fC7tqH.png",Diya TV (1080p)
 https://stream.diyatvinc.com/diya.m3u8
-#EXTINF:-1 group-title="General English" tvg-id="DondeDieuTV.ng@SD" tvg-logo="https://fan-club-cine.dondedieu.live/assets/logo-tsA66aHQ.jpg",Don de Dieu TV (1080p)
-https://live.aloreisdigilab.com/master.m3u8
 #EXTINF:-1 group-title="General English" tvg-id="DunaWorld.hu@HD" tvg-logo="https://i.imgur.com/uOBQJZS.png",Duna World HD (1080p)
 http://edge02.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
 #EXTINF:-1 group-title="General English" tvg-id="FairgroundAICreatorTV.us@SD" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792454211883.png",Fairground AI Creator TV (1080p)
@@ -1424,6 +1599,36 @@ https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8
 https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="General English" tvg-id="WhitePlainsCommunityMedia.us@SD" tvg-logo="https://i.imgur.com/XGQfBbW.png",White Plains Community Media (360p)
 https://stream.swagit.com/live-edge/whiteplainsny/smil:std-4x3-1-b/playlist.m3u8
+#EXTINF:-1 group-title="General English",BBC Three (1080p)
+#EXTVLCOPT:network-caching=1000
+http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8
+#EXTINF:-1 group-title="General English",Channel 4 (United Kingdom) (1080p)
+#EXTVLCOPT:network-caching=1000
+http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
+#EXTINF:-1 group-title="General English",Channel 5 (United Kingdom) (1080p)
+#EXTVLCOPT:network-caching=1000
+http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
+#EXTINF:-1 group-title="General English",E4 (1080p)
+#EXTVLCOPT:network-caching=1000
+http://85.237.89.70:9590/uk-s/E4/index.m3u8
+#EXTINF:-1 group-title="General English",ITV1 (1080p)
+#EXTVLCOPT:network-caching=1000
+http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
+#EXTINF:-1 group-title="General English",ITV2 (1080p)
+#EXTVLCOPT:network-caching=1000
+http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
+#EXTINF:-1 group-title="General English",U&Dave (1080p)
+#EXTVLCOPT:network-caching=1000
+http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
+#EXTINF:-1 group-title="General English",U&Eden (1080p)
+#EXTVLCOPT:network-caching=1000
+http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
+#EXTINF:-1 group-title="General English",ABC Australia
+#EXTVLCOPT:network-caching=1000
+https://tinyurl.com/ABCAPAC
+#EXTINF:-1 group-title="General English",ABC Entertains (720p)
+#EXTVLCOPT:network-caching=1000
+https://c.mjh.nz/abc-me.m3u8
 #EXTINF:60 group-title="Entertainment English",&TV
 https://84a85b7c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX0FuZFRWX0hMUw/playlist.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_categories=IAB1&ads.content_genre=drama%2Cromance%2Centertainment&ads.content_livestream=0&ads.device_lmt=1&ads.device_make=&ads.device_model=&ads.device_type=web&ads.device_year=&ads.env=prod&ads.extra_eids=&ads.gam_correlator=&ads.gdpr_consent=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=162.158.33.250&ads.market=uk&ads.network_name=RakutenTV&ads.nonce=&ads.os_language=&ads.placement=1&ads.player_height=&ads.player_width=&ads.pod_type=playerpage_midroll&ads.ppid=&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=tv-eng_uk&ads.rtv_content_id=6733&ads.rtv_content_language=en&ads.rtvid=271858&ads.streaming_id=3ac935d8-4ed2-4244-96ce-2ac9b97eea9a&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&ads.wurl_channel_id=1851
 #EXTINF:60 group-title="Entertainment English",100% Comedy
@@ -2051,9 +2256,6 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99991232/hls/master.m3u8?includeAsset
 https://dbrb49pjoymg4.cloudfront.net/10001/99951339/hls/playlist.m3u8?ads.xumo_channelId=99951339&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=FreemantleFamilyFeudClassic&ads.csid=xumo_[PLATFORM]_FreemantleFamilyFeudClassic_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=4081&ads.xumo_contentName=FreemantleFamilyFeudClassic&ads.xumo_providerId=4081&ads.xumo_providerName=FreemantleFamilyFeudClassic&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99951339&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
 #EXTINF:-1 group-title="Entertainment English" tvg-id="FastTV.us@SD" tvg-logo="https://us1-prod-images.disco-api.com/2020/7/13/4f26aaf2-a993-480d-9675-0d501fb8d86f.png?bf=0&f=png&p=true&q=85&w=250",Fast TV (720p)
 https://live-manifest.production-public.tubi.io/live/e7be5ad5-9044-4151-95d4-a9aae10ab0a5/playlist.m3u8
-#EXTINF:0 group-title="Entertainment English",Feliz7Play
-#EXTVLCOPT:network-caching=1000
-https://stream.broadpeak.io/828752f77ada1b8b6b499733efac19f1/channels/6315ccf10662341fb0415492/master.m3u8?app_name=Whale+TV%2B&app_store=Browser&ic=IAB1&url=&channel_name=Feliz7Play&content_id=&content_genre=Movies+and+Series&content_title=&content_series=&content_season=&content_episode=&language=&dur=&rating=12%2B&content_producer_name=MyCastTV_MyCastTV_Feliz7Play&content_categories=IAB1%2CIAB1-5&content_custom_3_param=&device_make=&tv_vendor=&brand_name=&device_model=&tv_model=&gdpr=1&gdpr_consent=&did=&dnt=&lmt=&coppa=0&us_privacy=1YNN&cb=&h=&w=&content_livestream=1&tag_id=106492&wtv_channel_id=0057&tv_language=&placement=1&ap=1&mute=0&skip=0&gender=F%2CM&age=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44&sid=&ssai_vendor=MyCastTV&min_dur=5&max_dur=30&ads.gdpr=0
 #EXTINF:0 group-title="Entertainment English",Festive Hub
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-GBBC400000345
@@ -3211,7 +3413,7 @@ https://amg00136-wbd-amg00136c71-firetv-us-10344.playouts.now.amagi.tv/playlist.
 https://streams2.sofast.tv/ptnr-whaletv/title-Unchained_TV_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/303f4d4f-f8a6-4209-b801-e6ad39904e13/master.m3u8?ads.tag_id=138612&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.ic=IAB1&ads.url=&ads.channel_name=UnchainedTV&ads.wtv_channel_id=0553&ads.content_id=&ads.content_genre=Lifestyle&ads.content_title=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.language=&ads.content_len=&ads.rating=12%2B&ads.content_producer_name=SoFast_SoFast_UnchainedTV&ads.content_categories=IAB10-3%2CIAB3-8%2CIAB7&ads.content_custom_1_param=SoFast&ads.content_custom_2_param=F%2CM&ads.content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.tv_language=&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.device_model=&ads.tv_model=&ads.gdpr=0&ads.gdpr_consent=&ads.did=ca437c58-2309-4279-b461-170d9d0550bd&ads.dnt=0&ads.lmt=&ads.coppa=0&ads.us_privacy=1YNN&ads.min_dur=5&ads.max_dur=30&ads.sid=ca437c58-2309-4279-b461-170d9d0550bd&ads.h=&ads.w=&ads.placement=1&ads.ap=1&ads.mute=0&ads.skip=0
 #EXTINF:-1 group-title="Entertainment English" tvg-id="UndercoverBossGlobal.us@UK" tvg-logo="https://i.imgur.com/O9lwu23.png",Undercover Boss Global (720p)
 https://all3media-international-undercoverboss-1-au.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Entertainment English",Unidentified Channel 375
+#EXTINF:-1 group-title="Entertainment English",MBC2
 http://185.9.2.18/chid_375/index.m3u8
 #EXTINF:0 group-title="Entertainment English",Universal Monsters
 #EXTVLCOPT:network-caching=1000
@@ -3355,6 +3557,63 @@ https://jmp2.uk/plu-692edcff77f0147d69f19498.m3u8
 https://jmp2.uk/plu-64f8a0c230ab3300084369b8.m3u8
 #EXTINF:-1 group-title="Entertainment English",DATING MTV-2
 https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8
+#EXTINF:-1 group-title="Entertainment English",Hallmark Channel (1080p)
+#EXTVLCOPT:network-caching=1000
+http://23.237.104.27:8080/USA_HALLMARK/index.m3u8
+#EXTINF:-1 group-title="Entertainment English",AXN Asia (720p)
+#EXTVLCOPT:network-caching=1000
+https://live.msnetworks.net/axn/master.m3u8
+#EXTINF:-1 group-title="Entertainment English",HBO Asia (720p)
+#EXTVLCOPT:network-caching=1000
+http://antm.dynu.net:14285/rtp/232.84.1.19:8088
+#EXTINF:-1 group-title="Entertainment English",Chappelle's Show
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-65e9783b0d456100082d9e05.m3u8
+#EXTINF:-1 group-title="Entertainment English",Key & Peele
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-65cba798d77d450008d056e5.m3u8
+#EXTINF:-1 group-title="Entertainment English",Comedy Central (United States) CA
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8
+#EXTINF:-1 group-title="Entertainment English",America's Next Top Model CA
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-68679fc6bb46d0bdd38ac9a4.m3u8
+#EXTINF:-1 group-title="Entertainment English",Bar Rescue CA
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-655f2ee6c0fc88000877d26c.m3u8
+#EXTINF:-1 group-title="Entertainment English",The Challenge CA
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-64f8a22a3efb510008245df0.m3u8
+#EXTINF:-1 group-title="Entertainment English",Ink Master CA
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-655f2d713944b60008bc7e90.m3u8
+#EXTINF:-1 group-title="Entertainment English",Dog the Bounty Hunter (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6540fee72cf13100085d5a18.m3u8
+#EXTINF:-1 group-title="Entertainment English",Dallas Cowboys Cheerleaders
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-64e7715c4c5ed800081230e4.m3u8
+#EXTINF:-1 group-title="Entertainment English",FailArmy UK (720p)
+#EXTVLCOPT:network-caching=1000
+https://failarmy-international-gb.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="Entertainment English",Judge Nosey (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00514-noseybaxterllc-realnosey-cineverse-tqbpv.amagi.tv/playlist/amg00514-noseybaxterllc-realnosey-cineverse/playlist.m3u8
+#EXTINF:-1 group-title="Entertainment English",Pluto TV Sci-Fi CA
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-66166cb1307fa30008f275e7.m3u8
+#EXTINF:-1 group-title="Entertainment English",Pluto TV True Crime CA
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-62e9289f8d467f0007fbc701.m3u8
+#EXTINF:-1 group-title="Entertainment English",Pluto TV Westerns CA
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-62bdacc96a3751000811842d.m3u8
+#EXTINF:-1 group-title="Entertainment English",The Retro Channel (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
+#EXTINF:-1 group-title="Entertainment English",Timeless TV
+#EXTVLCOPT:network-caching=1000
+https://timelesstv1.b-cdn.net/hls/TimelessTV.m3u8
 #EXTINF:-1 group-title="Movies English" tvg-id="00sReplay.us@SD" tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png",00s Replay
 https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
 #EXTINF:-1 group-title="Movies English" tvg-id="30ATVClassicMovies.us@SD",30A TV Classic Movies (720p)
@@ -3388,7 +3647,7 @@ https://2967edc6.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheH
 https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Movies English" tvg-id="AmericanHorrors.us@SD" tvg-logo="https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png",American Horrors (480p)
 http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
-#EXTINF:-1 group-title="Movies English" tvg-id="AneflixLive.us@HD" tvg-logo="https://cdn.pixabay.com/photo/2021/06/26/18/11/live-6366830_960_720.png" http-referrer="https://vaughn.live/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36",Aneflix Live (720p)
+#EXTINF:-1 group-title="Movies English" tvg-id="AneflixLive.us@HD" tvg-logo="https://cdn.pixabay.com/photo/2021/06/26/18/11/live-6366830_960_720.png" http-referrer="https://vaughn.live/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36",Aneflix Live (720p),#EXTINF:-1 group-title="Movies English" tvg-id="AneflixLive.us@HD" tvg-logo="https://cdn.pixabay.com/photo/2021/06/26/18/11/live-6366830_960_720.png" http-referrer="https://vaughn.live/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36",Aneflix Live (720p)
 #EXTVLCOPT:http-referrer=https://vaughn.live/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36
 https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
@@ -3397,7 +3656,7 @@ https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
 https://jmp2.uk/stvp-ATAJ0500454A
 #EXTINF:-1 group-title="Movies English" tvg-id="AVIRewind.us@SD" tvg-logo="https://zplay.cl/LogosV2/AVIREWINDS_NEW.png",AVI Rewind (1080p)
 http://45.70.201.81:8000/play/a010/index.m3u8
-#EXTINF:-1 group-title="Movies English" tvg-id="AXNCrime.us@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8c/AXN_Crime_%282026%29.svg/revision/latest?cb=20261217110017" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",AXN Crime
+#EXTINF:-1 group-title="Movies English" tvg-id="AXNCrime.us@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8c/AXN_Crime_%282026%29.svg/revision/latest?cb=20261217110017" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",AXN Crime,#EXTINF:-1 group-title="Movies English" tvg-id="AXNCrime.us@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8c/AXN_Crime_%282026%29.svg/revision/latest?cb=20261217110017" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",AXN Crime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/viasat_film/index.m3u8
 #EXTINF:-1 group-title="Movies English" tvg-id="BattlestarGalactica.us@SD" tvg-logo="https://images.pluto.tv/channels/69d7ebff029c431826bd328e/colorLogoPNG_1776982986391.png",Battlestar Galactica
@@ -3812,7 +4071,7 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99991621/hls/master.m3u8?ads.xumo_cha
 #EXTINF:0 group-title="Movies English",Universal Westerns
 #EXTVLCOPT:network-caching=1000
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951255/hls/master.m3u8?ads.xumo_channelId=99951255&ads.asnw=169843&ads.afid=380752734&ads.sfid=19301248&ads.csid=xumo_[PLATFORM]_NBCUUniversalWesterns_ssai_cro&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads._fw_did=[IFA]&ads._fw_vcid2=512116:[IFA]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_genre=Western,EW,Entertainment,GV,Drama,GD&ads._fw_content_language=[content_language]&ads._fw_content_rating=[content_rating]&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads._fw_deviceType=3-Connected_TV&ads.appVersion=[APP_VERSION]&ads.appName=XumoPlay&ads.xumo_contentId=3947&ads.xumo_contentName=NBCUUniversalWesterns&ads.xumo_providerId=3947&ads.xumo_providerName=NBCUUniversalWesterns&ads.channelId=99951255&ads._fw_ifa_type=[IFA_TYPE]
-#EXTINF:-1 group-title="Movies English" tvg-id="WarnerTVAsia.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/WarnerTV_2021.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",Warner TV Asia (720p)
+#EXTINF:-1 group-title="Movies English" tvg-id="WarnerTVAsia.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/WarnerTV_2021.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",Warner TV Asia (720p),#EXTINF:-1 group-title="Movies English" tvg-id="WarnerTVAsia.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/WarnerTV_2021.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",Warner TV Asia (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
 #EXTINF:-1 group-title="Movies English" tvg-id="WatchitScream.us@SD" tvg-logo="https://i.imgur.com/bz3Caum.png",Watch it Scream! (720p)
@@ -3859,6 +4118,62 @@ https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
 https://jmp2.uk/plu-69a9ae4d3bd16a4ed04240d7.m3u8
 #EXTINF:-1 group-title="Movies English",HALLMARK MYSTERY
 http://41.205.93.154/HALLMARK/index.m3u8
+#EXTINF:-1 group-title="Movies English",Film4 (United Kingdom) (576p)
+#EXTVLCOPT:http-referrer=https://olsp.live.dash.c4assets.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd
+#EXTINF:-1 group-title="Movies English",MovieSphere UK (1080p)
+#EXTVLCOPT:network-caching=1000
+https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Movies English",MovieSphere AU (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8
+#EXTINF:-1 group-title="Movies English",Magnificent Movies Network
+#EXTVLCOPT:network-caching=1000
+https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8
+#EXTINF:-1 group-title="Movies English",FreeTV Movies 10 Stars
+#EXTVLCOPT:network-caching=1000
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Movies English",FreeTV Movies Family
+#EXTVLCOPT:network-caching=1000
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Movies English",FreeTV Movies Feel Good
+#EXTVLCOPT:network-caching=1000
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Movies English",Showtime Family Zone (720p)
+#EXTVLCOPT:network-caching=1000
+http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
+#EXTINF:-1 group-title="Movies English",Universal Premiere (1080i)
+#EXTVLCOPT:network-caching=1000
+http://45.130.161.15:8000/play/a03f/index.m3u8
+#EXTINF:-1 group-title="Movies English",Star Trek Movies
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6400c2a6cb41a40008dbe5bc.m3u8
+#EXTINF:-1 group-title="Movies English",TVS Classic Movies (288p)
+#EXTVLCOPT:network-caching=1000
+https://rpn.bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8
+#EXTINF:-1 group-title="Movies English",TVS Nostalgia Movies (480p)
+#EXTVLCOPT:network-caching=1000
+https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/index.m3u8
+#EXTINF:-1 group-title="Movies English",TVS Western Movie (270p)
+#EXTVLCOPT:network-caching=1000
+https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
+#EXTINF:-1 group-title="Movies English",Whiplash (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn.whiplash.cc/whiplash/index.m3u8
+#EXTINF:-1 group-title="Movies English",Whiplash II (480p)
+#EXTVLCOPT:network-caching=1000
+https://cdn.whiplash.cc/whiplash-2/index.m3u8
+#EXTINF:-1 group-title="Movies English",Cinevault 80s (540p)
+#EXTVLCOPT:network-caching=1000
+https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="Movies English",Cinemax Asia (720p)
+#EXTVLCOPT:network-caching=1000
+https://tinyurl.com/44efw2rx
+#EXTINF:-1 group-title="Movies English",NonStop Kung Fu
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8
 #EXTINF:0 group-title="Series English",Panorama Drama
 #EXTVLCOPT:network-caching=1000
 https://d25zvqgcnrbhi2.cloudfront.net/v1/master/5bb30b269f83d6c44f720981f63d8cdf6d94b837/prod-mondoglobo-whaletvplus-channel/mcnc_cdn/PANORAMA_DRAMA_ENCODED_SCTE/playlist.m3u8?ads.ss_router_id=153037&ads.w=&ads.h=&ads.coppa=0&ads.us_privacy=1YNN&ads.gdpr_consent=&ads.gdpr=0&ads.lmt=&ads.dnt=0&ads.ap=1&ads.mute=0&ads.skip=0&ads.prodq=1&ads.placement=1&ads.ad_pos=7&ads.content_livestream=&ads.rating=12%2B&ads.ua=&ads.tv_language=&ads.language=&ads.did=00da2770-ff67-426a-8333-03f15d124260&ads.tv_model=&ads.url=&ads.cb=1776824314&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.channel_name=Panorama+Drama&ads.wtv_channel_id=0580&ads.ic=IAB1&ads.content_genre=Featured+MENA&ads.content_id=&ads.content_title=&ads.vid=&ads.sid=00da2770-ff67-426a-8333-03f15d124260&ads.device_model=&ads.inv_partner_domain=whaletvplus.com&ads.network_name=CGTN&ads.content_producer_name=MondoGlobo_MondoGlobo_PanoramaDrama&ads.content_categories=IAB19-29%2CIAB1-5%2CIAB1-7&ads.content_len=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.content_custom_1_param=WhaleTVPlus-CGTN&ads.content_custom_2_param=F%2CM&ads.content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.min_dur=5&ads.max_dur=30
@@ -4217,6 +4532,63 @@ https://jmp2.uk/plu-60817936fd2d70000763d2b2.m3u8
 #EXTINF:0 group-title="Series English",Xena Warrior Princess
 #EXTVLCOPT:network-caching=1000
 https://d1rqgw5gocwo9i.cloudfront.net/10009/99951412/hls/master.m3u8?ads.xumo_channelId=99951412&ads.asnw=169843&ads.afid=438810158&ads.sfid=23712979&ads.caid=xenawarriorprincess_linear&ads.csid=xumo_[PLATFORM]_NBCUXenaWarriorPrincess_ssai_cro&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads._fw_did=[IFA]&ads._fw_vcid2=512116:[IFA]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_genre=Action,Drama,GD,GV,Entertainment&ads._fw_content_language=[content_language]&ads._fw_content_rating=[content_rating]&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads._fw_deviceType=3-Connected_TV&ads.appVersion=[APP_VERSION]&ads.appName=XumoPlay&ads.xumo_contentId=4226&ads.xumo_contentName=NBCUXenaWarriorPrincess&ads.xumo_providerId=4226&ads.xumo_providerName=NBCUXenaWarriorPrincess&ads.channelId=99951412&ads._fw_ifa_type=[IFA_TYPE]
+#EXTINF:-1 group-title="Series English",BBC Drama US (1080p)
+#EXTVLCOPT:network-caching=1000
+https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="Series English",Bonanza CA
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8
+#EXTINF:-1 group-title="Series English",Cagney & Lacey
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8
+#EXTINF:-1 group-title="Series English",Everybody Hates Chris
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-697b5be36dc3c71eb14d728a.m3u8
+#EXTINF:-1 group-title="Series English",Happy Days CA
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-62e917b5e354cf0007b97a67.m3u8
+#EXTINF:-1 group-title="Series English",Hogan's Heroes
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-68939e206727ec919bb39061.m3u8
+#EXTINF:-1 group-title="Series English",House of Lies
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-693ae6bf0ddf7d2a40b7fd35.m3u8
+#EXTINF:-1 group-title="Series English",Man with a Plan
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6825efbb9eed174f7ffbe5b0.m3u8
+#EXTINF:-1 group-title="Series English",Mission Impossible CA
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-62ea43aa0c43540007f2db96.m3u8
+#EXTINF:-1 group-title="Series English",NCIS CA
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-62f4f5de1c100100075665ef.m3u8
+#EXTINF:-1 group-title="Series English",NCIS: Los Angeles
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-66a106c8a79dea0008aa5ef3.m3u8
+#EXTINF:-1 group-title="Series English",Perry Mason CA
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-63e20bd160bc8f0008b4c949.m3u8
+#EXTINF:-1 group-title="Series English",Rawhide CA
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-65660223635c3c00086c2578.m3u8
+#EXTINF:-1 group-title="Series English",Reno 911
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-65e9781a2873090008b48d8a.m3u8
+#EXTINF:-1 group-title="Series English",Scorpion
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-63a1c9c2847a090007f248da.m3u8
+#EXTINF:-1 group-title="Series English",Three's Company
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5ef3977e5d773400077de284.m3u8
+#EXTINF:-1 group-title="Series English",The Twilight Zone
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6512d6c92ce8e40008bd5c81.m3u8
+#EXTINF:-1 group-title="Series English",Unsolved Mysteries UK
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5bd05b4694d45d266bc951f2.m3u8
+#EXTINF:-1 group-title="Series English",Wildfire
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-62beb0de371e6c000775930c.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="WildEarth.za@SD" tvg-logo="https://i.imgur.com/Vhv5gjN.png",WildEarth (1080p)
 https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
 #EXTINF:0 group-title="Documentary",Wild Planet
@@ -4240,6 +4612,9 @@ https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg0079
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="AnimalPlanetEurope.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",Animal Planet Europe (540p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+#EXTINF:-1 group-title="Documentary",Discovery Channel Middle East & Africa (720p)
+#EXTVLCOPT:network-caching=1000
+http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="PlutoTVAnimals.de@GB" tvg-logo="https://images.pluto.tv/channels/5d767ae7b456c8cf265ce922/colorLogoPNG.png",Pluto TV Animals GB
 https://jmp2.uk/plu-5ddf8ea0d000120009bcad83.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="PlutoTVAnimaux.de@FR" tvg-logo="https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoPNG.png",Pluto TV Animaux
@@ -4267,6 +4642,9 @@ https://jmp2.uk/plu-5be1c3f9851dd5632e2c91b2.m3u8
 https://dbrb49pjoymg4.cloudfront.net/10001/99991197/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991197&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=NatureVision&ads.csid=xumo_[PLATFORM]_NatureVision_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=[CONTENT_IMDB_GENRE]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=[content_genre]&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=133&ads.xumo_contentName=NatureVision&ads.xumo_providerId=133&ads.xumo_providerName=NatureVision&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99991197&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
 #EXTINF:-1 group-title="Documentary" tvg-id="NatureTime.ca@AU" tvg-logo="https://i.imgur.com/72JmyjM.png",NatureTime AU (1080p)
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
+#EXTINF:-1 group-title="Documentary",Love The Earth (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
 #EXTINF:0 group-title="Documentary",Love Nature 4K
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-USBA3400003IP
@@ -4288,6 +4666,10 @@ https://jmp2.uk/stvp-CHBC4000006ZD
 #EXTINF:0 group-title="Documentary",Samsung Wild Life
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-USBA3000043LH
+#EXTINF:-1 group-title="Documentary",H2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+#EXTVLCOPT:network-caching=1000
+http://213.91.179.28:8000/play/a03r
 #EXTINF:-1 group-title="Documentary" tvg-id="PlutoTVParanormal.us@US" tvg-logo="https://images.pluto.tv/channels/62e92a58f3e4290007290c96/colorLogoPNG.png",Pluto TV Paranormal
 https://jmp2.uk/plu-5adf96e3e738977e2c31cb04.m3u8
 #EXTINF:0 group-title="Documentary",Discovering China
@@ -4364,6 +4746,8 @@ https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
 https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:0 group-title="Documentary",History Hunters
 https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8?ads_amagi_channel_id=909&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=entertainment%2Chistory&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=162.158.33.250&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=history-hunters_uk&ads_rtv_content_id=5895&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=71bb6909-2f45-4c79-888d-d77e1294cab0&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
+#EXTINF:-1 group-title="Documentary" tvg-id="PlanetePlus.fr@SD" tvg-logo="https://i.imgur.com/RMbMGMg.png",Planete+ (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
 #EXTINF:0 group-title="Documentary",History 365
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-USBD35000428O
@@ -4381,14 +4765,14 @@ https://jmp2.uk/stvp-CA600001C3
 #EXTINF:0 group-title="Documentary",Murdoch Mysteries
 #EXTVLCOPT:network-caching=1000
 https://dbrb49pjoymg4.cloudfront.net/10001/99951452/hls/playlist.m3u8?ads.xumo_channelId=99951452&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=ITVMurdochMysteries&ads.csid=xumo_[PLATFORM]_ITVMurdochMysteries_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=Action,Drama,GD,GV,Entertainment&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=Action,Drama,GD,GV,Entertainment&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=4273&ads.xumo_contentName=ITVMurdochMysteries&ads.xumo_providerId=4273&ads.xumo_providerName=ITVMurdochMysteries&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99951452&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
-#EXTINF:-1 group-title="Documentary" tvg-id="INWILD.nl@SD" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png",INWILD (1080p)
-https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
 #EXTINF:0 group-title="Documentary",306 Historian
 #EXTVLCOPT:network-caching=1000
 https://wurlcineverse.global.transmit.live/hls/6994b486ba0f43fa0d7cf49d/v1/cinedigm_entertainment_corp_historian_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=1908&wurl_name=Historian&coppa=0&uid=[DEVICE_ID]&rdid=[IFA]&ifatype=[IFA_TYPE]&dnt=[LMT]&donotsell=[DNS]&isgdpr=[GDPR]&gdpr=[GDPR_CONSENT]&country=[COUNTRY]&pr=[US_PRIVACY]&appstoreurl=[APP_STOREURL]&bundleid=[APP_BUNDLE]&appname=[APP_NAME]&appversion=[APP_VERSION]&dt=[DEVICE_TYPE]&make=[DEVICE_MAKE]&model=[DEVICE_MODEL]&targetad=[TARGETAD_ALLOWED]&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
 #EXTINF:0 group-title="Documentary",Historia
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-US2600019IC
+#EXTINF:-1 group-title="Documentary" tvg-id="INWILD.nl@SD" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png",INWILD (1080p)
+https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
 #EXTINF:0 group-title="Documentary",The Explorers
 #EXTVLCOPT:network-caching=1000
 https://streams2.sofast.tv/ptnr-whaletv/title-THE_EXPLORERS_SP_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f986f67f-54c3-4ef4-8d52-9413712e528d/manifest.m3u8?ads.tag_id=153047&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.ic=IAB1&ads.url=&ads.channel_name=The+Explorers&ads.wtv_channel_id=0564&ads.content_id=&ads.content_genre=Documentary&ads.content_title=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.language=&ads.content_len=&ads.rating=12%2B&ads.content_producer_name=SoFast_SoFast_TheExplorersES&ads.content_categories=IAB20%2CIAB1&ads.content_custom_1_param=SoFast&ads.content_custom_2_param=F%2CM&ads.content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.tv_language=&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.device_model=&ads.tv_model=&ads.gdpr=0&ads.gdpr_consent=&ads.did=5d0f86a6-7938-4762-bfdb-3108aa8d5430&ads.dnt=0&ads.lmt=&ads.coppa=0&ads.us_privacy=1YNN&ads.min_dur=5&ads.max_dur=30&ads.sid=5d0f86a6-7938-4762-bfdb-3108aa8d5430&ads.h=&ads.w=&ads.placement=1&ads.ap=1&ads.mute=0&ads.skip=0
@@ -4402,6 +4786,9 @@ https://jmp2.uk/stvp-USBB5200028MM
 #EXTINF:0 group-title="Documentary",Mysterious Worlds
 #EXTVLCOPT:network-caching=1000
 https://dbrb49pjoymg4.cloudfront.net/10001/99951398/hls/playlist.m3u8?ads.xumo_channelId=99951398&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=WBDMysteriousWorlds&ads.csid=xumo_[PLATFORM]_WBDMysteriousWorlds_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=[CONTENT_IMDB_GENRE]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=[content_genre]&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=4206&ads.xumo_contentName=WBDMysteriousWorlds&ads.xumo_providerId=4206&ads.xumo_providerName=WBDMysteriousWorlds&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99951398&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
+#EXTINF:-1 group-title="Documentary",DocuBox
+#EXTVLCOPT:network-caching=1000
+https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
 #EXTINF:0 group-title="Documentary",RMC MYSTERE
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-FR300006GF
@@ -4461,6 +4848,12 @@ https://jmp2.uk/stvp-GBBD4100010H1
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_app_bundle=&ads._fw_app_store_url=rakuten.tv&ads._fw_content_category=IAB1&ads._fw_content_genre=crime&ads._fw_content_language=uk&ads._fw_content_rating=tv-14&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_devicetype=3-connected_tv&ads._fw_gdpr=1&ads._fw_gdpr_consent=&ads._fw_is_lat=1&ads._ifa_type=&ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.appName=RakutenTV&ads.app_version=&ads.brand_name=&ads.caid=CrimeSceneSolvers&ads.content_livestream=0&ads.csid=zeus_eu_indigeniuscrimescenesolvers_ssai&ads.extra_eids=&ads.gam_correlator=&ads.google_ad_manager_nonce=&ads.inv_partner_domain=rakuten.tv&ads.network_name=RakutenTV&ads.os_language=&ads.placement=1&ads.prodq=1&ads.rakuten_content_type=live_channels&ads.rakuten_device_type=web&ads.rakuten_device_year=&ads.rakuten_env=prod&ads.rakuten_market=uk&ads.rakuten_pod_type=playerpage_midroll&ads.rakuten_rtv_content_id=5912&ads.rakuten_streaming_id=14bf7b91-bae5-4598-bd1d-b1632d8d8c93&ads.rakuten_user_type=visitor&ads.rtv_channel_name=crime-scene-solvers-uk_uk&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.xumo_channelId=88883084&ads.xumo_channel_id=88883084&ads.xumo_contentId=1101&ads.xumo_contentName=Indigenius&ads.xumo_ifa=&ads.xumo_ifaType=ppid&ads.xumo_providerId=1101&ads.xumo_providerName=crime-scene-solvers-eng-rakutentv&ads.xumo_streamId=88883084
 #EXTINF:-1 group-title="Documentary" tvg-id="DangerTV.us@SD" tvg-logo="https://i.imgur.com/4aTk45R.png",Danger TV (1080p)
 https://wurldangertv.global.transmit.live/hls/6862ae41cebca70ae8b8c068/v1/dangertv/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 group-title="Documentary",RT Documentary (1080p)
+#EXTVLCOPT:network-caching=1000
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
+#EXTINF:-1 group-title="Documentary",InWonder (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8
 #EXTINF:0 group-title="Documentary",Crime Scene TV
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_app_bundle=&ads._fw_app_store_url=rakuten.tv&ads._fw_content_category=IAB1&ads._fw_content_genre=crime&ads._fw_content_language=fr&ads._fw_content_rating=tv-14&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_devicetype=3-connected_tv&ads._fw_gdpr=1&ads._fw_gdpr_consent=&ads._fw_is_lat=1&ads._ifa_type=&ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.appName=RakutenTV&ads.app_version=&ads.brand_name=&ads.caid=IndigeniusFrance&ads.content_livestream=0&ads.csid=zeus_fr_indigeniuscrimescenetv_ssai&ads.extra_eids=&ads.gam_correlator=&ads.google_ad_manager_nonce=&ads.inv_partner_domain=rakuten.tv&ads.network_name=RakutenTV&ads.os_language=&ads.placement=1&ads.prodq=1&ads.rakuten_content_type=live_channels&ads.rakuten_device_type=web&ads.rakuten_device_year=&ads.rakuten_env=prod&ads.rakuten_market=fr&ads.rakuten_pod_type=playerpage_midroll&ads.rakuten_rtv_content_id=6831&ads.rakuten_streaming_id=92ba896d-cd06-4c92-95a5-a5a01299be87&ads.rakuten_user_type=visitor&ads.rtv_channel_name=crime-scene-tv-fra_fr&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.xumo_channelId=88883121&ads.xumo_channel_id=88883121&ads.xumo_contentId=4231&ads.xumo_contentName=IndigeniusFrance&ads.xumo_ifa=&ads.xumo_ifaType=ppid&ads.xumo_providerId=4231&ads.xumo_providerName=crime-scene-tv-fra-rakutentv&ads.xumo_streamId=88883121
 #EXTINF:0 group-title="Documentary",Crime Scenes
@@ -4534,6 +4927,8 @@ https://a-cdn.klowdtv.com/live3/law_720p/playlist.m3u8
 #EXTINF:0 group-title="Documentary",Law & Order
 #EXTVLCOPT:network-caching=1000
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951468/hls/master.m3u8?ads.xumo_channelId=99951468&ads.asnw=169843&ads.afid=444754633&ads.sfid=23912191&ads.csid=xumo_[PLATFORM]_nbculaworder_ssai_cro&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads._fw_did=[IFA]&ads._fw_vcid2=512116:[IFA]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_genre=[content_genre]&ads._fw_content_language=[content_language]&ads._fw_content_rating=[content_rating]&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads._fw_deviceType=3-Connected_TV&ads.appVersion=[APP_VERSION]&ads.appName=xumoplay&ads.xumo_contentId=4303&ads.xumo_contentName=NBCULawOrder&ads.xumo_providerId=4303&ads.xumo_providerName=NBCULawOrder&ads.channelId=99951468&ads._fw_ifa_type=[IFA_TYPE]
+#EXTINF:-1 group-title="Documentary" tvg-id="RLPROTV.cd@SD" tvg-logo="https://i.imgur.com/PIBtCEN.jpeg",RL PRO TV (480p)
+https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8
 #EXTINF:0 group-title="Documentary",Lawless by Lionsgate
 #EXTVLCOPT:network-caching=1000
 https://dbrb49pjoymg4.cloudfront.net/10001/99951410/hls/playlist.m3u8?ads.xumo_channelId=99951410&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=LionsgateLawless&ads.csid=xumo_[PLATFORM]_LionsgateLawless_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=Drama,Crime,GD,Entertainment,GV,SM&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=Drama,Crime,GD,Entertainment,GV,SM&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=4223&ads.xumo_contentName=LionsgateLawless&ads.xumo_providerId=4223&ads.xumo_providerName=LionsgateLawless&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99951410&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
@@ -4585,8 +4980,6 @@ https://dtqutq7lmcchv.cloudfront.net/10001/99991769/hls/master.m3u8?includeAsset
 #EXTINF:0 group-title="Documentary",Paws & Claws
 #EXTVLCOPT:network-caching=1000
 https://amg00136-wbd-amg00136c7-firetv-us-10307.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Documentary" tvg-id="PlanetePlus.fr@SD" tvg-logo="https://i.imgur.com/RMbMGMg.png",Planete+ (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="PlanetePlusAventure.fr@SD" tvg-logo="https://i.imgur.com/h09sbN0.png",Planete+ Aventure (1080p)
 http://edge02.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="PlutoTVAliens.us@BR" tvg-logo="https://images.pluto.tv/channels/6806d65e84f24b70109485fa/colorLogoPNG_1746817107468.png",Pluto TV Aliens
@@ -4631,8 +5024,6 @@ https://aftershock-real-crime-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b6
 #EXTINF:0 group-title="Documentary",Bloodline Detectives
 #EXTVLCOPT:network-caching=1000
 https://d3f4oii5n0oeqi.cloudfront.net/11701/88884587/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88884587&ads.xumo_streamId=88884587&declaredCC1Language=en&ads.caid=FilmRise&ads.csid=tcl2_us_bloodlinedetectives_ssai&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_ifa=%5BIFA%5D&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads.genre=Action%252CAdventure%252CComedy%252CCrime%252CDrama%252CFamily%252CFantasy%252CHorror%252CMystery%252CRomance%252CSci-Fi%252CThriller%252CWar%252CWestern%252CSuperhero&ads._fw_content_category=IAB1-5&ads._fw_content_genre=television&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_coppa=0&ads._fw_is_lat=%5BLMT%5D&ads._fw_us_privacy=%5BUS_PRIVACY%5D&ads._fw_h_x_country=US&ads._fw_player_width=%5BPLAYER_WIDTH%5D&ads._fw_player_height=%5BPLAYER_HEIGHT%5D&ads.xumo_contentId=5&ads.xumo_contentName=FilmRise&ads.xumo_providerId=5&ads.xumo_providerName=FilmRise&ads.xumo_channelName=FilmRise&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D
-#EXTINF:-1 group-title="Documentary" tvg-id="RLPROTV.cd@SD" tvg-logo="https://i.imgur.com/PIBtCEN.jpeg",RL PRO TV (480p)
-https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8
 #EXTINF:0 group-title="Documentary",American Crime Channel
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_app_bundle=&ads._fw_app_store_url=rakuten.tv&ads._fw_content_category=IAB1&ads._fw_content_genre=crime%2Centertainment&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_devicetype=3-connected_tv&ads._fw_gdpr=1&ads._fw_gdpr_consent=&ads._fw_is_lat=1&ads._ifa_type=&ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.appName=RakutenTV&ads.app_version=&ads.brand_name=&ads.caid=Indigenius&ads.content_livestream=0&ads.csid=zeus_uk_americancrimechannel_ssai&ads.extra_eids=&ads.gam_correlator=&ads.google_ad_manager_nonce=&ads.inv_partner_domain=rakuten.tv&ads.network_name=RakutenTV&ads.os_language=&ads.placement=1&ads.prodq=1&ads.rakuten_content_type=live_channels&ads.rakuten_device_type=web&ads.rakuten_device_year=&ads.rakuten_env=prod&ads.rakuten_market=uk&ads.rakuten_pod_type=playerpage_midroll&ads.rakuten_rtv_content_id=7456&ads.rakuten_streaming_id=e6818c10-48a7-4955-91f2-7ac83cb2c037&ads.rakuten_user_type=visitor&ads.rtv_channel_name=american-crime-channel_uk&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.xumo_channelId=88883104&ads.xumo_channel_id=88883104&ads.xumo_contentId=1103&ads.xumo_contentName=Indigenius&ads.xumo_ifa=&ads.xumo_ifaType=ppid&ads.xumo_providerId=1103&ads.xumo_providerName=american-crime-channel-eng-rakutentv&ads.xumo_streamId=88883104
 #EXTINF:-1 group-title="Documentary" tvg-id="SensingMurder.us@UK" tvg-logo="https://i.imgur.com/HYEABSt.png",Sensing Murder
@@ -4690,6 +5081,21 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99991346/hls/master.m3u8?ads.xumo_cha
 #EXTINF:0 group-title="Documentary",Paternity Court
 #EXTVLCOPT:network-caching=1000
 https://linear-1102.frequency.stream/dist/tcltv/1102/hls/master/playlist.m3u8?ads.dnt=DNT&ads.ic=IC&ads.duration=DURATION&ads.app_bundle=APP_BUNDLE&ads.app_name=APP_NAME&ads.app_store_url=APP_STORE_URL&ads.device_id=DID&ads.device_make=DEVICE_MAKE&ads.device_model=DEVICE_MODEL&ads.brand_name=BRAND_NAME&ads.ifa_type=IFA_TYPE&ads.gdpr_consent=GDPR_CONSENT&ads.gdpr=GDPR&ads.us_privacy=US_PRIVACY&ads.coppa=COPPA&ads.lmt=LMT&ads.gpp_sid=GPP_SID&ads.gpp=GPP&ads.csid=CSID
+#EXTINF:-1 group-title="Documentary",Discovery Channel Southeast Asia (720p)
+#EXTVLCOPT:network-caching=1000
+http://antm.dynu.net:14285/rtp/232.84.1.47:8262
+#EXTINF:-1 group-title="Documentary",Smithsonian Channel Selects
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
+#EXTINF:-1 group-title="Documentary",PBS America (576p)
+#EXTVLCOPT:network-caching=1000
+http://185.19.191.2:8090/PBS/index.m3u8
+#EXTINF:-1 group-title="Documentary",PBS KCET
+#EXTVLCOPT:network-caching=1000
+https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8
+#EXTINF:-1 group-title="Documentary",Crime + Investigation Asia (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn09jtedge.indihometv.com/joss/133/crimeinvestigation/index.m3u8
 #EXTINF:-1 group-title="Lifestyle" tvg-id="FashionTVSecrets.fr@HD" tvg-logo="https://i.ibb.co/fVGJyCC8/w512.png",FashionTV Secrets (1080p)
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1
 #EXTINF:-1 group-title="Lifestyle" tvg-id="GlobalFashionChannel.us@SD" tvg-logo="https://i.imgur.com/s4eGYEP.jpg",Global Fashion Channel (1080p)
@@ -4803,7 +5209,7 @@ https://jmp2.uk/plu-633ee9ba83c08f00076b60a6.m3u8
 #EXTINF:0 group-title="Lifestyle",Xumo Free Food TV
 #EXTVLCOPT:network-caching=1000
 https://dbrb49pjoymg4.cloudfront.net/10001/9995117/hls/master.m3u8?ads.xumo_channelId=9995117&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=XumoFreeFoodTV&ads.csid=xumo_[PLATFORM]_xumofreefoodtv_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=[CONTENT_IMDB_GENRE]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=[content_genre]&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=5&ads.xumo_contentName=XumoFreeFoodTV&ads.xumo_providerId=5&ads.xumo_providerName=XumoFreeFoodTV&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=9995117&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
-#EXTINF:-1 group-title="Lifestyle" tvg-id="Foodxp.uk@SD" tvg-logo="https://i.imgur.com/zOWog5j.png" http-referrer="https://bhoomtv.org/" http-user-agent="Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/154.0.0.0 Safari/537.36",Foodxp (1080p)
+#EXTINF:-1 group-title="Lifestyle" tvg-id="Foodxp.uk@SD" tvg-logo="https://i.imgur.com/zOWog5j.png" http-referrer="https://bhoomtv.org/" http-user-agent="Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/154.0.0.0 Safari/537.36",Foodxp (1080p),#EXTINF:-1 group-title="Lifestyle" tvg-id="Foodxp.uk@SD" tvg-logo="https://i.imgur.com/zOWog5j.png" http-referrer="https://bhoomtv.org/" http-user-agent="Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/154.0.0.0 Safari/537.36",Foodxp (1080p)
 #EXTVLCOPT:http-referrer=https://bhoomtv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://techtraveleat.in/stream.m3u8?id=foodxp
@@ -5153,6 +5559,43 @@ https://waypoint-waypointtv-firetv.amagi.tv/playlist.m3u8
 https://amg00136-wbd-amg00136c67-firetv-us-10121.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Lifestyle" tvg-id="WildTV.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Wild_TV_logo_2020.png/960px-Wild_TV_logo_2020.png",Wild TV (1080p)
 https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
+#EXTINF:-1 group-title="Lifestyle",Tastemade UK (1080p)
+#EXTVLCOPT:network-caching=1000
+https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Lifestyle",INTRAVEL (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Lifestyle",wedotv Cars (720p)
+#EXTVLCOPT:network-caching=1000
+https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8
+#EXTINF:-1 group-title="Kids & Family",Ajyal TV (720p)
+#EXTVLCOPT:network-caching=1000
+http://htvajyal.mada.ps:8888/ajyal/index.m3u8
+#EXTINF:-1 group-title="Kids & Family",Amou Yazid TV (576p)
+#EXTVLCOPT:network-caching=1000
+http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+#EXTINF:-1 group-title="Kids & Family",Cartoon Network Arabic
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a056/index.m3u8
+#EXTINF:-1 group-title="Kids & Family",MBC 3 (1080p)
+#EXTVLCOPT:network-caching=1000
+http://185.9.2.18/chid_376/index.m3u8
+#EXTINF:-1 group-title="Kids & Family",MBC 3 USA (1080p)
+#EXTVLCOPT:network-caching=1000
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+#EXTINF:-1 group-title="Kids & Family",Nick Jr. Arabia (1080p)
+#EXTVLCOPT:network-caching=1000
+http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
+#EXTINF:-1 group-title="Kids & Family",Nickelodeon Arabia (1080i)
+#EXTVLCOPT:network-caching=1000
+http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
+#EXTINF:-1 group-title="Kids & Family",Nicktoons Arabia (1080i)
+#EXTVLCOPT:network-caching=1000
+http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
+#EXTINF:-1 group-title="Kids & Family",Spacetoon Arabic (576p)
+#EXTVLCOPT:http-referrer=https://spacetoon.com
+#EXTVLCOPT:network-caching=1000
+https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 #EXTINF:0 group-title="Kids & Family",616 ABC Kids Australia
 #EXTVLCOPT:network-caching=1000
 https://amg00672-amg00672c12-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00672-amg00672c12-amgplt0023/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=ABCAU
@@ -5531,7 +5974,7 @@ https://jmp2.uk/stvp-FRBD4100006OC
 #EXTINF:0 group-title="News",BFM Grands Reportages
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-FR300004J5
-#EXTINF:-1 group-title="News" tvg-id="BFMTechCo.fr@SD" tvg-logo="https://i.imgur.com/FQ0FpXV.png" http-user-agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36",BFM Tech & Co (1080p)
+#EXTINF:-1 group-title="News" tvg-id="BFMTechCo.fr@SD" tvg-logo="https://i.imgur.com/FQ0FpXV.png" http-user-agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36",BFM Tech & Co (1080p),#EXTINF:-1 group-title="News" tvg-id="BFMTechCo.fr@SD" tvg-logo="https://i.imgur.com/FQ0FpXV.png" http-user-agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36",BFM Tech & Co (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE
 #EXTINF:-1 group-title="News",BFM TV (1080p)
@@ -5822,8 +6265,6 @@ https://tv.daabaaru.bj/hls/live.m3u8
 https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8
 #EXTINF:-1 group-title="General French" tvg-id="EdenTV.bj@SD" tvg-logo="https://i.imgur.com/4ClnG0x.png",Eden TV (540p) [Not 24/7]
 https://rtmp.edentv.bj/hls/stream.m3u8
-#EXTINF:-1 group-title="General French" tvg-id="EspoirTV.cd@SD" tvg-logo="https://i.imgur.com/sBsAHqb.jpeg",Espoir TV (720p)
-https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8
 #EXTINF:-1 group-title="General French" tvg-id="ETV.gp@SD" tvg-logo="https://i.imgur.com/m5E2VP0.png",ETV (Guadeloupe) (1080p)
 https://edge12.vedge.infomaniak.com/livecast/ik:etvgp/manifest.m3u8
 #EXTINF:-1 group-title="General French" tvg-id="GMDTV.gn@SD" tvg-logo="https://i.imgur.com/RpBi6GM.png",GMD TV (1080p)
@@ -5850,6 +6291,9 @@ https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-
 https://tvs.kasumay.international/hls/radiomulhouse.m3u8
 #EXTINF:-1 group-title="General French" tvg-id="TV7Colmar.fr@SD" tvg-logo="https://i.imgur.com/kSdGi43.png",TV7 Colmar (576p)
 https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8
+#EXTINF:-1 group-title="General French",TV Alsace International (1080p)
+#EXTVLCOPT:network-caching=1000
+https://tvs.kasumay.international/hls/radioalsaceintl.m3u8
 #EXTINF:-1 group-title="Entertainment French" tvg-id="CanalPlus.fr@SD" tvg-logo="https://i.imgur.com/5HcyMnW.png",Canal+ (1080p)
 http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
 #EXTINF:-1 group-title="Entertainment French" tvg-id="CStar.fr@SD" tvg-logo="https://i.imgur.com/w4kAX1V.png",C Star (1080p)
@@ -6516,38 +6960,38 @@ https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 group-title="Music" tvg-id="Totalmusic80s.uk@HD" tvg-logo="https://static.elektamedia.com/ch/tmc_80s.png",Totalmusic 80s (720p)
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceAfrica.fr@SD" tvg-logo="https://i.imgur.com/kPUkoS7.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Africa (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceAfrica.fr@SD" tvg-logo="https://i.imgur.com/kPUkoS7.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Africa (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceAfrica.fr@SD" tvg-logo="https://i.imgur.com/kPUkoS7.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Africa (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceAfrikora.fr@SD" tvg-logo="https://i.imgur.com/CQDdnhp.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Afrikora (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceAfrikora.fr@SD" tvg-logo="https://i.imgur.com/CQDdnhp.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Afrikora (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceAfrikora.fr@SD" tvg-logo="https://i.imgur.com/CQDdnhp.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Afrikora (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/TERANGA_hd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceAyiti.fr@SD" tvg-logo="https://i.imgur.com/KkJ6fet.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Ayiti (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceAyiti.fr@SD" tvg-logo="https://i.imgur.com/KkJ6fet.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Ayiti (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceAyiti.fr@SD" tvg-logo="https://i.imgur.com/KkJ6fet.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Ayiti (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8
 #EXTINF:0 group-title="Music",Trace Brasil
 #EXTVLCOPT:network-caching=1000
 https://amg01131-tracetv-amg01131c4-rlaxx-us-6583.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-tracebrazuca-rlaxxus/playlist.m3u8?tag_id=104059&app_name=Whale+TV%2B&app_store=Browser&ic=IAB1&url=&wtv_channel_id=0018&content_producer_name=AmagiConnect_TraceGlobal_TraceBrasil&content_categories=IAB1%2CIAB1-6&content_custom_1_param=Amagi&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49&tv_language=&device_make=&tv_vendor=&brand_name=&device_model=&tv_model=&gdpr=1&gdpr_consent=&did=&ua=&ip=&dnt=&lmt=&coppa=0&us_privacy=1YNN&min_dur=5&max_dur=30&cb=&sid=&h=&w=&content_livestream=1&placement=1&ap=1&mute=0&skip=0&ads.gdpr=0
-#EXTINF:-1 group-title="Music" tvg-id="TraceBrazuca.fr@SD" tvg-logo="https://i.imgur.com/DFBocPu.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Brazuca (1090p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceBrazuca.fr@SD" tvg-logo="https://i.imgur.com/DFBocPu.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Brazuca (1090p),#EXTINF:-1 group-title="Music" tvg-id="TraceBrazuca.fr@SD" tvg-logo="https://i.imgur.com/DFBocPu.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Brazuca (1090p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/BRAZIL_sd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceCaribbean.fr@SD" tvg-logo="https://i.imgur.com/ZHD7Vxy.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Caribbean (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceCaribbean.fr@SD" tvg-logo="https://i.imgur.com/ZHD7Vxy.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Caribbean (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceCaribbean.fr@SD" tvg-logo="https://i.imgur.com/ZHD7Vxy.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Caribbean (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceIvoire.fr@SD" tvg-logo="https://i.imgur.com/W2l3rVx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Ivoire (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceIvoire.fr@SD" tvg-logo="https://i.imgur.com/W2l3rVx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Ivoire (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceIvoire.fr@SD" tvg-logo="https://i.imgur.com/W2l3rVx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Ivoire (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/TRACE_IVOIRE_hd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceJama.fr@SD" tvg-logo="https://i.imgur.com/pthX34m.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Jama (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceJama.fr@SD" tvg-logo="https://i.imgur.com/pthX34m.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Jama (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceJama.fr@SD" tvg-logo="https://i.imgur.com/pthX34m.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Jama (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/JAMA_hd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceKitoko.fr@SD" tvg-logo="https://i.imgur.com/q6vkMrU.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Kitoko (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceKitoko.fr@SD" tvg-logo="https://i.imgur.com/q6vkMrU.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Kitoko (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceKitoko.fr@SD" tvg-logo="https://i.imgur.com/q6vkMrU.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Kitoko (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/KITOKO_hd/index.m3u8
@@ -6557,53 +7001,53 @@ https://amg01131-tracetv-amg01131c3-rlaxx-us-6462.playouts.now.amagi.tv/playlist
 #EXTINF:0 group-title="Music",Trace Latina [FR]
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-CHBC800003LH
-#EXTINF:-1 group-title="Music" tvg-id="TraceMboa.fr@SD" tvg-logo="https://i.imgur.com/cYwkCj2.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Mboa (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceMboa.fr@SD" tvg-logo="https://i.imgur.com/cYwkCj2.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Mboa (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceMboa.fr@SD" tvg-logo="https://i.imgur.com/cYwkCj2.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Mboa (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/MBOA_hd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceMuzika.fr@SD" tvg-logo="https://i.imgur.com/xsEGIXO.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Muzika (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceMuzika.fr@SD" tvg-logo="https://i.imgur.com/xsEGIXO.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Muzika (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceMuzika.fr@SD" tvg-logo="https://i.imgur.com/xsEGIXO.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Muzika (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/MUZIKA_hd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceMziki.fr@SD" tvg-logo="https://i.imgur.com/l3X9Gg4.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Mziki (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceMziki.fr@SD" tvg-logo="https://i.imgur.com/l3X9Gg4.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Mziki (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceMziki.fr@SD" tvg-logo="https://i.imgur.com/l3X9Gg4.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Mziki (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/MZIKI_hd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceNaija.fr@SD" tvg-logo="https://i.imgur.com/Rguekcp.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Naija (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceNaija.fr@SD" tvg-logo="https://i.imgur.com/Rguekcp.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Naija (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceNaija.fr@SD" tvg-logo="https://i.imgur.com/Rguekcp.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Naija (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/NAIJA_hd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceNgoma.fr@SD" tvg-logo="https://www.hypresslive.com/wp-content/uploads/2025/12/9cf0931b-5e1e-16da-515a-bd203ca3c928-1536x1074.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Ngoma (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceNgoma.fr@SD" tvg-logo="https://www.hypresslive.com/wp-content/uploads/2025/12/9cf0931b-5e1e-16da-515a-bd203ca3c928-1536x1074.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Ngoma (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceNgoma.fr@SD" tvg-logo="https://www.hypresslive.com/wp-content/uploads/2025/12/9cf0931b-5e1e-16da-515a-bd203ca3c928-1536x1074.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Ngoma (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/AFRICA_EN_hd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceToca.fr@SD" tvg-logo="https://i.imgur.com/6SpWnBR.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Toca (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceToca.fr@SD" tvg-logo="https://i.imgur.com/6SpWnBR.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Toca (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceToca.fr@SD" tvg-logo="https://i.imgur.com/6SpWnBR.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Toca (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/TOCA_hd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceUK.uk@HD" tvg-logo="https://a.jsrdn.com/hls/23073/trace-uk/logo_20240627_183320_70.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace UK (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceUK.uk@HD" tvg-logo="https://a.jsrdn.com/hls/23073/trace-uk/logo_20240627_183320_70.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace UK (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceUK.uk@HD" tvg-logo="https://a.jsrdn.com/hls/23073/trace-uk/logo_20240627_183320_70.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace UK (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8
 #EXTINF:-1 group-title="Music" tvg-id="TraceUrban.fr@SD" tvg-logo="https://i.imgur.com/DLIbUMx.png",Trace Urban (1080p)
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceUrban.fr@AfricaFranco" tvg-logo="https://i.imgur.com/DLIbUMx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Urban Africa Franco (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceUrban.fr@AfricaFranco" tvg-logo="https://i.imgur.com/DLIbUMx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Urban Africa Franco (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceUrban.fr@AfricaFranco" tvg-logo="https://i.imgur.com/DLIbUMx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Urban Africa Franco (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceUrban.fr@CaribbeanAndIndianOcean" tvg-logo="https://i.imgur.com/DLIbUMx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Urban Caribbean And Indian Ocean (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceUrban.fr@CaribbeanAndIndianOcean" tvg-logo="https://i.imgur.com/DLIbUMx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Urban Caribbean And Indian Ocean (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceUrban.fr@CaribbeanAndIndianOcean" tvg-logo="https://i.imgur.com/DLIbUMx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Urban Caribbean And Indian Ocean (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceUrban.fr@InternationalHD" tvg-logo="https://i.imgur.com/DLIbUMx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Urban International HD (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceUrban.fr@InternationalHD" tvg-logo="https://i.imgur.com/DLIbUMx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Urban International HD (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceUrban.fr@InternationalHD" tvg-logo="https://i.imgur.com/DLIbUMx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Urban International HD (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceUrban.fr@SouthernAfrica" tvg-logo="https://i.imgur.com/DLIbUMx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Urban Southern Africa (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceUrban.fr@SouthernAfrica" tvg-logo="https://i.imgur.com/DLIbUMx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Urban Southern Africa (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceUrban.fr@SouthernAfrica" tvg-logo="https://i.imgur.com/DLIbUMx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Urban Southern Africa (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/URBAN_SA_hd/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="TraceVanillaIslands.fr@SD" tvg-logo="https://i.imgur.com/ngF58fe.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Vanilla Islands (1080p)
+#EXTINF:-1 group-title="Music" tvg-id="TraceVanillaIslands.fr@SD" tvg-logo="https://i.imgur.com/ngF58fe.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Vanilla Islands (1080p),#EXTINF:-1 group-title="Music" tvg-id="TraceVanillaIslands.fr@SD" tvg-logo="https://i.imgur.com/ngF58fe.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Trace Vanilla Islands (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/VANILLA_hd/index.m3u8
@@ -6725,6 +7169,54 @@ https://jmp2.uk/stvp-CABD1200021MS
 https://jmp2.uk/stvp-CABB26000054K
 #EXTINF:-1 group-title="Music" tvg-id="ACECountryRadio.us@KPVMLD" tvg-logo="https://i.imgur.com/iPtuku6.png",ACE Country Radio KPVM-LD (480p)
 https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8
+#EXTINF:-1 group-title="Music",360TuneBox (1080p)
+#EXTVLCOPT:network-caching=1000
+https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
+#EXTINF:-1 group-title="Music",Deluxe Dance (1080p)
+#EXTVLCOPT:network-caching=1000
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
+#EXTINF:-1 group-title="Music",DanceTV Algorhythm (1080p)
+#EXTVLCOPT:network-caching=1000
+https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8
+#EXTINF:-1 group-title="Music",DanceTV Deep House District (1080p)
+#EXTVLCOPT:network-caching=1000
+https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
+#EXTINF:-1 group-title="Music",DanceTV House Floor (1080p)
+#EXTVLCOPT:network-caching=1000
+https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
+#EXTINF:-1 group-title="Music",DanceTV Techno Warehouse (1080p)
+#EXTVLCOPT:network-caching=1000
+https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
+#EXTINF:-1 group-title="Music",Music Box Classic
+#EXTVLCOPT:network-caching=1000
+http://88.212.15.50/live/mb_classic/index.m3u8
+#EXTINF:-1 group-title="Music",Music Box Dance
+#EXTVLCOPT:network-caching=1000
+http://88.212.15.50/live/mb_dance/index.m3u8
+#EXTINF:-1 group-title="Music",Music Box Hits
+#EXTVLCOPT:network-caching=1000
+http://88.212.15.50/live/mb_hits/index.m3u8
+#EXTINF:-1 group-title="Music",POP World TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
+#EXTINF:-1 group-title="Music",Party Mix HD (1080p)
+#EXTVLCOPT:network-caching=1000
+https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8
+#EXTINF:-1 group-title="Music",MTV Biggest Pop CA (1080p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8
+#EXTINF:-1 group-title="Music",MTV Spankin' New CA (1080p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8
+#EXTINF:-1 group-title="Music",Yo! MTV CA (1080p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-654102ed770cf1000866c307.m3u8
+#EXTINF:-1 group-title="Music",Vantage Music UK (1080p)
+#EXTVLCOPT:network-caching=1000
+https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8
+#EXTINF:-1 group-title="Music",Vantage Rock (720p)
+#EXTVLCOPT:network-caching=1000
+https://hls.lulzy.eu/vrock_1080/index.m3u8
 #EXTINF:-1 group-title="Relaxation" tvg-id="DroneTV.us@SD" tvg-logo="https://i.ibb.co/S71C9RJC/dronetv.webp",DroneTV (1080p)
 https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
 #EXTINF:0 group-title="Relaxation",Beach Bonfire Vibes
