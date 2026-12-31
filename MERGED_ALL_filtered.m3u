@@ -109,6 +109,8 @@ https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/ind
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="BBCEarth.uk@MiddleEast" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",BBC Earth Middle East (720p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
+#EXTINF:-1 group-title="Arabic" tvg-id="AlKaheraWalNas.eg@SD" tvg-logo="https://i.ibb.co/SD0YYqYW/alkahera-welnas.png",Al Kahera Wal Nas (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
 #EXTINF:-1 group-title="Arabic",HALA TV
 https://stream.panet.com/edge/halaTV/playlist.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="LanaTV.lb@SD" tvg-logo="https://i.imgur.com/xPoycVY.png",Lana TV (576p)
@@ -205,8 +207,6 @@ https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 group-title="Arabic",Melody FM (720p) [Not 24/7]
 #EXTVLCOPT:network-caching=1000
 https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8
-#EXTINF:-1 group-title="Arabic" tvg-id="AlKaheraWalNas.eg@SD" tvg-logo="https://i.ibb.co/SD0YYqYW/alkahera-welnas.png",Al Kahera Wal Nas (576p)
-http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
 #EXTINF:-1 group-title="Arabic" tvg-id="AlKaheraWalNas2.eg@SD" tvg-logo="https://i.imgur.com/5GVcS8t.png",Al Kahera Wal Nas 2 (576p)
 http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
 #EXTINF:-1 group-title="Arabic",Al Sharqiya (1080p)
@@ -552,6 +552,12 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62
 #EXTINF:-1 group-title="Arabic",Alhaqeqa Aldawlia (1080p) [Not 24/7]
 #EXTVLCOPT:network-caching=1000
 https://ghaasiflu.online/alhqeqa/index.m3u8
+#EXTINF:-1 group-title="Arabic",Nostalgia
+https://jmp2.uk/stvp-SA2200004GU
+#EXTINF:-1 group-title="Arabic",Layali Al-Hilmiyah
+https://jmp2.uk/stvp-SA2200007TT
+#EXTINF:-1 group-title="Arabic",Abou El-Arousa
+https://jmp2.uk/stvp-SA2200002YX
 #EXTINF:-1 group-title="Arabic",Almahriah TV (576p)
 #EXTVLCOPT:network-caching=1000
 https://starmenajo.com/hls/almahriah/index.m3u8
@@ -623,6 +629,10 @@ https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
 #EXTINF:30 group-title="Arabic",ATVSat (1080p) [Not 24/7]
 #EXTVLCOPT:network-caching=1000
 https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8
+#EXTINF:-1 group-title="Arabic" tvg-id="RadioFannJordanStudio.jo@SD" tvg-logo="https://cdn-profiles.tunein.com/s142626/images/logod.jpg",Radio Fann Jordan Studio (1080p) [Not 24/7]
+http://45.63.116.205/hls2/stream1.m3u8
+#EXTINF:-1 group-title="Arabic" tvg-id="AlRiyadhRadio.sa@SD" tvg-logo="https://aloula.faulio.com/storage/mediagallery/37/1a/fullhd_399eddcc4305f34f41c7fab24c3518fab5d55d97.png",Al Riyadh Radio (1080p)
+https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8
 #EXTINF:-1 group-title="MBC",MBC 1
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
 #EXTINF:-1 group-title="MBC",MBC 4
@@ -1259,6 +1269,27 @@ https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlis
 https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
 #EXTINF:-1 group-title="Sports" tvg-id="AlIraqiaSport.iq@SD" tvg-logo="https://i.imgur.com/DrrlxTO.png",Al Iraqia Sport (720p)
 https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
+#EXTINF:-1 group-title="Sports",AWSN
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-66fd394e9269330008413302.m3u8
+#EXTINF:-1 group-title="Sports",DAZN TV
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8
+#EXTINF:-1 group-title="Sports",FloHockey 24/7
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6a67825875fd5e3828e83703.m3u8
+#EXTINF:-1 group-title="Sports",CW Presents WWE NXT
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6a30478d0be0264f4a4e227c.m3u8
+#EXTINF:-1 group-title="Sports",Top Rank Classics
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-64d160f53c785e0008df525e.m3u8
+#EXTINF:-1 group-title="Sports",FLS: Free Live Sports
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6a9741eb6d62a56d3b0df487.m3u8
+#EXTINF:-1 group-title="Sports",Ski & Snowboard World Cup
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/rok-fce0a9a6ddc2ab7d44ecfea7037180b3.m3u8
 #EXTINF:-1 group-title="General English" tvg-id="BBCOne.uk@London" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png",BBC One (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="General English" tvg-id="BBCTwo.uk@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png",BBC Two HD (720p)
@@ -1629,10 +1660,14 @@ https://tinyurl.com/ABCAPAC
 #EXTINF:-1 group-title="General English",ABC Entertains (720p)
 #EXTVLCOPT:network-caching=1000
 https://c.mjh.nz/abc-me.m3u8
+#EXTINF:0 group-title="Entertainment English",America's Got Talent
+#EXTVLCOPT:network-caching=1000
+https://dbrb49pjoymg4.cloudfront.net/10001/99951457/hls/master.m3u8?ads.xumo_channelId=99951457&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=FremantleAmericasGotTalent&ads.csid=xumo_[PLATFORM]_FremantleAmericasGotTalent_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=4266&ads.xumo_contentName=FremantleAmericasGotTalent&ads.xumo_providerId=4266&ads.xumo_providerName=FremantleAmericasGotTalent&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99951457&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
+#EXTINF:0 group-title="Entertainment English",Alfred Hitchcock Presents
+#EXTVLCOPT:network-caching=1000
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951256/hls/master.m3u8?ads.xumo_channelId=99951256&ads.asnw=169843&ads.afid=380740685&ads.sfid=19316482&ads.csid=xumo_[PLATFORM]_NBCUAlfredHitchcockPresents_ssai_cro&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads._fw_did=[IFA]&ads._fw_vcid2=512116:[IFA]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_genre=[content_genre]&ads._fw_content_language=[content_language]&ads._fw_content_rating=[content_rating]&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads._fw_deviceType=3-Connected_TV&ads.appVersion=[APP_VERSION]&ads.appName=XumoPlay&ads.xumo_contentId=3937&ads.xumo_contentName=NBCUAlfredHitchcockPresents&ads.xumo_providerId=3937&ads.xumo_providerName=NBCUAlfredHitchcockPresents&ads.channelId=99951256&ads._fw_ifa_type=[IFA_TYPE]
 #EXTINF:60 group-title="Entertainment English",&TV
 https://84a85b7c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX0FuZFRWX0hMUw/playlist.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_categories=IAB1&ads.content_genre=drama%2Cromance%2Centertainment&ads.content_livestream=0&ads.device_lmt=1&ads.device_make=&ads.device_model=&ads.device_type=web&ads.device_year=&ads.env=prod&ads.extra_eids=&ads.gam_correlator=&ads.gdpr_consent=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=162.158.33.250&ads.market=uk&ads.network_name=RakutenTV&ads.nonce=&ads.os_language=&ads.placement=1&ads.player_height=&ads.player_width=&ads.pod_type=playerpage_midroll&ads.ppid=&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=tv-eng_uk&ads.rtv_content_id=6733&ads.rtv_content_language=en&ads.rtvid=271858&ads.streaming_id=3ac935d8-4ed2-4244-96ce-2ac9b97eea9a&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&ads.wurl_channel_id=1851
-#EXTINF:60 group-title="Entertainment English",100% Comedy
-https://amg02393-amg02393c10-amgplt0165.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02393-amg02393c10-amgplt0165/playlist.m3u8?ads_amagi_channel_id=1098&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=comedy%2Centertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=104.23.229.22&ads_market=fr&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=100-comedy_fr&ads_rtv_content_id=7421&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=78c06430-83d9-4a36-ba0d-99a1a7bb8b15&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
 #EXTINF:0 group-title="Entertainment English",100% Noël - Rakuten TV
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-FR2600001PI
@@ -1675,6 +1710,71 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae0
 #EXTINF:0 group-title="Entertainment English",A New Life In The Sun
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-GB60000381
+#EXTINF:-1 group-title="Entertainment English" tvg-id="ComedyCentralPlutoTV.us@US" tvg-logo="https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png",Comedy Central Pluto TV
+https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8
+#EXTINF:60 group-title="Entertainment English",100% Comedy
+https://amg02393-amg02393c10-amgplt0165.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02393-amg02393c10-amgplt0165/playlist.m3u8?ads_amagi_channel_id=1098&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=comedy%2Centertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=104.23.229.22&ads_market=fr&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=100-comedy_fr&ads_rtv_content_id=7421&ads_rtv_content_language=fr&ads_rtvid=271860&ads_streaming_id=78c06430-83d9-4a36-ba0d-99a1a7bb8b15&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
+#EXTINF:-1 group-title="Entertainment English" tvg-id="ComedyCentralSouthPark.us@BR" tvg-logo="https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png",Comedy Central South Park
+https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
+#EXTINF:0 group-title="Entertainment English",Comedy King
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/stvp-IN3600006RT
+#EXTINF:-1 group-title="Entertainment English" tvg-id="DryBarComedyPlus.us@SD" tvg-logo="https://i.imgur.com/3N2C60N.png",Dry Bar Comedy+ (720p)
+https://drybar-drybarcomedy-1-au.samsung.wurl.tv/playlist.m3u8
+#EXTINF:0 group-title="Entertainment English",CBC Comedy
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/stvp-CABD1200043OK
+#EXTINF:-1 group-title="Entertainment English" tvg-id="ComedyCentral.us@East" tvg-logo="https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png",Comedy Central (United States) (1080p)
+http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
+#EXTINF:-1 group-title="Entertainment English" tvg-id="BritishComedy.us@CA" tvg-logo="https://images.pluto.tv/channels/638e11951177840007fdd6b2/colorLogoPNG_1745597179027.png",British Comedy
+https://jmp2.uk/plu-638e11951177840007fdd6b2.m3u8
+#EXTINF:0 group-title="Entertainment English",505 GET Comedy
+#EXTVLCOPT:network-caching=1000
+https://wurlgameshownetwork.global.transmit.live/hls/68d16b590531b397b61a778d/v1/gsn_cinevault_70s_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=830&wurl_name=GETComedy&coppa=0&uid=[DEVICE_ID]&rdid=[IFA]&ifatype=[IFA_TYPE]&dnt=[LMT]&donotsell=[DNS]&isgdpr=[GDPR]&gdpr=[GDPR_CONSENT]&country=[COUNTRY]&pr=[US_PRIVACY]&appstoreurl=[APP_STOREURL]&bundleid=[APP_BUNDLE]&appname=[APP_NAME]&appversion=[APP_VERSION]&dt=[DEVICE_TYPE]&make=[DEVICE_MAKE]&model=[DEVICE_MODEL]&targetad=[TARGETAD_ALLOWED]&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
+#EXTINF:-1 group-title="Entertainment English" tvg-id="ComedyTV.us@SD" tvg-logo="https://i.imgur.com/KLfXnba.png",Comedy.TV (720p)
+https://a-cdn.klowdtv.com/live2/comedytv_720p/playlist.m3u8
+#EXTINF:0 group-title="Entertainment English",499 GREAT Comedy
+#EXTVLCOPT:network-caching=1000
+https://45ae4dad44a34d21abd36eaf27eb7590.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/Linear-1648-GREAT-COMEDY-LG_US/playlist.m3u8
+#EXTINF:0 group-title="Entertainment English",Sony One Comedy TV
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/stvp-GB300005ZR
+#EXTINF:0 group-title="Entertainment English",Comedy TV Sony
+https://771434b66d724be4b46e2f2a97312707.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-804-UK-SONYONECOMEDYTV-RAKUTEN_UK/playlist.m3u8?ads.QP_amznbrmid=&ads.QP_amznregion=&ads.QP_amznslots=&ads.QP_app_version=&ads.QP_channel_id=804&ads.QP_device_make=&ads.QP_device_type=web&ads.QP_device_year=&ads.QP_env=prod&ads.QP_market=uk&ads.QP_os_language=&ads.QP_pod_type=playerpage_midroll&ads.QP_rtv_content_id=7931&ads.QP_streaming_id=c3d19365-70b5-44d5-9077-4c65db61dbe9&ads.QP_tivo_devcountry=&ads.QP_tivo_devmakedate=&ads.QP_tivo_mvpd=&ads.QP_tivo_platform=&ads.QP_tivo_usid=&ads.QP_tivo_uxloc=&ads.QP_user_type=visitor&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.consent_string=&ads.content_categories=IAB1&ads.content_genre=comedy%2Centertainment&ads.content_livestream=0&ads.device_id=&ads.device_language=&ads.device_make=&ads.device_model=&ads.dnt=1&ads.extra_eids=&ads.gam_correlator=&ads.gdpr_applies=1&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=162.158.33.250&ads.limit_ad_tracking=1&ads.nonce=&ads.placement=1&ads.player_height=&ads.player_width=&ads.ppid=&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=sony-one-comedy-tv-en_uk&ads.rtv_content_language=en
+#EXTINF:-1 group-title="Entertainment English" tvg-id="NBCComedyVault.us@SD" tvg-logo="https://i.imgur.com/nydZWwg.png",NBC Comedy Vault (1080p)
+https://xumo-xumoent-vc-105-z0vpm.fast.nbcuni.com/live/master.m3u8
+#EXTINF:0 group-title="Entertainment English",Xumo Free Comedy TV
+#EXTVLCOPT:network-caching=1000
+https://dbrb49pjoymg4.cloudfront.net/10001/99991105/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991105&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=XumoFreeComedyTV&ads.csid=xumo_[PLATFORM]_XumoFreeComedyTV_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=[CONTENT_IMDB_GENRE]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=[content_genre]&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=5&ads.xumo_contentName=XumoFreeComedyTV&ads.xumo_providerId=5&ads.xumo_providerName=XumoFreeComedyTV&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99991105&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
+#EXTINF:-1 group-title="Entertainment English" tvg-id="HBOComedy.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/HBO_Comedy_%282014%29.svg/960px-HBO_Comedy_%282014%29.svg.png",HBO Comedy (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
+#EXTINF:0 group-title="Entertainment English",Kings Of Comedy
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/stvp-IN46000184H
+#EXTINF:-1 group-title="Entertainment English" tvg-id="PlutoTVComedy.us@US" tvg-logo="https://images.pluto.tv/channels/62e92178946c8000079a3160/colorLogoPNG.png",Pluto TV Comedy
+https://jmp2.uk/plu-5a4d3a00ad95e4718ae8d8db.m3u8
+#EXTINF:-1 group-title="Entertainment English" tvg-id="StarzComedy.us@East" tvg-logo="https://i.imgur.com/JpKvjZe.png",Starz Comedy (1080p)
+http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+#EXTINF:-1 group-title="Entertainment English" tvg-id="TVSComedyNetwork.us@SD" tvg-logo="https://i.imgur.com/rXORbti.png",TVS Comedy Network (720p)
+https://rpn.bozztv.com/gusa/gusa-tvscomedy/index.m3u8
+#EXTINF:0 group-title="Entertainment English",Comedy & Shows
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/stvp-AT3400004QH
+#EXTINF:-1 group-title="Entertainment English" tvg-id="MorePlutoTVComedy.us@CA" tvg-logo="https://images.pluto.tv/channels/62e91c3add66e00007eeb24c/colorLogoPNG_1759310317971.png",More Pluto TV Comedy
+https://jmp2.uk/plu-62e91c3add66e00007eeb24c.m3u8
+#EXTINF:-1 group-title="Entertainment English",Comedy Central (United States) CA
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8
+#EXTINF:0 group-title="Entertainment English",Comedy Hub
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/stvp-GBBD25000038Y
+#EXTINF:-1 group-title="Entertainment English" tvg-id="ComedyDynamics.us@SD" tvg-logo="https://i.imgur.com/1lEvUOa.png",Comedy Dynamics (1080p)
+https://d3a5mry3t5fzw9.cloudfront.net/playlist.m3u8
+#EXTINF:-1 group-title="Entertainment English" tvg-id="ClassicTVComedy.us@SD" tvg-logo="https://i.imgur.com/wg5I5Fb.png",Classic TV Comedy
+https://jmp2.uk/plu-5f15e32b297f96000768f928.m3u8
+#EXTINF:0 group-title="Entertainment English",BET x Tyler Perry Comedy
+#EXTVLCOPT:network-caching=1000
+https://linear-867.frequency.stream/dist/tcltv/867/hls/master/playlist.m3u8?ads.dnt=DNT&ads.ic=IC&ads.duration=DURATION&ads.app_bundle=APP_BUNDLE&ads.app_name=APP_NAME&ads.app_store_url=APP_STORE_URL&ads.device_id=DID&ads.device_make=DEVICE_MAKE&ads.device_model=DEVICE_MODEL&ads.brand_name=BRAND_NAME&ads.ifa_type=IFA_TYPE&ads.gdpr_consent=GDPR_CONSENT&ads.gdpr=GDPR&ads.us_privacy=US_PRIVACY&ads.coppa=COPPA&ads.lmt=LMT&ads.gpp_sid=GPP_SID&ads.gpp=GPP&ads.csid=CSID
 #EXTINF:-1 group-title="Entertainment English" tvg-id="AE.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",A&E (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/a_and_e/index.m3u8
 #EXTINF:0 group-title="Entertainment English",387 A&E Alaska State Troopers
@@ -1711,18 +1811,9 @@ https://alt-al.otteravision.com/alt/al/al.m3u8
 https://aftershock-msa-mco-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rivegauche-2-playout/master.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make=&ads.device_model=&ads.device_year=&ads.did=&ads.env=prod&ads.extra_eids=&ads.gam_correlator=&ads.gdpr_consent=&ads.google_ad_manager_nonce=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=162.158.33.250&ads.market=uk&ads.network_name=RakutenTV&ads.os_language=&ads.placement=1&ads.platform=web&ads.player_height=&ads.player_width=&ads.pod_type=playerpage_midroll&ads.ppid=&ads.prodq=1&ads.rating=12&ads.rivegauche_channel_id=2&ads.rtv_channel_name=aftershock-msa-mco_uk&ads.rtv_content_id=2&ads.rtv_content_language=en&ads.rtv_language=en&ads.rtvid=271858&ads.streaming_id=5e76caef-6ade-4732-8537-388a36b92564&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&channel_id=2&publishing_platform_id=5&tenant_identifier=rivegauche
 #EXTINF:-1 group-title="Entertainment English" tvg-id="AFV.us@SD" tvg-logo="https://i.imgur.com/TOB9vmW.png",AFV (1080p)
 https://linear-1208.frequency.stream/mt/vizio/1208/hls/master/playlist.m3u8
-#EXTINF:0 group-title="Entertainment English",AIR & SPACE
-#EXTVLCOPT:network-caching=1000
-https://9c8418ea80924443bf6a437d9be28be7.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/TCLTVPlus_AIRandSPACE/playlist.m3u8?ads.wurl_channel=1684&ads.wurl_name=AIRandSPACE&ads.coppa=0&ads.device_id=%7BDEVICE_ID%7D&ads.dnt=%7BDNT%7D&ads.us_privacy=%7BUS_PRIVACY%7D&ads.gdpr=%7BGDPR%7D&ads.consent=%7BCONSENT%7D&ads.app_name=%7BAPP_NAME%7D&ads.app_bundle=%7BAPP_BUNDLE%7D&ads.app_store_url=%7BAPP_STORE_URL%7D&ads.ifa_type=%7BIFA_TYPE%7D&ads.custom=%7BCUSTOM%7D&ads.device_make=%7BDEVICE_MAKE%7D&ads.device_model=%7BDEVICE_MODEL%7D&ads.givn=%7BGIVN%7D&ads.u_paln=%7BU_PALN%7D
 #EXTINF:0 group-title="Entertainment English",Alerta Cobra
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-ES45000012U
-#EXTINF:0 group-title="Entertainment English",Alfred Hitchcock Presents
-#EXTVLCOPT:network-caching=1000
-https://d4whmvwm0rdvi.cloudfront.net/10007/99951256/hls/master.m3u8?ads.xumo_channelId=99951256&ads.asnw=169843&ads.afid=380740685&ads.sfid=19316482&ads.csid=xumo_[PLATFORM]_NBCUAlfredHitchcockPresents_ssai_cro&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads._fw_did=[IFA]&ads._fw_vcid2=512116:[IFA]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_genre=[content_genre]&ads._fw_content_language=[content_language]&ads._fw_content_rating=[content_rating]&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads._fw_deviceType=3-Connected_TV&ads.appVersion=[APP_VERSION]&ads.appName=XumoPlay&ads.xumo_contentId=3937&ads.xumo_contentName=NBCUAlfredHitchcockPresents&ads.xumo_providerId=3937&ads.xumo_providerName=NBCUAlfredHitchcockPresents&ads.channelId=99951256&ads._fw_ifa_type=[IFA_TYPE]
-#EXTINF:0 group-title="Entertainment English",All Babies Channel
-#EXTVLCOPT:network-caching=1000
-https://dbrb49pjoymg4.cloudfront.net/10001/99991253/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991253&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=HooplaKids&ads.csid=xumo_[PLATFORM]_HooplaKids_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=1&ads.genre=[CONTENT_IMDB_GENRE]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=[content_genre]&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=186&ads.xumo_contentName=HooplaKids&ads.xumo_providerId=186&ads.xumo_providerName=HooplaKids&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99991253&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
 #EXTINF:0 group-title="Entertainment English",All Reality We TV
 #EXTVLCOPT:network-caching=1000
 https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951376/hls/playlist.m3u8?ads.xumo_channelId=99951376&ads.channelId=99951376&ads.csid=xumo_[PLATFORM]_AMCAllRealityWeTV_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=Reality,Drama,GD,Entertainment,GV,Reality-TV,Reality+Shows&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=4173&ads.xumo_contentName=AMCAllRealityWeTV&ads.xumo_providerId=4173&ads.xumo_providerName=AMCAllRealityWeTV&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads._fw_deviceType=3-Connected_TV&ads.xumo_platform=[PLATFORM]&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
@@ -1746,9 +1837,6 @@ https://linear-12.frequency.stream/dist/tcltv/12/hls/master/playlist.m3u8?ads.dn
 #EXTINF:0 group-title="Entertainment English",Amasia
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-AT2200009YO
-#EXTINF:0 group-title="Entertainment English",AMC All Reality (US)
-#EXTVLCOPT:network-caching=1000
-https://amc-absolutereality-1-us.lg.wurl.tv/playlist.m3u8
 #EXTINF:0 group-title="Entertainment English",AMC Cupid
 https://amg30886-amg30886c2-amgplt0165.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg30886-amg30886c2-amgplt0165/playlist.m3u8?ads_amagi_channel_id=1135&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=romance&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=162.158.33.250&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=15&ads_rtv_channel_name=amc-cupid-new_uk&ads_rtv_content_id=8045&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=81fcb6ee-eff7-45f1-81a9-41d5446fc118&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
 #EXTINF:0 group-title="Entertainment English",AMC Reality
@@ -1767,9 +1855,6 @@ https://live.gideo.video/americateve2/master.m3u8
 #EXTINF:0 group-title="Entertainment English",America's Dumbest Criminals
 #EXTVLCOPT:network-caching=1000
 https://d3f4oii5n0oeqi.cloudfront.net/11701/88884548/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88884548&ads.xumo_streamId=88884548&declaredCC1Language=en&ads.caid=AmericasDumbestCriminals&ads.csid=tcl2_us_filmriseamericasdumbestcriminals_ssai&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_ifa=%5BIFA%5D&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads.genre=Action%252CAdventure%252CComedy%252CCrime%252CDrama%252CFamily%252CFantasy%252CHorror%252CMystery%252CRomance%252CSci-Fi%252CThriller%252CWar%252CWestern%252CSuperhero&ads._fw_content_category=IAB1-5&ads._fw_content_genre=television&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_coppa=0&ads._fw_is_lat=%5BLMT%5D&ads._fw_us_privacy=%5BUS_PRIVACY%5D&ads._fw_h_x_country=US&ads._fw_player_width=%5BPLAYER_WIDTH%5D&ads._fw_player_height=%5BPLAYER_HEIGHT%5D&ads.xumo_contentId=5&ads.xumo_contentName=AmericasDumbestCriminals&ads.xumo_providerId=5&ads.xumo_providerName=AmericasDumbestCriminals&ads.xumo_channelName=AmericasDumbestCriminals&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D
-#EXTINF:0 group-title="Entertainment English",America's Got Talent
-#EXTVLCOPT:network-caching=1000
-https://dbrb49pjoymg4.cloudfront.net/10001/99951457/hls/master.m3u8?ads.xumo_channelId=99951457&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=FremantleAmericasGotTalent&ads.csid=xumo_[PLATFORM]_FremantleAmericasGotTalent_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=4266&ads.xumo_contentName=FremantleAmericasGotTalent&ads.xumo_providerId=4266&ads.xumo_providerName=FremantleAmericasGotTalent&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99951457&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
 #EXTINF:-1 group-title="Entertainment English",America's Voice (720p)
 https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8
 #EXTINF:0 group-title="Entertainment English",American Idol
@@ -1839,15 +1924,8 @@ https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8
 https://jmp2.uk/plu-5ca670f6593a5d78f0e85aed.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="BETThrowbacks.us@SD" tvg-logo="https://images.pluto.tv/channels/61326275b3c86a00078e4833/colorLogoPNG_1759340015358.png",BET Throwbacks
 https://jmp2.uk/plu-61326275b3c86a00078e4833.m3u8
-#EXTINF:0 group-title="Entertainment English",BET x Tyler Perry Comedy
-#EXTVLCOPT:network-caching=1000
-https://linear-867.frequency.stream/dist/tcltv/867/hls/master/playlist.m3u8?ads.dnt=DNT&ads.ic=IC&ads.duration=DURATION&ads.app_bundle=APP_BUNDLE&ads.app_name=APP_NAME&ads.app_store_url=APP_STORE_URL&ads.device_id=DID&ads.device_make=DEVICE_MAKE&ads.device_model=DEVICE_MODEL&ads.brand_name=BRAND_NAME&ads.ifa_type=IFA_TYPE&ads.gdpr_consent=GDPR_CONSENT&ads.gdpr=GDPR&ads.us_privacy=US_PRIVACY&ads.coppa=COPPA&ads.lmt=LMT&ads.gpp_sid=GPP_SID&ads.gpp=GPP&ads.csid=CSID
 #EXTINF:-1 group-title="Entertainment English" tvg-id="BeyondtheGates.us@SD" tvg-logo="https://images.pluto.tv/channels/687ff00ff6bc08130f16ab81/colorLogoPNG_1755074273752.png",Beyond the Gates
 https://jmp2.uk/plu-687ff00ff6bc08130f16ab81.m3u8
-#EXTINF:-1 group-title="Entertainment English" tvg-id="BHTV10.us@SD" tvg-logo="https://i.imgur.com/NRrJ6xb.png",BHTV10 (720p)
-https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/beverlyhills/G0072_006/playlist.m3u8
-#EXTINF:-1 group-title="Entertainment English" tvg-id="BHTV35.us@SD" tvg-logo="https://i.imgur.com/3Gqc5f2.png",BHTV35 (720p)
-https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/beverlyhills/G0072_007/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="BigBrother.us@SD" tvg-logo="https://images.pluto.tv/channels/6661f11a41af6400080e90d8/colorLogoPNG.png",Big Brother
 https://jmp2.uk/plu-6661f11a41af6400080e90d8.m3u8
 #EXTINF:0 group-title="Entertainment English",Big Brother Classics
@@ -1896,8 +1974,6 @@ https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_013/Stream/playlist.m3u
 https://jmp2.uk/stvp-USBD17000040J
 #EXTINF:-1 group-title="Entertainment English" tvg-id="BritAsiaTV.uk@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Brit_Asia.png",Brit Asia TV (1080p)
 https://hls.autopo.st/hls/britasiatv/index.m3u8
-#EXTINF:-1 group-title="Entertainment English" tvg-id="BritishComedy.us@CA" tvg-logo="https://images.pluto.tv/channels/638e11951177840007fdd6b2/colorLogoPNG_1745597179027.png",British Comedy
-https://jmp2.uk/plu-638e11951177840007fdd6b2.m3u8
 #EXTINF:0 group-title="Entertainment English",British Screen Classics
 https://amg00654-itv-amg00654c25-rakuten-gb-8165.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-britishscreenclassics-rakutengb/playlist.m3u8?ads_amagi_channel_id=1015&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=drama&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=162.158.33.250&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=british-screen-classics_uk&ads_rtv_content_id=6883&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=432eca9b-96cf-4a55-8f68-495e1a6e66e7&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
 #EXTINF:0 group-title="Entertainment English",Brut.
@@ -1915,8 +1991,6 @@ http://23.237.104.106:8080/USA_BUZZR/index.m3u8
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/index.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="CameraSmileTV.us@SD" tvg-logo="https://i.imgur.com/V5h4R83.png",Camera Smile TV (480p)
 https://rpn.bozztv.com/gusa/gusa-camerasmile/index.m3u8
-#EXTINF:-1 group-title="Entertainment English" tvg-id="CanadaOne.ca@SD" tvg-logo="",Canada One (720p) [Not 24/7]
-http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="CanalAlphaJura.ch@SD" tvg-logo="https://i.imgur.com/eQ8xHK9.jpg",Canal Alpha Jura (1080p)
 https://canalalphaju.vedge.infomaniak.com/livecast/ik:canalalphaju/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="CanalAlphaNeuchatel.ch@SD" tvg-logo="https://i.imgur.com/eQ8xHK9.jpg",Canal Alpha Neuchatel (1080p) [Not 24/7]
@@ -1933,9 +2007,6 @@ https://90fd6af0a5d94a488ed1b0dcbb804f8d.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:0 group-title="Entertainment English",823 Caso Cerrado
 #EXTVLCOPT:network-caching=1000
 https://d1ajqvq0vxzy02.cloudfront.net/10007/99993041/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99993041&ads.xumo_streamId=99993041&ads.channelId=99993041&ads.asnw=169843&ads.afid=367536734&ads.sfid=17470300&ads.csid=lgchannels_us_telemundoscripted_ssai_cro&ads._fw_coppa=0&ads._fw_content_category=IAB12&ads._fw_content_genre=Entertainment,Drama,GD&ads._fw_content_language=es&ads._fw_content_rating=tv-14&ads.xumo_contentId=2562&ads.xumo_contentName=TelemundoScripted&ads.xumo_providerId=2562&ads.xumo_providerName=TelemundoScripted&aws.brightLineAdSignalingEnabled=true&ads._fw_deviceType=3-Connected_TV&ads._fw_vcid2=512116:[IFA]&ads._fw_is_lat=[LMT]&ads._fw_us_privacy=[US_PRIVACY]&ads._fw_ifa_type=dpid&ads._fw_did=[IFA]&ads.givn=[NONCE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads._fw_deviceMake=[DEVICE_MAKE]&ads._fw_device_model=[DEVICE_MODEL]&ads.appName=lgchannels&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[APP_BUNDLE]&ads._fw_app_store_url=[APP_STOREURL]
-#EXTINF:0 group-title="Entertainment English",CBC Comedy
-#EXTVLCOPT:network-caching=1000
-https://jmp2.uk/stvp-CABD1200043OK
 #EXTINF:-1 group-title="Entertainment English" tvg-id="CCPlutoTV.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d4947590ba40f75dc29c26b/colorLogoPNG.png",CC Pluto TV
 https://jmp2.uk/plu-5d4947590ba40f75dc29c26b.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="CCTV.us@SD" tvg-logo="",CC-TV (720p)
@@ -1980,32 +2051,11 @@ https://jmp2.uk/stvp-CA3900002PM
 #EXTINF:0 group-title="Entertainment English",CJ ENM K-Reality
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-GB17000066A
-#EXTINF:-1 group-title="Entertainment English" tvg-id="ClassicTVComedy.us@SD" tvg-logo="https://i.imgur.com/wg5I5Fb.png",Classic TV Comedy
-https://jmp2.uk/plu-5f15e32b297f96000768f928.m3u8
 #EXTINF:0 group-title="Entertainment English",Come Dine With Me
 #EXTVLCOPT:network-caching=1000
 https://dbrb49pjoymg4.cloudfront.net/10001/99951451/hls/playlist.m3u8?ads.xumo_channelId=99951451&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=ITVComeDineWithMe&ads.csid=xumo_[PLATFORM]_ITVComeDineWithMe_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=[CONTENT_IMDB_GENRE]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=[content_genre]&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=4272&ads.xumo_contentName=ITVComeDineWithMe&ads.xumo_providerId=4272&ads.xumo_providerName=ITVComeDineWithMe&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99951451&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
-#EXTINF:0 group-title="Entertainment English",Comedy & Shows
-#EXTVLCOPT:network-caching=1000
-https://jmp2.uk/stvp-AT3400004QH
-#EXTINF:-1 group-title="Entertainment English" tvg-id="ComedyCentral.us@East" tvg-logo="https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png",Comedy Central (United States) (1080p)
-http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="ComedyCentralAnimation.us@SD" tvg-logo="https://i.imgur.com/uENch0P.png",Comedy Central Animation
 https://jmp2.uk/plu-64f8a949f5b5e4000862467c.m3u8
-#EXTINF:-1 group-title="Entertainment English" tvg-id="ComedyCentralPlutoTV.us@US" tvg-logo="https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png",Comedy Central Pluto TV
-https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8
-#EXTINF:-1 group-title="Entertainment English" tvg-id="ComedyDynamics.us@SD" tvg-logo="https://i.imgur.com/1lEvUOa.png",Comedy Dynamics (1080p)
-https://d3a5mry3t5fzw9.cloudfront.net/playlist.m3u8
-#EXTINF:0 group-title="Entertainment English",Comedy Hub
-#EXTVLCOPT:network-caching=1000
-https://jmp2.uk/stvp-GBBD25000038Y
-#EXTINF:0 group-title="Entertainment English",Comedy King
-#EXTVLCOPT:network-caching=1000
-https://jmp2.uk/stvp-IN3600006RT
-#EXTINF:0 group-title="Entertainment English",Comedy TV Sony
-https://771434b66d724be4b46e2f2a97312707.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-804-UK-SONYONECOMEDYTV-RAKUTEN_UK/playlist.m3u8?ads.QP_amznbrmid=&ads.QP_amznregion=&ads.QP_amznslots=&ads.QP_app_version=&ads.QP_channel_id=804&ads.QP_device_make=&ads.QP_device_type=web&ads.QP_device_year=&ads.QP_env=prod&ads.QP_market=uk&ads.QP_os_language=&ads.QP_pod_type=playerpage_midroll&ads.QP_rtv_content_id=7931&ads.QP_streaming_id=c3d19365-70b5-44d5-9077-4c65db61dbe9&ads.QP_tivo_devcountry=&ads.QP_tivo_devmakedate=&ads.QP_tivo_mvpd=&ads.QP_tivo_platform=&ads.QP_tivo_usid=&ads.QP_tivo_uxloc=&ads.QP_user_type=visitor&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.consent_string=&ads.content_categories=IAB1&ads.content_genre=comedy%2Centertainment&ads.content_livestream=0&ads.device_id=&ads.device_language=&ads.device_make=&ads.device_model=&ads.dnt=1&ads.extra_eids=&ads.gam_correlator=&ads.gdpr_applies=1&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=162.158.33.250&ads.limit_ad_tracking=1&ads.nonce=&ads.placement=1&ads.player_height=&ads.player_width=&ads.ppid=&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=sony-one-comedy-tv-en_uk&ads.rtv_content_language=en
-#EXTINF:-1 group-title="Entertainment English" tvg-id="ComedyTV.us@SD" tvg-logo="https://i.imgur.com/KLfXnba.png",Comedy.TV (720p)
-https://a-cdn.klowdtv.com/live2/comedytv_720p/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="Comet.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Comet_logo.svg/960px-Comet_logo.svg.png",Comet (1080p)
 https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
 #EXTINF:0 group-title="Entertainment English",Continuum
@@ -2143,8 +2193,6 @@ https://amg01796-amg01796c2-rakuten-uk-3887.playouts.now.amagi.tv/playlist/amg01
 #EXTINF:0 group-title="Entertainment English",Drive+Speed
 #EXTVLCOPT:network-caching=1000
 https://streams2.sofast.tv/ptnr-whaletv/title-DRIVE__SPEED_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5fb01b97-b2e9-4f0b-9c4b-762ef8829014/manifest.m3u8?ads.tag_id=148549&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.ic=IAB1&ads.url=&ads.channel_name=Drive%2BSpeed&ads.wtv_channel_id=0543&ads.content_id=&ads.content_genre=Motorsports&ads.content_title=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.language=&ads.content_len=&ads.rating=12%2B&ads.content_producer_name=SoFast_SoFast_DrivePlusSpeed&ads.content_categories=IAB19-29%2CIAB17%2CIAB2-15&ads.content_custom_1_param=SoFast&ads.content_custom_2_param=F%2CM&ads.content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.tv_language=&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.device_model=&ads.tv_model=&ads.gdpr=0&ads.gdpr_consent=&ads.did=a16761f5-8057-447a-a4da-3f1b694f7262&ads.dnt=0&ads.lmt=&ads.coppa=0&ads.us_privacy=1YNN&ads.min_dur=5&ads.max_dur=30&ads.sid=a16761f5-8057-447a-a4da-3f1b694f7262&ads.h=&ads.w=&ads.placement=1&ads.ap=1&ads.mute=0&ads.skip=0
-#EXTINF:-1 group-title="Entertainment English" tvg-id="DryBarComedyPlus.us@SD" tvg-logo="https://i.imgur.com/3N2C60N.png",Dry Bar Comedy+ (720p)
-https://drybar-drybarcomedy-1-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="DungeonTV.us@SD" tvg-logo="https://i.imgur.com/cwazXHb.png",Dungeon TV (720p)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2226
 #EXTINF:0 group-title="Entertainment English",Dungeons & Dragons Adventures
@@ -2321,9 +2369,6 @@ https://wurlk20corp.global.transmit.live/hls/6a90a9bbe9a3368bb8bf6db1/playlist.m
 #EXTINF:0 group-title="Entertainment English",262 GET
 #EXTVLCOPT:network-caching=1000
 https://53b950eaf1ae4b1aaabf8f402d7a372a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1074-GETTV-LG_US/playlist.m3u8
-#EXTINF:0 group-title="Entertainment English",505 GET Comedy
-#EXTVLCOPT:network-caching=1000
-https://wurlgameshownetwork.global.transmit.live/hls/68d16b590531b397b61a778d/v1/gsn_cinevault_70s_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=830&wurl_name=GETComedy&coppa=0&uid=[DEVICE_ID]&rdid=[IFA]&ifatype=[IFA_TYPE]&dnt=[LMT]&donotsell=[DNS]&isgdpr=[GDPR]&gdpr=[GDPR_CONSENT]&country=[COUNTRY]&pr=[US_PRIVACY]&appstoreurl=[APP_STOREURL]&bundleid=[APP_BUNDLE]&appname=[APP_NAME]&appversion=[APP_VERSION]&dt=[DEVICE_TYPE]&make=[DEVICE_MAKE]&model=[DEVICE_MODEL]&targetad=[TARGETAD_ALLOWED]&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
 #EXTINF:0 group-title="Entertainment English",Global Biz
 #EXTVLCOPT:network-caching=1000
 https://d3101z9qr4ngug.cloudfront.net/v1/master/5bb30b269f83d6c44f720981f63d8cdf6d94b837/prod-cgtn-whaletvplus-channel/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8?ads.ss_router_id=138605&ads.w=&ads.h=&ads.coppa=0&ads.us_privacy=1YNN&ads.gdpr_consent=&ads.gdpr=0&ads.lmt=&ads.dnt=0&ads.ap=1&ads.mute=0&ads.skip=0&ads.prodq=1&ads.placement=1&ads.ad_pos=7&ads.content_livestream=&ads.rating=12%2B&ads.ua=&ads.tv_language=&ads.language=&ads.did=68497a38-0c37-4e5c-94e3-153f0b4557be&ads.tv_model=&ads.url=&ads.cb=1776824314&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.channel_name=Global+Biz&ads.wtv_channel_id=0467&ads.ic=IAB1&ads.content_genre=News&ads.content_id=&ads.content_title=&ads.vid=&ads.sid=68497a38-0c37-4e5c-94e3-153f0b4557be&ads.device_model=&ads.inv_partner_domain=whaletvplus.com&ads.network_name=CGTN&ads.content_producer_name=CGTN_CGTN_GlobalBiz&ads.content_categories=IAB12%2CIAB12-1%2CIAB13-3%2CIAB3&ads.content_len=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.content_custom_1_param=WhaleTVPlus-CGTN&ads.content_custom_2_param=M&ads.content_custom_3_param=25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.min_dur=5&ads.max_dur=30
@@ -2358,9 +2403,6 @@ https://d3f4oii5n0oeqi.cloudfront.net/11701/88814542/hls/master.m3u8?includeAsse
 https://amg01884-gac-amg01884c2-firetv-us-9648.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:0 group-title="Entertainment English",Great British Menu
 https://1170baa82b1343c29dbf352e2d1a61e5.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-gb_GreatBritishMenu/playlist.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_categories=IAB1&ads.content_genre=cooking&ads.content_livestream=0&ads.device_lmt=1&ads.device_make=&ads.device_model=&ads.device_type=web&ads.device_year=&ads.env=prod&ads.extra_eids=&ads.gam_correlator=&ads.gdpr_consent=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=162.158.33.250&ads.market=uk&ads.network_name=RakutenTV&ads.nonce=&ads.os_language=&ads.placement=1&ads.player_height=&ads.player_width=&ads.pod_type=playerpage_midroll&ads.ppid=&ads.prodq=1&ads.rating=7&ads.rtv_channel_name=great-british-menu_uk&ads.rtv_content_id=4431&ads.rtv_content_language=en&ads.rtvid=271858&ads.streaming_id=fd6fa19f-ecbd-4041-b7b9-fa26de6148c1&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&ads.wurl_channel_id=1231
-#EXTINF:0 group-title="Entertainment English",499 GREAT Comedy
-#EXTVLCOPT:network-caching=1000
-https://45ae4dad44a34d21abd36eaf27eb7590.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/Linear-1648-GREAT-COMEDY-LG_US/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="GreatEntertainmentTelevision.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fb/Get_TV_2023.png",Great Entertainment Television (720p)
 https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8
 #EXTINF:0 group-title="Entertainment English",Green Acres
@@ -2390,8 +2432,6 @@ https://jmp2.uk/stvp-CA290000616
 https://jmp2.uk/stvp-USBD270001633
 #EXTINF:0 group-title="Entertainment English",Hardcore Pawn
 https://amg00627-amg00627c8-rakuten-uk-4801.playouts.now.amagi.tv/playlist/amg00627-banijayfast-hardcorepawn-rakutenuk/playlist.m3u8?ads_amagi_channel_id=945&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=entertainment%2Creality&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=162.158.33.250&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=15&ads_rtv_channel_name=hardcore-pawn_uk&ads_rtv_content_id=6361&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=6c6aa6c2-c12d-4e91-8fa9-3652eb506ac0&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
-#EXTINF:-1 group-title="Entertainment English" tvg-id="HBOComedy.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/HBO_Comedy_%282014%29.svg/960px-HBO_Comedy_%282014%29.svg.png",HBO Comedy (1080p)
-http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="Heartland.us@Eastern" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/ba/Heartland_TV_logo.png",Heartland (720p)
 https://2-fss-2.streamhoster.com/pl_120/201950-2724904-1/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="Heartland.us@Web" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/ba/Heartland_TV_logo.png",Heartland Web
@@ -2546,9 +2586,6 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-kartoonchan
 https://jmp2.uk/stvp-CH4400007MY
 #EXTINF:0 group-title="Entertainment English",Kim's Convenience
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_app_bundle=&ads._fw_app_store_url=rakuten.tv&ads._fw_content_category=IAB1&ads._fw_content_genre=comedy%2Csitcom&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_devicetype=3-connected_tv&ads._fw_gdpr=1&ads._fw_gdpr_consent=&ads._fw_is_lat=1&ads._ifa_type=&ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.appName=RakutenTV&ads.app_version=&ads.brand_name=&ads.caid=FilmRise&ads.content_livestream=0&ads.csid=zeus_uk_kimsconvenience_ssai&ads.extra_eids=&ads.gam_correlator=&ads.google_ad_manager_nonce=&ads.inv_partner_domain=rakuten.tv&ads.network_name=RakutenTV&ads.os_language=&ads.placement=1&ads.prodq=1&ads.rakuten_content_type=live_channels&ads.rakuten_device_type=web&ads.rakuten_device_year=&ads.rakuten_env=prod&ads.rakuten_market=uk&ads.rakuten_pod_type=playerpage_midroll&ads.rakuten_rtv_content_id=6870&ads.rakuten_streaming_id=52789a31-5c80-4db9-8554-a914d2bfc48b&ads.rakuten_user_type=visitor&ads.rtv_channel_name=kim-s-convenience_uk&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.xumo_channelId=88883122&ads.xumo_channel_id=88883122&ads.xumo_contentId=260&ads.xumo_contentName=FilmRise&ads.xumo_ifa=&ads.xumo_ifaType=ppid&ads.xumo_providerId=260&ads.xumo_providerName=kims-convenience-eng-rakutentv&ads.xumo_streamId=88883122
-#EXTINF:0 group-title="Entertainment English",Kings Of Comedy
-#EXTVLCOPT:network-caching=1000
-https://jmp2.uk/stvp-IN46000184H
 #EXTINF:-1 group-title="Entertainment English" tvg-id="KMCTTV391.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d9/KMCT_Monroe%27s_Christian_Television_logo.png",KMCT-TV 39.1
 https://wggstv16.ddns.net:9953/hls/KMCT1.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="KNino.us@SD" tvg-logo="https://ipuntotv.com/IMAGES/Knino-logo.png",KNino (1080p)
@@ -2695,8 +2732,6 @@ https://webtv.monacoinfo.com/live/prod/index.m3u8
 #EXTINF:0 group-title="Entertainment English",Moonbug
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-CABA3700003NA
-#EXTINF:-1 group-title="Entertainment English" tvg-id="MorePlutoTVComedy.us@CA" tvg-logo="https://images.pluto.tv/channels/62e91c3add66e00007eeb24c/colorLogoPNG_1759310317971.png",More Pluto TV Comedy
-https://jmp2.uk/plu-62e91c3add66e00007eeb24c.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="MoreTVDrama.us@SD" tvg-logo="https://i.imgur.com/Tw3rTxP.png",More TV Drama
 https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="MoreTVSitcoms.us@SD" tvg-logo="https://i.imgur.com/4mbhOEo.png",More TV Sitcoms
@@ -2761,8 +2796,6 @@ https://jmp2.uk/stvp-CA2900009GM
 https://dbrb49pjoymg4.cloudfront.net/10001/99951330/hls/playlist.m3u8?ads.xumo_channelId=99951330&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=LionsgateNashBridges&ads.csid=xumo_[PLATFORM]_LionsgateNashBridges_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=Action,Drama,GD,GV,Entertainment&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=Action,Drama,GD,GV,Entertainment&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=4079&ads.xumo_contentName=LionsgateNashBridges&ads.xumo_providerId=4079&ads.xumo_providerName=LionsgateNashBridges&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99951330&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
 #EXTINF:-1 group-title="Entertainment English",Nashua ETV (720p)
 https://livestream.telvue.com/nashuanh2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Entertainment English" tvg-id="NBCComedyVault.us@SD" tvg-logo="https://i.imgur.com/nydZWwg.png",NBC Comedy Vault (1080p)
-https://xumo-xumoent-vc-105-z0vpm.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="NBCLX.us@SD" tvg-logo="https://i.imgur.com/5iT7hEa.png",NBCLX (1080p)
 https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8
 #EXTINF:0 group-title="Entertainment English",Nesting TV
@@ -2887,8 +2920,6 @@ https://jmp2.uk/stvp-GBAK3504525A
 #EXTINF:0 group-title="Entertainment English",Pluto TV Cocina
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-ESAJ3800007PC
-#EXTINF:-1 group-title="Entertainment English" tvg-id="PlutoTVComedy.us@US" tvg-logo="https://images.pluto.tv/channels/62e92178946c8000079a3160/colorLogoPNG.png",Pluto TV Comedy
-https://jmp2.uk/plu-5a4d3a00ad95e4718ae8d8db.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="PlutoTVGameShows.us@SD" tvg-logo="https://i.imgur.com/JXZEg2e.png",Pluto TV Game Shows
 https://jmp2.uk/plu-6036e7c385749f00075dbd3b.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="PlutoTVInside.de@FR" tvg-logo="https://images.pluto.tv/channels/5f8ed3892ed7bb000741a1d2/colorLogoPNG.png",Pluto TV Inside
@@ -3105,9 +3136,6 @@ https://jmp2.uk/stvp-GBBD1100009M9
 https://bd773ab2407a4e02bd84c0d5f13bd0a1.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-806-UK-SONYONEFAVES-RAKUTEN_UK/playlist.m3u8?ads.QP_amznbrmid=&ads.QP_amznregion=&ads.QP_amznslots=&ads.QP_app_version=&ads.QP_channel_id=806&ads.QP_device_make=&ads.QP_device_type=web&ads.QP_device_year=&ads.QP_env=prod&ads.QP_market=uk&ads.QP_os_language=&ads.QP_pod_type=playerpage_midroll&ads.QP_rtv_content_id=7932&ads.QP_streaming_id=7d45f454-5b5d-4af4-bd9f-b00899938812&ads.QP_tivo_devcountry=&ads.QP_tivo_devmakedate=&ads.QP_tivo_mvpd=&ads.QP_tivo_platform=&ads.QP_tivo_usid=&ads.QP_tivo_uxloc=&ads.QP_user_type=visitor&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.consent_string=&ads.content_categories=IAB1&ads.content_genre=comedy%2Centertainment%2Csitcom&ads.content_livestream=0&ads.device_id=&ads.device_language=&ads.device_make=&ads.device_model=&ads.dnt=1&ads.extra_eids=&ads.gam_correlator=&ads.gdpr_applies=1&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=162.158.33.250&ads.limit_ad_tracking=1&ads.nonce=&ads.placement=1&ads.player_height=&ads.player_width=&ads.ppid=&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=sony-one-faves-en_uk&ads.rtv_content_language=en
 #EXTINF:0 group-title="Entertainment English",Sony Favoris
 https://d4f00eef0980487dae18047f0badc7dc.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-RAKUTEN_FR/playlist.m3u8?ads.QP_amznbrmid=&ads.QP_amznregion=&ads.QP_amznslots=&ads.QP_app_version=&ads.QP_channel_id=820&ads.QP_device_make=&ads.QP_device_type=web&ads.QP_device_year=&ads.QP_env=prod&ads.QP_market=fr&ads.QP_os_language=&ads.QP_pod_type=playerpage_midroll&ads.QP_rtv_content_id=7892&ads.QP_streaming_id=35f837c4-6a56-4b29-9c87-95786ac1d7fc&ads.QP_tivo_devcountry=&ads.QP_tivo_devmakedate=&ads.QP_tivo_mvpd=&ads.QP_tivo_platform=&ads.QP_tivo_usid=&ads.QP_tivo_uxloc=&ads.QP_user_type=visitor&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.consent_string=&ads.content_categories=IAB1&ads.content_genre=comedy%2Centertainment%2Csitcom&ads.content_livestream=0&ads.device_id=&ads.device_language=&ads.device_make=&ads.device_model=&ads.dnt=1&ads.extra_eids=&ads.gam_correlator=&ads.gdpr_applies=1&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=104.23.229.22&ads.limit_ad_tracking=1&ads.nonce=&ads.placement=1&ads.player_height=&ads.player_width=&ads.ppid=&ads.prodq=1&ads.rating=0&ads.rtv_channel_name=sony-one-faves-fr_fr&ads.rtv_content_language=fr
-#EXTINF:0 group-title="Entertainment English",Sony One Comedy TV
-#EXTVLCOPT:network-caching=1000
-https://jmp2.uk/stvp-GB300005ZR
 #EXTINF:0 group-title="Entertainment English",Sony One Dragons Den
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-GB300008I8
@@ -3153,8 +3181,6 @@ https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8
 #EXTINF:0 group-title="Entertainment English",Startalk TV
 #EXTVLCOPT:network-caching=1000
 https://linear-770.frequency.stream/dist/tcltv/770/hls/master/playlist.m3u8?ads.dnt=DNT&ads.ic=IC&ads.duration=DURATION&ads.app_bundle=APP_BUNDLE&ads.app_name=APP_NAME&ads.app_store_url=APP_STORE_URL&ads.device_id=DID&ads.device_make=DEVICE_MAKE&ads.device_model=DEVICE_MODEL&ads.brand_name=BRAND_NAME&ads.ifa_type=IFA_TYPE&ads.gdpr_consent=GDPR_CONSENT&ads.gdpr=GDPR&ads.us_privacy=US_PRIVACY&ads.coppa=COPPA&ads.lmt=LMT&ads.gpp_sid=GPP_SID&ads.gpp=GPP&ads.csid=CSID
-#EXTINF:-1 group-title="Entertainment English" tvg-id="StarzComedy.us@East" tvg-logo="https://i.imgur.com/JpKvjZe.png",Starz Comedy (1080p)
-http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
 #EXTINF:0 group-title="Entertainment English",Stash TV
 #EXTVLCOPT:network-caching=1000
 https://dbrb49pjoymg4.cloudfront.net/10001/99991300/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991300&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=Alice&ads.csid=xumo_[PLATFORM]_Alice_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=Movie,Movies,FF,Entertainment,Romance,Documentary,Action,GV,Drama,GD,DO&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=Movie,Movies,FF,Entertainment,Romance,Documentary,Action,GV,Drama,GD,DO&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=2492&ads.xumo_contentName=Alice&ads.xumo_providerId=2492&ads.xumo_providerName=Alice&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99991300&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
@@ -3261,11 +3287,6 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99951258/hls/master.m3u8?ads.xumo_cha
 #EXTINF:0 group-title="Entertainment English",The Martha Stewart Channel
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-CA4500001CL
-#EXTINF:0 group-title="Entertainment English",The Mightiest by CTV
-#EXTVLCOPT:network-caching=1000
-https://jmp2.uk/stvp-CA1400009E5
-#EXTINF:-1 group-title="Entertainment English" tvg-id="TheNanny.us@UK" tvg-logo="https://i.imgur.com/1caOriu.png",The Nanny
-https://jmp2.uk/plu-6391cef9edb23c0008598cee.m3u8
 #EXTINF:0 group-title="Entertainment English",The Osbournes
 #EXTVLCOPT:network-caching=1000
 https://dbrb49pjoymg4.cloudfront.net/10001/99951408/hls/master.m3u8?ads.xumo_channelId=99951408&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=BanijayTheOsbournes&ads.csid=xumo_[PLATFORM]_BanijayTheOsbournes_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=Reality,Drama,GD,Entertainment,GV,Reality-TV,Reality+Shows&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=Reality,Drama,GD,Entertainment,GV,Reality-TV,Reality+Shows&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=4221&ads.xumo_contentName=BanijayTheOsbournes&ads.xumo_providerId=4221&ads.xumo_providerName=BanijayTheOsbournes&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99951408&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
@@ -3388,8 +3409,6 @@ https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
 https://tvce.gridpapaservers.com/TVCSEPT/ngrp:myStream_all/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment English",TVJ (720p) [Not 24/7]
 https://vod2live.univtec.com/manifest/a99a1804-dc83-411f-8c1c-b62f08cdfa59.m3u8
-#EXTINF:-1 group-title="Entertainment English" tvg-id="TVSComedyNetwork.us@SD" tvg-logo="https://i.imgur.com/rXORbti.png",TVS Comedy Network (720p)
-https://rpn.bozztv.com/gusa/gusa-tvscomedy/index.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="TVSFlashbackNetwork.us@SD" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-flashback-network.jpg",TVS Flashback Network (360p)
 https://rpn.bozztv.com/gusa/gusa-TVSFlashback/index.m3u8
 #EXTINF:-1 group-title="Entertainment English",TVS Hi Tops (720p)
@@ -3400,11 +3419,12 @@ https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-tvsgameshow/index.m3u8
 #EXTINF:-1 group-title="Entertainment English",TVS Select Network (720p)
 https://rpn.bozztv.com/gusa/gusa-tvsselect/index.m3u8
+#EXTINF:-1 group-title="Entertainment English" tvg-id="BHTV10.us@SD" tvg-logo="https://i.imgur.com/NRrJ6xb.png",BHTV10 (720p)
+https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/beverlyhills/G0072_006/playlist.m3u8
+#EXTINF:-1 group-title="Entertainment English" tvg-id="BHTV35.us@SD" tvg-logo="https://i.imgur.com/3Gqc5f2.png",BHTV35 (720p)
+https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/beverlyhills/G0072_007/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment English" tvg-id="TVSVintageNetwork.us@SD" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-vintage-network.jpg",TVS Vintage Network (360p)
 https://rpn.bozztv.com/gusa/gusa-tvsvintage/index.m3u8
-#EXTINF:54 group-title="Entertainment English",TYT Network
-#EXTVLCOPT:network-caching=1000
-https://jmp2.uk/stvp-USBA30002142
 #EXTINF:0 group-title="Entertainment English",Ultimate Builds
 #EXTVLCOPT:network-caching=1000
 https://amg00136-wbd-amg00136c71-firetv-us-10344.playouts.now.amagi.tv/playlist.m3u8
@@ -3520,9 +3540,6 @@ https://2-fss-2.streamhoster.com/pl_138/amlst:207282-6094500/playlist.m3u8
 https://jmp2.uk/stvp-CABC2300002VB
 #EXTINF:-1 group-title="Entertainment English" tvg-id="XploreTV.us@SD" tvg-logo="https://i.imgur.com/WaGRlFO.png",Xplore TV (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00111-hearstmediaprod-xploreintlnl-samsungnl/playlist.m3u8
-#EXTINF:0 group-title="Entertainment English",Xumo Free Comedy TV
-#EXTVLCOPT:network-caching=1000
-https://dbrb49pjoymg4.cloudfront.net/10001/99991105/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991105&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=XumoFreeComedyTV&ads.csid=xumo_[PLATFORM]_XumoFreeComedyTV_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=[CONTENT_IMDB_GENRE]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=[content_genre]&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=5&ads.xumo_contentName=XumoFreeComedyTV&ads.xumo_providerId=5&ads.xumo_providerName=XumoFreeComedyTV&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99991105&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
 #EXTINF:0 group-title="Entertainment English",Xumo Free Reality TV
 #EXTVLCOPT:network-caching=1000
 https://dbrb49pjoymg4.cloudfront.net/10001/99991364/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991364&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=XumoFreeRealityTV&ads.csid=xumo_[PLATFORM]_XumoFreeRealityTV_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=Reality,Drama,GD,Entertainment,GV,Reality-TV,Reality+Shows&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=Reality,Drama,GD,Entertainment,GV,Reality-TV,Reality+Shows&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=5&ads.xumo_contentName=XumoFreeRealityTV&ads.xumo_providerId=5&ads.xumo_providerName=XumoFreeRealityTV&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99991364&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
@@ -3572,9 +3589,6 @@ https://jmp2.uk/plu-65e9783b0d456100082d9e05.m3u8
 #EXTINF:-1 group-title="Entertainment English",Key & Peele
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/plu-65cba798d77d450008d056e5.m3u8
-#EXTINF:-1 group-title="Entertainment English",Comedy Central (United States) CA
-#EXTVLCOPT:network-caching=1000
-https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8
 #EXTINF:-1 group-title="Entertainment English",America's Next Top Model CA
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/plu-68679fc6bb46d0bdd38ac9a4.m3u8
@@ -3614,6 +3628,90 @@ https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment English",Timeless TV
 #EXTVLCOPT:network-caching=1000
 https://timelesstv1.b-cdn.net/hls/TimelessTV.m3u8
+#EXTINF:-1 group-title="Entertainment English" tvg-id="ThePetCollective.us@US" tvg-logo="https://i.imgur.com/yH7n2dF.png",The Pet Collective (720p)
+https://the-pet-collective-international-dk.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="Entertainment English" tvg-id="ThePetCollective.us@Australia" tvg-logo="https://i.imgur.com/yH7n2dF.png",The Pet Collective Australia (720p)
+https://the-pet-collective-international-au.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="Entertainment English",America's Funniest Home Videos
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-69172f1699758a0f03459c5b.m3u8
+#EXTINF:-1 group-title="Entertainment English",Dance Moms
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6540fec1770cf1000866b65b.m3u8
+#EXTINF:-1 group-title="Entertainment English",Let's Make a deal
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-64c2201a2a7f2200089a0af2.m3u8
+#EXTINF:-1 group-title="Entertainment English",Penn & Teller: Fool Us (CW)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6a304723ff3691f8e68a2e74.m3u8
+#EXTINF:-1 group-title="Entertainment English",Gordon Ramsay's Hell's Kitchen
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5b4e99f4423e067bd6df6903.m3u8
+#EXTINF:-1 group-title="Entertainment English",Kitchen Battles
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-62fb66c867976d0007647e54.m3u8
+#EXTINF:-1 group-title="Entertainment English",Leave it to Bryan
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-62e91b5ca909cb0008114ae4.m3u8
+#EXTINF:-1 group-title="Entertainment English",OUTflix Proud
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6368e15a51e9560007c592ed.m3u8
+#EXTINF:-1 group-title="Entertainment English",Crime Up Close
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6703a96763292d000836b4fa.m3u8
+#EXTINF:-1 group-title="Entertainment English",Cold Case Files by A&E
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5c37d6712de254456f7ec340.m3u8
+#EXTINF:-1 group-title="Entertainment English",I (Almost) Got Away With It
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6ad7a23d0f04c58afc0110ad.m3u8
+#EXTINF:-1 group-title="Entertainment English",See It Now Studios True Crime
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6ac5067030fb504db0658842.m3u8
+#EXTINF:-1 group-title="Entertainment English",Living With Evil
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-68bb164fb3900870ec368759.m3u8
+#EXTINF:-1 group-title="Entertainment English",Paranormal Chronicles
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6aa2c09cf5f14c2045c7c87a.m3u8
+#EXTINF:-1 group-title="Entertainment English",Kelsi Davies: Paranormal Investigations
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/rok-004bc9ca41ae0ffb848a75f33b34ad4a.m3u8
+#EXTINF:-1 group-title="Entertainment English",UnXplained Zone
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/stvp-CA47000169X
+#EXTINF:-1 group-title="Entertainment English",Haunt TV
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/stvp-CABA800009T5
+#EXTINF:-1 group-title="Entertainment English",DangerTV
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/stvp-CA1300002XC
+#EXTINF:-1 group-title="Entertainment English",Survive or Die
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6ad7a6a1e341f17f18909399.m3u8
+#EXTINF:-1 group-title="Entertainment English",Strangely Addicting
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6ad7a903a4021a92c795cced.m3u8
+#EXTINF:-1 group-title="Entertainment English",LOL Network
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/rok-52c137ae3cdc50768ad7ea3cdaf0f2f4.m3u8
+#EXTINF:-1 group-title="Entertainment English",MrBeast
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/rok-bcd2f34b280f5bae874ed3b487a96e96.m3u8
+#EXTINF:-1 group-title="Entertainment English",Sam and Colby
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/rok-46967ee2691c134faa248a86293e9a0f.m3u8
+#EXTINF:-1 group-title="Entertainment English",Stokes Twins
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/rok-be6338f82720cc9d9548acfa377a2aab.m3u8
+#EXTINF:-1 group-title="Entertainment English",FilmRise Creators
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/rok-067e6b6fa36352ad8984a8d97c9a39d4.m3u8
+#EXTINF:-1 group-title="Entertainment English",FreeTV Hits
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/rok-842a871b7e9a7817c72209b689e43254.m3u8
+#EXTINF:-1 group-title="Entertainment English",Swerve Women
+https://jmp2.uk/plu-683df56f5195c2a60a3f5559.m3u8
 #EXTINF:-1 group-title="Movies English" tvg-id="00sReplay.us@SD" tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png",00s Replay
 https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
 #EXTINF:-1 group-title="Movies English" tvg-id="30ATVClassicMovies.us@SD",30A TV Classic Movies (720p)
@@ -4174,6 +4272,27 @@ https://tinyurl.com/44efw2rx
 #EXTINF:-1 group-title="Movies English",NonStop Kung Fu
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8
+#EXTINF:-1 group-title="Movies English",Fresh Movies by VVS Films
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-691e0561e32eb094b835c418.m3u8
+#EXTINF:-1 group-title="Movies English",CINEVAULT: Classics
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/stvp-CAAJ3400009KT
+#EXTINF:-1 group-title="Movies English",FilmRise Free Movies
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/rok-d6f71998860459eca1bed73db5988330.m3u8
+#EXTINF:-1 group-title="Movies English",Star Trek: The Motion Pictures
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6675c88da1d7ad00084762cb.m3u8
+#EXTINF:-1 group-title="Movies English",Hallmark Movies & More Holiday Favorites
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-628e685ba3811100070551a8.m3u8
+#EXTINF:-1 group-title="Movies English",Lifetime Holiday Movie Favorites
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-63335b193583440007c859fb.m3u8
+#EXTINF:-1 group-title="Movies English",Pluto TV Recent Releases
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6aa043fe0c9f5239c2c508c2.m3u8
 #EXTINF:0 group-title="Series English",Panorama Drama
 #EXTVLCOPT:network-caching=1000
 https://d25zvqgcnrbhi2.cloudfront.net/v1/master/5bb30b269f83d6c44f720981f63d8cdf6d94b837/prod-mondoglobo-whaletvplus-channel/mcnc_cdn/PANORAMA_DRAMA_ENCODED_SCTE/playlist.m3u8?ads.ss_router_id=153037&ads.w=&ads.h=&ads.coppa=0&ads.us_privacy=1YNN&ads.gdpr_consent=&ads.gdpr=0&ads.lmt=&ads.dnt=0&ads.ap=1&ads.mute=0&ads.skip=0&ads.prodq=1&ads.placement=1&ads.ad_pos=7&ads.content_livestream=&ads.rating=12%2B&ads.ua=&ads.tv_language=&ads.language=&ads.did=00da2770-ff67-426a-8333-03f15d124260&ads.tv_model=&ads.url=&ads.cb=1776824314&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.channel_name=Panorama+Drama&ads.wtv_channel_id=0580&ads.ic=IAB1&ads.content_genre=Featured+MENA&ads.content_id=&ads.content_title=&ads.vid=&ads.sid=00da2770-ff67-426a-8333-03f15d124260&ads.device_model=&ads.inv_partner_domain=whaletvplus.com&ads.network_name=CGTN&ads.content_producer_name=MondoGlobo_MondoGlobo_PanoramaDrama&ads.content_categories=IAB19-29%2CIAB1-5%2CIAB1-7&ads.content_len=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.content_custom_1_param=WhaleTVPlus-CGTN&ads.content_custom_2_param=F%2CM&ads.content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.min_dur=5&ads.max_dur=30
@@ -4589,6 +4708,63 @@ https://jmp2.uk/plu-5bd05b4694d45d266bc951f2.m3u8
 #EXTINF:-1 group-title="Series English",Wildfire
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/plu-62beb0de371e6c000775930c.m3u8
+#EXTINF:-1 group-title="Series English",All My Children
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-69b03041cafd86d9dc5763c3.m3u8
+#EXTINF:-1 group-title="Series English",Andromeda
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6850335b5965a2fd49f7e36d.m3u8
+#EXTINF:-1 group-title="Series English",Charmed
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6a2b0d669465b98649cd0ba1.m3u8
+#EXTINF:-1 group-title="Series English",Dr. Quinn Medicine Woman
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6a2b0f2509705ebdf781231d.m3u8
+#EXTINF:-1 group-title="Series English",Ghosts
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6a5ff6d9c868f8fd984e005c.m3u8
+#EXTINF:-1 group-title="Series English",King of Queens
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-62f4f414c2ba130007f8b24e.m3u8
+#EXTINF:-1 group-title="Series English",Narcos
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f7274806621ff00072651ff.m3u8
+#EXTINF:-1 group-title="Series English",Nikita
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6ad7a4b9e341f17f18906572.m3u8
+#EXTINF:-1 group-title="Series English",Nip/Tuck
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6ad7a57b1190f084ae117fe7.m3u8
+#EXTINF:-1 group-title="Series English",Private Eyes
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6aa1c48cf5f14c2045c43776.m3u8
+#EXTINF:-1 group-title="Series English",Star Trek: Enterprise
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-695c32671ca20bb8ca7fd8f7.m3u8
+#EXTINF:-1 group-title="Series English",Third Watch
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6ae9d288aae217e85689f5e1.m3u8
+#EXTINF:-1 group-title="Series English",The Walking Dead Universe
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-62fa8176b9884200074ef5ae.m3u8
+#EXTINF:-1 group-title="Series English",The X-Files
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6913e381b6bf26bb6e798c13.m3u8
+#EXTINF:-1 group-title="Series English",Nonstop Drama
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-62fb9ade112ca70007d8441d.m3u8
+#EXTINF:-1 group-title="Series English",Pluto TV 90s Hit Comedy
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6a315581df0b6d462c18397e.m3u8
+#EXTINF:-1 group-title="Series English",Pluto TV Royal Drama
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6a4fd96d7652851fb490204f.m3u8
+#EXTINF:-1 group-title="Series English",UPN Sitcoms Pluto TV
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6a8dd1d49547fd4fecc14d86.m3u8
+#EXTINF:-1 group-title="Series English",Western TV
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="WildEarth.za@SD" tvg-logo="https://i.imgur.com/Vhv5gjN.png",WildEarth (1080p)
 https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
 #EXTINF:0 group-title="Documentary",Wild Planet
@@ -4606,6 +4782,9 @@ https://lotus.stingray.com/ads/earthday-earth001-montreal/lgchannels/master.m3u8
 #EXTINF:0 group-title="Documentary",EarthXtra
 #EXTVLCOPT:network-caching=1000
 https://dbrb49pjoymg4.cloudfront.net/10001/99951378/hls/master.m3u8?ads.xumo_channelId=99951378&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=EarthXMediaEarthXtra&ads.csid=xumo_[PLATFORM]_EarthXMediaEarthXtra_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=[CONTENT_IMDB_GENRE]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=[content_genre]&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=4175&ads.xumo_contentName=EarthXMediaEarthXtra&ads.xumo_providerId=4175&ads.xumo_providerName=EarthXMediaEarthXtra&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99951378&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
+#EXTINF:-1 group-title="Documentary",Naturescape
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5812bd9f249444e05d09cc4e.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="BBCEarth.uk@US" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",BBC Earth US (1080p)
 https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="AnimalPlanet.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",Animal Planet (United Kingdom) (720p)
@@ -4617,6 +4796,9 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="PlutoTVAnimals.de@GB" tvg-logo="https://images.pluto.tv/channels/5d767ae7b456c8cf265ce922/colorLogoPNG.png",Pluto TV Animals GB
 https://jmp2.uk/plu-5ddf8ea0d000120009bcad83.m3u8
+#EXTINF:-1 group-title="Documentary",Nature Moments
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/rok-b182852fa5860ed0017de42c7b9ce05a.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="PlutoTVAnimaux.de@FR" tvg-logo="https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoPNG.png",Pluto TV Animaux
 https://jmp2.uk/plu-60925a44f0350600075a1fdc.m3u8
 #EXTINF:-1 group-title="Documentary",World Channel (1080p)
@@ -4633,6 +4815,15 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01576-blueskyeenterta-naturetimeeme
 #EXTINF:0 group-title="Documentary",Evolution Earth
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-CA900003IF
+#EXTINF:-1 group-title="Documentary",Modern Marvels
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6540ff2d770cf1000866b90a.m3u8
+#EXTINF:-1 group-title="Documentary",BBC Earth
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-685a99a8c28550566138e089.m3u8
+#EXTINF:-1 group-title="Documentary",Love Nature English
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/rok-479fe0d11f3f5132a3f36b617547da3b.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="LoveNature.ca@HD" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",Love Nature HD (1080p)
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="PlutoTVNature.de@DACH" tvg-logo="https://images.pluto.tv/channels/5be1c3f9851dd5632e2c91b2/colorLogoPNG.png",Pluto TV Nature
@@ -4685,6 +4876,9 @@ https://amg00136-wbd-amg00136c59-firetv-us-10241.playouts.now.amagi.tv/playlist.
 https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="DiscoveryScience.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",Discovery Science (United States) (1080p)
 http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
+#EXTINF:-1 group-title="Documentary",MagellanTV Wildest
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/rok-0b88dcd80f6a5e838c83a67e7cfa4b3a.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="WaterBear.ch@SD" tvg-logo="https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png",WaterBear (1080p)
 https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="DocumentaryPlus.us@US" tvg-logo="https://i.imgur.com/x57klfS.png",Documentary+ (1080p)
@@ -4713,6 +4907,9 @@ https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951478/hls/playlist.m3u8?ads.xumo_
 #EXTINF:0 group-title="Documentary",DocuBay
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-IN8000186A
+#EXTINF:0 group-title="Documentary",Whoa! That was Wild!
+#EXTVLCOPT:network-caching=1000
+https://822eca003e054fe2bacf5ba82141913d.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RlaxxTV-eu_WhoaThatWasWild/playlist.m3u8?ads.wurl_channel=1540&ads.wurl_name=WhoaThatWasWild&ads.coppa=0&ads.device_id=bde56ddd-6e7c-447b-96d5-94f76290dfe6&ads.dnt=0&ads.lmt=&ads.us_privacy=1YNN&ads.gdpr=0&ads.consent=&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.url=&ads.device_make=&ads.device_model=&ads.tv_language=&ads.tv_vendor=&ads.brand_name=&ads.tv_model=&ads.language=&ads.gender=F%2CM&ads.age=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49&ads.duration=&ads.content_producer_name=WURL_Newsflare_WhoaThatWasWild&ads.content_custom_1_param=WURL&ads.rlaxx_session_id=&ads.height=&ads.width=&ads.rlaxx_iab_category=IAB1&ads.rlaxx_content_category=IAB19-29%2CIAB20-1&ads.rlaxx_genre=Lifestyle&ads.rlaxx_rating=12%2B&ads.livestream=1&ads.max_ad_duration=30&ads.min_ad_duration=5&ads.tag_id=125738&ads.channel_number=0369&ads.placement=1&ads.autoplay=1&ads.mute=0&ads.skip=0
 #EXTINF:-1 group-title="Documentary" tvg-id="BritBoxMysteries.us@SD" tvg-logo="https://i.imgur.com/PJdzoLN.png",BritBox Mysteries (1080p)
 https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="Wonder.uk@SD" tvg-logo="https://i.imgur.com/LquGNbh.png",Wonder (1080p)
@@ -4734,6 +4931,12 @@ https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/
 https://dbrb49pjoymg4.cloudfront.net/10001/99991650/hls/playlist.m3u8?ads.xumo_channelId=99991650&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=TrueHistory&ads.csid=xumo_[PLATFORM]_TrueHistory_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=[CONTENT_IMDB_GENRE]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=[content_genre]&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=2773&ads.xumo_contentName=TrueHistory&ads.xumo_providerId=2773&ads.xumo_providerName=TrueHistory&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99991650&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
 #EXTINF:-1 group-title="Documentary" tvg-id="ToutelHistoire.fr@SD" tvg-logo="https://i.imgur.com/xRfyQYn.png",Toute l'Histoire (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Documentary",Pluto TV Backcountry
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5cabdf1437b88b26947346b2.m3u8
+#EXTINF:-1 group-title="Documentary",Xtreme Outdoor by HISTORY
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6000a6f4c3f8550008fc9b91.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="PlutoTVHistoire.de@FR" tvg-logo="https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoPNG.png",Pluto TV Histoire (720p)
 https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="MilitaryHistory.us@SD" tvg-logo="https://i.imgur.com/S1SnpoA.png" http-referrer="https://bhoomtv.org/" http-user-agent="Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/154.0.0.0 Safari/537.36",Military History (720p)
@@ -4780,6 +4983,9 @@ https://streams2.sofast.tv/ptnr-whaletv/title-THE_EXPLORERS_SP_WHALETV/v1/master
 https://aenetworks-worldwartv-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-aenetworks-worldwartv-rakuten/CDN/master.m3u8?ads_amagi_channel_id=863&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=war%2Chistory&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=162.158.33.250&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=world-war-tv_uk&ads_rtv_content_id=5223&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=0e8b5c36-84f9-4af3-b41f-f8761a746d10&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
 #EXTINF:-1 group-title="Documentary" tvg-id="PlutoTVMystery.de@DACH" tvg-logo="https://images.pluto.tv/channels/617aad99b68ef100072608cd/colorLogoPNG.png",Pluto TV Mystery
 https://jmp2.uk/plu-617aad99b68ef100072608cd.m3u8
+#EXTINF:-1 group-title="Documentary",Antiques Roadshow
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/stvp-CABD1200005AV
 #EXTINF:0 group-title="Documentary",Mysteries Xplored
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-USBB5200028MM
@@ -4815,6 +5021,9 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951474/hls/playlist.m3u8?ads.xumo_c
 https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="CuriosityNOW.de@EN" tvg-logo="https://i.imgur.com/gJ9eMaG.png",Curiosity NOW EN (1080p)
 https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8
+#EXTINF:0 group-title="Documentary",AIR & SPACE
+#EXTVLCOPT:network-caching=1000
+https://9c8418ea80924443bf6a437d9be28be7.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/TCLTVPlus_AIRandSPACE/playlist.m3u8?ads.wurl_channel=1684&ads.wurl_name=AIRandSPACE&ads.coppa=0&ads.device_id=%7BDEVICE_ID%7D&ads.dnt=%7BDNT%7D&ads.us_privacy=%7BUS_PRIVACY%7D&ads.gdpr=%7BGDPR%7D&ads.consent=%7BCONSENT%7D&ads.app_name=%7BAPP_NAME%7D&ads.app_bundle=%7BAPP_BUNDLE%7D&ads.app_store_url=%7BAPP_STORE_URL%7D&ads.ifa_type=%7BIFA_TYPE%7D&ads.custom=%7BCUSTOM%7D&ads.device_make=%7BDEVICE_MAKE%7D&ads.device_model=%7BDEVICE_MODEL%7D&ads.givn=%7BGIVN%7D&ads.u_paln=%7BU_PALN%7D
 #EXTINF:0 group-title="Documentary",Brave Wilderness
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-IN3600008TY
@@ -5061,9 +5270,6 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99951245/hls/master.m3u8?ads.xumo_cha
 http://23.237.104.106:8080/USA_VICETV/index.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-id="WazobiaMaxTVPortHarcourt.ng@SD" tvg-logo="https://rndcdn.dstv.com/dstvcms/2016/10/20/WazobiaMaz_new4-4logo_001_xlrg.png",Wazobia Max TV Port-Harcourt (720p)
 https://wazobia.live:8333/channel/wmaxph.m3u8
-#EXTINF:0 group-title="Documentary",Whoa! That was Wild!
-#EXTVLCOPT:network-caching=1000
-https://822eca003e054fe2bacf5ba82141913d.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RlaxxTV-eu_WhoaThatWasWild/playlist.m3u8?ads.wurl_channel=1540&ads.wurl_name=WhoaThatWasWild&ads.coppa=0&ads.device_id=bde56ddd-6e7c-447b-96d5-94f76290dfe6&ads.dnt=0&ads.lmt=&ads.us_privacy=1YNN&ads.gdpr=0&ads.consent=&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.url=&ads.device_make=&ads.device_model=&ads.tv_language=&ads.tv_vendor=&ads.brand_name=&ads.tv_model=&ads.language=&ads.gender=F%2CM&ads.age=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49&ads.duration=&ads.content_producer_name=WURL_Newsflare_WhoaThatWasWild&ads.content_custom_1_param=WURL&ads.rlaxx_session_id=&ads.height=&ads.width=&ads.rlaxx_iab_category=IAB1&ads.rlaxx_content_category=IAB19-29%2CIAB20-1&ads.rlaxx_genre=Lifestyle&ads.rlaxx_rating=12%2B&ads.livestream=1&ads.max_ad_duration=30&ads.min_ad_duration=5&ads.tag_id=125738&ads.channel_number=0369&ads.placement=1&ads.autoplay=1&ads.mute=0&ads.skip=0
 #EXTINF:0 group-title="Documentary",Xumo Free Crime TV
 #EXTVLCOPT:network-caching=1000
 https://dbrb49pjoymg4.cloudfront.net/10001/99991384/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991384&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=XumoFreeCrimeTV&ads.csid=xumo_[PLATFORM]_XumoFreeCrimeTV_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=Drama,Crime,GD,Entertainment,GV,SM&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=Drama,Crime,GD,Entertainment,GV,SM&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=5&ads.xumo_contentName=XumoFreeCrimeTV&ads.xumo_providerId=5&ads.xumo_providerName=XumoFreeCrimeTV&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99991384&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
@@ -5568,6 +5774,33 @@ https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Lifestyle",wedotv Cars (720p)
 #EXTVLCOPT:network-caching=1000
 https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8
+#EXTINF:-1 group-title="Lifestyle",American Pickers Plus by History
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6565413e4261ca0008215320.m3u8
+#EXTINF:-1 group-title="Lifestyle",Pawn Stars Plus by History
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6aab1f18c349e6a78bb489ad.m3u8
+#EXTINF:-1 group-title="Lifestyle",Dog Whisperer with Cesar Millan
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-664fd48894d5580008e45e7c.m3u8
+#EXTINF:-1 group-title="Lifestyle",Best of Bobby Flay by Food Network
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-68bb167e00a2f063fdf7ee8f.m3u8
+#EXTINF:-1 group-title="Lifestyle",Chef vs Chef by Food Network
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-68bb16a500a2f063fdf89f8c.m3u8
+#EXTINF:-1 group-title="Lifestyle",Delicious Eats by Food Network
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-68bb16ba3efb41cd971f3ce6.m3u8
+#EXTINF:-1 group-title="Lifestyle",Chip & Jo: Feels Like Home by Magnolia Network
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-68bb16e7f89c82a68bcc4397.m3u8
+#EXTINF:-1 group-title="Lifestyle",Lifetime Love & Drama
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/rok-8d8befc9060e861eb1bdd5b21c0403b3.m3u8
+#EXTINF:-1 group-title="Lifestyle",APTN Beyond
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-68b9afd66985e192657a2b7f.m3u8
 #EXTINF:-1 group-title="Kids & Family",Ajyal TV (720p)
 #EXTVLCOPT:network-caching=1000
 http://htvajyal.mada.ps:8888/ajyal/index.m3u8
@@ -5639,8 +5872,6 @@ https://jmp2.uk/stvp-ES4800002OZ
 #EXTINF:0 group-title="Kids & Family",Cartoon Network CEE France (720p)
 #EXTVLCOPT:network-caching=1000
 http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8
-#EXTINF:-1 group-title="Kids & Family" tvg-id="ComedyCentralSouthPark.us@BR" tvg-logo="https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png",Comedy Central South Park
-https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
 #EXTINF:0 group-title="Kids & Family",Cry Babies
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-ES4400005EJ
@@ -5842,10 +6073,6 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99991761/hls/master.m3u8?includeAsset
 #EXTINF:0 group-title="Kids & Family",The LEGO Channel
 #EXTVLCOPT:network-caching=1000
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=5391&live=1&avod=1&app_bundle=%5BFT_APP_STORE_ID%5D&app_name=%5BFT_APP_NAME%5D&ua=%5BFT_USER_AGENT%5D&did=%5BFT_SYNTHETIC_AD_ID%5D&cb=%5BFT_TIMESTAMP%5D&is_lat=%5BFT_TRACKING_ENABLED%5D&us_privacy=%5BFT_US_PRIVACY%5D&content_channel=The+LEGO+Channel&content_network=%5BFT_CONTENT_NETWORK%5D&ifa_type=%5BFT_IFA_TYPE%5D&coppa=%5BFT_COPPA%5D&device_make=%5BDEVICE_MAKE%5D&device_type=%5BDEVICE_TYPE%5D&device_model=%5BDEVICE_MODEL%5D&app_store_url=%5BAPP_STORE_URL%5D&app_version=%5BAPP_VERSION%5D&player_height=1080&player_width=1920&min_ad_duration=2&max_ad_duration=65&hls_marker=1&content_id=1378&content_rating=&content_genre=&content_cat=&content_producer=legochannel&genre=&content_title=%5BContent%20Title%5D&content_series=%5BContent%20Series%5D&channelname=The+LEGO+Channel&ssai_vendor=Publica&ssai_enabled=1&content_length=86400&content_language=en&content_prodqual=1&app_category=%5BAPP_CATEGORY%5D&app_domain=%5BAPP_DOMAIN%5D&app_id=%5BAPP_ID%5D&ifatype=%5BFT_IFA_TYPE%5D&publisher=legochannel
-#EXTINF:-1 group-title="Kids & Family" tvg-id="ThePetCollective.us@US" tvg-logo="https://i.imgur.com/yH7n2dF.png",The Pet Collective (720p)
-https://the-pet-collective-international-dk.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Kids & Family" tvg-id="ThePetCollective.us@Australia" tvg-logo="https://i.imgur.com/yH7n2dF.png",The Pet Collective Australia (720p)
-https://the-pet-collective-international-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Kids & Family",Toon Goggles (720p)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=37
 #EXTINF:0 group-title="Kids & Family",613 Toony Planet
@@ -5873,10 +6100,6 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99991107/hls/master.m3u8?includeAsset
 #EXTINF:0 group-title="Kids & Family",Yu-Gi-Oh
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-CA1000001O6
-#EXTINF:-1 group-title="Kids & Family" tvg-id="RadioFannJordanStudio.jo@SD" tvg-logo="https://cdn-profiles.tunein.com/s142626/images/logod.jpg",Radio Fann Jordan Studio (1080p) [Not 24/7]
-http://45.63.116.205/hls2/stream1.m3u8
-#EXTINF:-1 group-title="Kids & Family" tvg-id="AlRiyadhRadio.sa@SD" tvg-logo="https://aloula.faulio.com/storage/mediagallery/37/1a/fullhd_399eddcc4305f34f41c7fab24c3518fab5d55d97.png",Al Riyadh Radio (1080p)
-https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8
 #EXTINF:0 group-title="Kids & Family",100% Kidz
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-FR3400004L5
@@ -6525,6 +6748,12 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01796-fastmediabackbo-yaquelaverite
 #EXTINF:0 group-title="Entertainment French",ADN [FR]
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-CHBD5100001EF
+#EXTINF:-1 group-title="Entertainment French",Juste pour Rire GAGS
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-60afa1508284e60007163c08.m3u8
+#EXTINF:-1 group-title="Entertainment French",Adjugé vendu !
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-64bab8ba5dc1660008969b5a.m3u8
 #EXTINF:-1 group-title="Movies French" tvg-id="Action.fr@SD" tvg-logo="https://i.imgur.com/Zv9VsVq.png",Action (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Movies French" tvg-id="AlloCine.cm@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Allo%20Cine.jpeg",Allo Cine (1080p)
@@ -6600,6 +6829,9 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 https://top-movies-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-5986-playout/master.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make=&ads.device_model=&ads.device_year=&ads.did=&ads.env=prod&ads.extra_eids=&ads.gam_correlator=&ads.gdpr_consent=&ads.google_ad_manager_nonce=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=104.23.229.22&ads.market=fr&ads.network_name=RakutenTV&ads.os_language=&ads.placement=1&ads.platform=web&ads.player_height=&ads.player_width=&ads.pod_type=playerpage_midroll&ads.ppid=&ads.prodq=1&ads.rating=16&ads.rtv_channel_id=5986&ads.rtv_channel_name=top-movies-rakuten-tv_fr&ads.rtv_content_id=5986&ads.rtv_content_language=fr&ads.rtv_language=fr&ads.rtvid=271860&ads.streaming_id=6a09dc95-84ff-4455-9888-11cd23340a0e&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&channel_id=5986&publishing_platform_id=5&tenant_identifier=rtv
 #EXTINF:-1 group-title="Movies French" tvg-id="WarnerTV.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",Warner TV (France)
 http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
+#EXTINF:-1 group-title="Movies French",Ciné Charme
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6a2b0d669465b98649cd0ba1.m3u8
 #EXTINF:-1 group-title="Series French" tvg-id="CrimeDistrict.fr@SD" tvg-logo="https://i.imgur.com/WQJ6Lbk.png",Crime District (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Series French" tvg-id="FrequenceNovelas.fr@SD" tvg-logo="https://i.imgur.com/fEjNAps.png",Frequence Novelas (1080p)
@@ -6629,6 +6861,30 @@ https://jmp2.uk/plu-684bf01df7d8b74b625b7dd1.m3u8
 https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
 #EXTINF:-1 group-title="Series French" tvg-id="ToutlemondedetesteChris.de@FR" tvg-logo="https://images.pluto.tv/channels/67b4b4a21a5ca760802d25fd/colorLogoPNG_1747394750060.png",Tout le monde deteste Chris
 https://jmp2.uk/plu-67b4b4a21a5ca760802d25fd.m3u8
+#EXTINF:-1 group-title="Series French",Diane femme flic
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6671b26836a2f90008d9333c.m3u8
+#EXTINF:-1 group-title="Series French",Un village français
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6304f2e2eb10450007298023.m3u8
+#EXTINF:-1 group-title="Series French",Un gars une fille
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-62f3ece7b09fd6000783bfb9.m3u8
+#EXTINF:-1 group-title="Series French",PJ
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-692ec71425eaa17b6daf2a11.m3u8
+#EXTINF:-1 group-title="Series French",Nina
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-692ec6d82329c10c5166f436.m3u8
+#EXTINF:-1 group-title="Series French",Nos années pensions
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-691b3505e70325a3b15b12f0.m3u8
+#EXTINF:-1 group-title="Series French",Soda
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6a6a02ff1b1c90d8bf955701.m3u8
+#EXTINF:-1 group-title="Series French",Si près de chez vous
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-697a34496f47f39d31ff8bde.m3u8
 #EXTINF:-1 group-title="Music" tvg-id="VH1.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/960px-VH1_logonew.svg.png",VH1 (1080p)
 http://23.237.104.106:8080/USA_VH1/index.m3u8
 #EXTINF:0 group-title="Music",895 MTV Flow Latino
@@ -7100,32 +7356,6 @@ https://jmp2.uk/stvp-FRBD1900013CB
 https://jmp2.uk/stvp-DEBC21000022L
 #EXTINF:-1 group-title="Music" tvg-id="VevoTrueSchoolHipHop.us@SD" tvg-logo="https://i.imgur.com/owUXUih.png",Vevo True School Hip-Hop
 https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
-#EXTINF:66 group-title="Music",TikTok Radio
-#EXTVLCOPT:network-caching=1000
-https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88814594&ads.xumo_streamId=88814594&declaredCC1Language=en&ads.caid=TikTokRadio&ads.csid=tcl2_us_stingraytiktok_ssai&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_ifa=%5BIFA%5D&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads.genre=Music&ads._fw_content_category=IAB1-6&ads._fw_content_genre=music&ads._fw_content_language=en&ads._fw_content_rating=tv-g&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_coppa=0&ads._fw_is_lat=%5BLMT%5D&ads._fw_us_privacy=%5BUS_PRIVACY%5D&ads._fw_h_x_country=US&ads._fw_player_width=%5BPLAYER_WIDTH%5D&ads._fw_player_height=%5BPLAYER_HEIGHT%5D&ads.xumo_contentId=3813&ads.xumo_contentName=TikTokRadio&ads.xumo_providerId=3813&ads.xumo_providerName=TikTokRadio&ads.xumo_channelName=TikTokRadio&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D
-#EXTINF:0 group-title="Music",901 TikTok Radio By Stingray
-#EXTVLCOPT:network-caching=1000
-https://lotus.stingray.com/ads/tiktok-185ads-montreal/lgchannels/master.m3u8?ads.ip=[IP]&ads.ua=[UA]&ads.targetad=[TARGETAD_ALLOWED]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.deviceid=[DEVICE_ID]&ads.gdprconsent=[GDPR_CONSENT]&ads.gdpr=[GDPR]&ads.usprivacy=[US_PRIVACY]&ads.lat=[LMT]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.country=[COUNTRY]&ads.ifatype=[IFA_TYPE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.ifa=[IFA]&ads.lmt=[LMT]&ads.dns=[DNS]&ads.nonce=[NONCE]
-#EXTINF:-1 group-title="Music" tvg-id="BotflixRadioo.us@HD" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",Botflix Radioo (1080p)
-https://hls.botflix.tv/radioo/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="BPXTVRadio.us@SD" tvg-logo="https://i.imgur.com/86VXni8.jpeg",BPX TV Radio (720p)
-https://video1.getstreamhosting.com:1936/8212/8212/playlist.m3u8
-#EXTINF:0 group-title="Music",iHeartRadio Hip Hop Beats
-#EXTVLCOPT:network-caching=1000
-https://dbrb49pjoymg4.cloudfront.net/10001/9995103/hls/hls.m3u8?ads.xumo_channelId=9995103&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=iHeartTheBeat&ads.csid=xumo_[PLATFORM]_iHeartTheBeat_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=[CONTENT_IMDB_GENRE]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=[content_genre]&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=3521&ads.xumo_contentName=iHeartTheBeat&ads.xumo_providerId=3521&ads.xumo_providerName=iHeartTheBeat&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=9995103&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
-#EXTINF:-1 group-title="Music",Radio Tele 4VEH (720p)
-https://uni01rtmp.tulix.tv/4vehtv/4vehtv-firetv/playlist.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="RadioTeleHit.ht@SD" tvg-logo="https://i.ibb.co/Gt2QDgf/cropped-transparent2-103x70.png",Radio Tele Hit (480p)
-https://59d39900ebfb8.streamlock.net/RadioTelehit/RadioTelehit/playlist.m3u8
-#EXTINF:-1 group-title="Music",Radio Tele Sentinel (720p)
-https://59d39900ebfb8.streamlock.net/radiotelesentinel/radiotelesentinel/playlist.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="SmashRadioTT.tt@HD" tvg-logo="https://webtv.smashradiott.com/__l5e/assets-v1/a6ab6eca-c330-4710-8e62-8dc07b29e91c/smash-logo.png",Smash Radio TT (720p)
-https://nginx.smashradiott.com/hls/program/master.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="StingrayTikTokRadio.ca@HD" tvg-logo="https://www.stingray.com/wp-content/uploads/2024/12/tiktok-radio_logo-new2.svg",Stingray TikTok Radio (1080p)
-https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_channelId=88814594
-#EXTINF:0 group-title="Music",RTL 102.5 Radio Zeta
-#EXTVLCOPT:network-caching=1000
-https://jmp2.uk/stvp-IT3000016RH
 #EXTINF:0 group-title="Music",Vevo Weihnachten
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-DE3600001DU
@@ -7167,8 +7397,6 @@ https://jmp2.uk/stvp-CABD1200021MS
 #EXTINF:0 group-title="Music",XITE Rock x Metal
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-CABB26000054K
-#EXTINF:-1 group-title="Music" tvg-id="ACECountryRadio.us@KPVMLD" tvg-logo="https://i.imgur.com/iPtuku6.png",ACE Country Radio KPVM-LD (480p)
-https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8
 #EXTINF:-1 group-title="Music",360TuneBox (1080p)
 #EXTVLCOPT:network-caching=1000
 https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
@@ -7217,6 +7445,43 @@ https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8
 #EXTINF:-1 group-title="Music",Vantage Rock (720p)
 #EXTVLCOPT:network-caching=1000
 https://hls.lulzy.eu/vrock_1080/index.m3u8
+#EXTINF:66 group-title="Music",TikTok Radio
+#EXTVLCOPT:network-caching=1000
+https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88814594&ads.xumo_streamId=88814594&declaredCC1Language=en&ads.caid=TikTokRadio&ads.csid=tcl2_us_stingraytiktok_ssai&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_ifa=%5BIFA%5D&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads.genre=Music&ads._fw_content_category=IAB1-6&ads._fw_content_genre=music&ads._fw_content_language=en&ads._fw_content_rating=tv-g&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_coppa=0&ads._fw_is_lat=%5BLMT%5D&ads._fw_us_privacy=%5BUS_PRIVACY%5D&ads._fw_h_x_country=US&ads._fw_player_width=%5BPLAYER_WIDTH%5D&ads._fw_player_height=%5BPLAYER_HEIGHT%5D&ads.xumo_contentId=3813&ads.xumo_contentName=TikTokRadio&ads.xumo_providerId=3813&ads.xumo_providerName=TikTokRadio&ads.xumo_channelName=TikTokRadio&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D
+#EXTINF:-1 group-title="Music",Radio Tele Sentinel (720p)
+https://59d39900ebfb8.streamlock.net/radiotelesentinel/radiotelesentinel/playlist.m3u8
+#EXTINF:-1 group-title="Music" tvg-id="SmashRadioTT.tt@HD" tvg-logo="https://webtv.smashradiott.com/__l5e/assets-v1/a6ab6eca-c330-4710-8e62-8dc07b29e91c/smash-logo.png",Smash Radio TT (720p)
+https://nginx.smashradiott.com/hls/program/master.m3u8
+#EXTINF:-1 group-title="Music" tvg-id="StingrayTikTokRadio.ca@HD" tvg-logo="https://www.stingray.com/wp-content/uploads/2024/12/tiktok-radio_logo-new2.svg",Stingray TikTok Radio (1080p)
+https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_channelId=88814594
+#EXTINF:0 group-title="Music",RTL 102.5 Radio Zeta
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/stvp-IT3000016RH
+#EXTINF:-1 group-title="Music" tvg-id="ACECountryRadio.us@KPVMLD" tvg-logo="https://i.imgur.com/iPtuku6.png",ACE Country Radio KPVM-LD (480p)
+https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8
+#EXTINF:0 group-title="Music",901 TikTok Radio By Stingray
+#EXTVLCOPT:network-caching=1000
+https://lotus.stingray.com/ads/tiktok-185ads-montreal/lgchannels/master.m3u8?ads.ip=[IP]&ads.ua=[UA]&ads.targetad=[TARGETAD_ALLOWED]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.deviceid=[DEVICE_ID]&ads.gdprconsent=[GDPR_CONSENT]&ads.gdpr=[GDPR]&ads.usprivacy=[US_PRIVACY]&ads.lat=[LMT]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.country=[COUNTRY]&ads.ifatype=[IFA_TYPE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.ifa=[IFA]&ads.lmt=[LMT]&ads.dns=[DNS]&ads.nonce=[NONCE]
+#EXTINF:-1 group-title="Music" tvg-id="BotflixRadioo.us@HD" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",Botflix Radioo (1080p)
+https://hls.botflix.tv/radioo/index.m3u8
+#EXTINF:-1 group-title="Music" tvg-id="BPXTVRadio.us@SD" tvg-logo="https://i.imgur.com/86VXni8.jpeg",BPX TV Radio (720p)
+https://video1.getstreamhosting.com:1936/8212/8212/playlist.m3u8
+#EXTINF:0 group-title="Music",iHeartRadio Hip Hop Beats
+#EXTVLCOPT:network-caching=1000
+https://dbrb49pjoymg4.cloudfront.net/10001/9995103/hls/hls.m3u8?ads.xumo_channelId=9995103&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=iHeartTheBeat&ads.csid=xumo_[PLATFORM]_iHeartTheBeat_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=[CONTENT_IMDB_GENRE]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=[content_genre]&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=3521&ads.xumo_contentName=iHeartTheBeat&ads.xumo_providerId=3521&ads.xumo_providerName=iHeartTheBeat&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=9995103&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
+#EXTINF:-1 group-title="Music",Radio Tele 4VEH (720p)
+https://uni01rtmp.tulix.tv/4vehtv/4vehtv-firetv/playlist.m3u8
+#EXTINF:-1 group-title="Music" tvg-id="RadioTeleHit.ht@SD" tvg-logo="https://i.ibb.co/Gt2QDgf/cropped-transparent2-103x70.png",Radio Tele Hit (480p)
+https://59d39900ebfb8.streamlock.net/RadioTelehit/RadioTelehit/playlist.m3u8
+#EXTINF:-1 group-title="Music",Qello Concerts
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-64240d3d466225000827412b.m3u8
+#EXTINF:-1 group-title="Music",Vevo Rock
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-61d4b38226b8a50007fe03a6.m3u8
+#EXTINF:-1 group-title="Music",Stingray Zen Life
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/rok-79876f8f79d0394ba8982259393e5e32.m3u8
 #EXTINF:-1 group-title="Relaxation" tvg-id="DroneTV.us@SD" tvg-logo="https://i.ibb.co/S71C9RJC/dronetv.webp",DroneTV (1080p)
 https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
 #EXTINF:0 group-title="Relaxation",Beach Bonfire Vibes
@@ -7228,6 +7493,8 @@ https://amg00136-wbd-amg00136c37-firetv-us-10305.playouts.now.amagi.tv/playlist.
 #EXTINF:0 group-title="Relaxation",Campfire Vibes
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-CA1500003ZR
+#EXTINF:-1 group-title="Relaxation",BETTER LIFE NATURE
+https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 #EXTINF:0 group-title="Relaxation",Cozy Vibes
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/stvp-CA2900005KG
@@ -7283,5 +7550,3 @@ https://live.azenagroup.com/zenith/index.ll.m3u8
 https://lotus.stingray.com/ads/zenlife-zen001-paris/whaletv/master.m3u8?ads.clientId=142746&ads.appName=Whale+TV%2B&ads.appStore=Browser&ads.iabCategory=IAB1&ads.url=&ads.stationName=ZenLife&ads.channelNumber=0511&ads.stationCode=&ads.stationGenre=Slow+TV&ads.contentTitle=&ads.contentSeries=&ads.contentSeason=&ads.contentEpisode=&ads.language=&ads.contentDuration=&ads.rating=12%2B&ads.contentProducer=Stingray_Stingray_ZenLifeCET&ads.contentCategories=IAB19-29%2CIAB1-6&ads.contentCustomParam1=Stingray&ads.contentCustomParam2=F%2CM&ads.contentCustomParam3=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.tvLanguage=&ads.deviceMake=&ads.tvVendor=&ads.brandName=&ads.deviceModel=&ads.tvModel=&ads.gdpr=0&ads.gdprConsent=&ads.deviceId=&ads.userAgent=&ads.ip=&ads.doNotTrack=&ads.limitAdTracking=&ads.coppa=0&ads.usPrivacy=1YNN&ads.minAdDurationSec=5&ads.maxAdDurationSec=30&ads.currentEpoch=&ads.sessionId=&ads.height=&ads.width=&ads.contentLivestream=&ads.placement=1&ads.autoplay=1&ads.mute=0&ads.skip=0
 #EXTINF:-1 group-title="Relaxation" tvg-id="ZenLIFEbyStingray.ca@HD" tvg-logo="https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",ZenLIFE by Stingray (1080p)
 https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="Relaxation",BETTER LIFE NATURE
-https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
